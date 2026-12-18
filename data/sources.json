@@ -1,0 +1,1950 @@
+[
+ {
+  "id": "shiji",
+  "title": "司马迁《史记》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "司马迁：《史记》，中华书局点校本。",
+  "url": "https://ctext.org/shiji/zhs"
+ },
+ {
+  "id": "hanshu",
+  "title": "班固《汉书》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "班固：《汉书》，中华书局点校本。",
+  "url": "https://ctext.org/han-shu/zhs"
+ },
+ {
+  "id": "houhanshu",
+  "title": "范晔《后汉书》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "范晔：《后汉书》，中华书局点校本。",
+  "url": "https://ctext.org/hou-han-shu/zhs"
+ },
+ {
+  "id": "sanguozhi",
+  "title": "陈寿《三国志》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "陈寿：《三国志》，中华书局点校本。",
+  "url": "https://ctext.org/sanguozhi/zhs"
+ },
+ {
+  "id": "jinshu",
+  "title": "房玄龄等《晋书》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "房玄龄等：《晋书》，中华书局点校本。",
+  "url": "https://ctext.org/jinshu/zhs"
+ },
+ {
+  "id": "weishu",
+  "title": "魏收《魏书》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "魏收：《魏书》，中华书局点校本。",
+  "url": "https://ctext.org/wei-shu/zhs"
+ },
+ {
+  "id": "zztj",
+  "title": "司马光《资治通鉴》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "司马光：《资治通鉴》，中华书局点校本。",
+  "url": "https://ctext.org/zizhi-tongjian/zhs"
+ },
+ {
+  "id": "zuozhuan",
+  "title": "《春秋左传》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "杨伯峻：《春秋左传注》，中华书局。",
+  "url": "https://ctext.org/chun-qiu-zuo-zhuan/zhs"
+ },
+ {
+  "id": "lunyu",
+  "title": "《论语》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "杨伯峻：《论语译注》，中华书局。",
+  "url": "https://ctext.org/analects/zhs"
+ },
+ {
+  "id": "suishu",
+  "title": "魏征等《隋书》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "魏征等：《隋书》，中华书局点校本。",
+  "url": "https://ctext.org/suishu/zhs"
+ },
+ {
+  "id": "jiutangshu",
+  "title": "刘昫等《旧唐书》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "刘昫等：《旧唐书》，中华书局点校本。",
+  "url": "https://ctext.org/jiu-tang-shu/zhs"
+ },
+ {
+  "id": "xintangshu",
+  "title": "欧阳修、宋祁《新唐书》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "欧阳修、宋祁：《新唐书》，中华书局点校本。",
+  "url": "https://ctext.org/xin-tang-shu/zhs"
+ },
+ {
+  "id": "jiuwudaishi",
+  "title": "薛居正等《旧五代史》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "薛居正等：《旧五代史》，中华书局点校本。",
+  "url": "https://ctext.org/jiu-wu-dai-shi/zhs"
+ },
+ {
+  "id": "songshi",
+  "title": "脱脱等《宋史》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "脱脱等：《宋史》，中华书局点校本。",
+  "url": "https://ctext.org/songshi/zhs"
+ },
+ {
+  "id": "liaoshi",
+  "title": "脱脱等《辽史》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "脱脱等：《辽史》，中华书局点校本。",
+  "url": "https://ctext.org/liaoshi/zhs"
+ },
+ {
+  "id": "jinshi",
+  "title": "脱脱等《金史》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "脱脱等：《金史》，中华书局点校本。",
+  "url": "https://ctext.org/jinshi/zhs"
+ },
+ {
+  "id": "yuanshi",
+  "title": "宋濂等《元史》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "宋濂等：《元史》，中华书局点校本。",
+  "url": "https://ctext.org/yuanshi/zhs"
+ },
+ {
+  "id": "mingshi",
+  "title": "张廷玉等《明史》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "张廷玉等：《明史》，中华书局点校本。",
+  "url": "https://ctext.org/mingshi/zhs"
+ },
+ {
+  "id": "qingshigao",
+  "title": "赵尔巽等《清史稿》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "赵尔巽等：《清史稿》，中华书局点校本。",
+  "url": "https://ctext.org/qingshigao/zhs"
+ },
+ {
+  "id": "huayangguozhi",
+  "title": "常璩《华阳国志》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "常璩撰，刘琳校注：《华阳国志校注》，巴蜀书社。",
+  "url": "https://ctext.org/huayang-guozhi/zhs"
+ },
+ {
+  "id": "quantangshi",
+  "title": "《全唐诗》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "彭定求等编：《全唐诗》，中华书局点校本。",
+  "url": "https://zh.wikisource.org/wiki/全唐詩"
+ },
+ {
+  "id": "quantangwen",
+  "title": "《全唐文》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "董诰等编：《全唐文》，中华书局影印本。",
+  "url": "https://zh.wikisource.org/wiki/全唐文"
+ },
+ {
+  "id": "liang_shaonian",
+  "title": "梁启超《少年中国说》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "梁启超：《少年中国说》，原载《清议报》第35册，1900年。",
+  "url": "https://zh.wikisource.org/wiki/少年中國說"
+ },
+ {
+  "id": "liang_xinmin",
+  "title": "梁启超《新民说》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "梁启超：《新民说》，原载《新民丛报》，1902—1906年。",
+  "url": "https://zh.wikisource.org/wiki/新民說"
+ },
+ {
+  "id": "liang_nianpu",
+  "title": "丁文江、赵丰田《梁启超年谱长编》",
+  "kind": "scholarly",
+  "kindLabel": "学术",
+  "citation": "丁文江、赵丰田编：《梁启超年谱长编》，上海人民出版社，1983年。",
+  "note": "研究梁启超生平与近代中国思想史的基础年谱。",
+  "url": null
+ },
+ {
+  "id": "liang_qingdai",
+  "title": "梁启超《清代学术概论》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "梁启超：《清代学术概论》，1921年初版。",
+  "url": null
+ },
+ {
+  "id": "liang_jinsanbai",
+  "title": "梁启超《中国近三百年学术史》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "梁启超：《中国近三百年学术史》，清华学校讲义（1923—1925），后经整理出版。",
+  "url": null
+ },
+ {
+  "id": "liang_ouyou",
+  "title": "梁启超《欧游心影录》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "梁启超：《欧游心影录》，1920年。",
+  "url": null
+ },
+ {
+  "id": "lin_zexu_ji",
+  "title": "《林则徐全集》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "《林则徐全集》编辑委员会编：《林则徐全集》，海峡文艺出版社，2002年。",
+  "note": "收录林则徐奏折、日记、诗文、书信等。",
+  "url": null
+ },
+ {
+  "id": "lin_sizhou",
+  "title": "林则徐《四洲志》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "林则徐编译：《四洲志》，1841年；后为魏源《海国图志》所采。",
+  "url": null
+ },
+ {
+  "id": "li_wenzhong",
+  "title": "吴汝纶编《李文忠公全集》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "吴汝纶编：《李文忠公全集》，1905年刊。",
+  "note": "李鸿章奏稿、电稿、函稿、诗文的结果。",
+  "url": null
+ },
+ {
+  "id": "sep_confucius",
+  "title": "Stanford Encyclopedia of Philosophy: Confucius",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Csikszentmihalyi, Mark. “Confucius.” Stanford Encyclopedia of Philosophy, revised 2024.",
+  "url": "https://plato.stanford.edu/entries/confucius/"
+ },
+ {
+  "id": "britannica_libai",
+  "title": "Encyclopaedia Britannica: Li Bai",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Li Bai.”",
+  "url": "https://www.britannica.com/biography/Li-Bai"
+ },
+ {
+  "id": "britannica_dufu",
+  "title": "Encyclopaedia Britannica: Du Fu",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Du Fu.”",
+  "url": "https://www.britannica.com/biography/Du-Fu"
+ },
+ {
+  "id": "britannica_linzexu",
+  "title": "Encyclopaedia Britannica: Lin Zexu",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Lin Zexu.”",
+  "url": "https://www.britannica.com/biography/Lin-Zexu"
+ },
+ {
+  "id": "britannica_lihongzhang",
+  "title": "Encyclopaedia Britannica: Li Hongzhang",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Li Hongzhang.”",
+  "url": "https://www.britannica.com/biography/Li-Hongzhang"
+ },
+ {
+  "id": "britannica_liangqichao",
+  "title": "Encyclopaedia Britannica: Liang Qichao",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Liang Qichao.”",
+  "url": "https://www.britannica.com/biography/Liang-Qichao"
+ },
+ {
+  "id": "britannica_opiumwars",
+  "title": "Encyclopaedia Britannica: Opium Wars",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Opium Wars.”",
+  "url": "https://www.britannica.com/event/Opium-Wars"
+ },
+ {
+  "id": "britannica_taiping",
+  "title": "Encyclopaedia Britannica: Taiping Rebellion",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Taiping Rebellion.”",
+  "url": "https://www.britannica.com/event/Taiping-Rebellion"
+ },
+ {
+  "id": "britannica_hundreddays",
+  "title": "Encyclopaedia Britannica: Hundred Days of Reform",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Hundred Days of Reform.”",
+  "url": "https://www.britannica.com/event/Hundred-Days-of-Reform"
+ },
+ {
+  "id": "britannica_xinhai",
+  "title": "Encyclopaedia Britannica: Chinese Revolution of 1911",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Chinese Revolution of 1911.”",
+  "url": "https://www.britannica.com/event/Chinese-Revolution-of-1911"
+ },
+ {
+  "id": "britannica_mayfourth",
+  "title": "Encyclopaedia Britannica: May Fourth Movement",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “May Fourth Movement.”",
+  "url": "https://www.britannica.com/event/May-Fourth-Movement"
+ },
+ {
+  "id": "britannica_longmarch",
+  "title": "Encyclopaedia Britannica: Long March",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Long March.”",
+  "url": "https://www.britannica.com/event/Long-March"
+ },
+ {
+  "id": "britannica_1st_sinojapanese",
+  "title": "Encyclopaedia Britannica: First Sino-Japanese War",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “First Sino-Japanese War (1894–1895).”",
+  "url": "https://www.britannica.com/event/First-Sino-Japanese-War-1894-1895"
+ },
+ {
+  "id": "britannica_boxer",
+  "title": "Encyclopaedia Britannica: Boxer Rebellion",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Boxer Rebellion.”",
+  "url": "https://www.britannica.com/event/Boxer-Rebellion"
+ },
+ {
+  "id": "britannica_nerchinsk",
+  "title": "Encyclopaedia Britannica: Treaty of Nerchinsk",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Treaty of Nerchinsk.”",
+  "url": "https://www.britannica.com/event/Treaty-of-Nerchinsk"
+ },
+ {
+  "id": "britannica_nanjing",
+  "title": "Encyclopaedia Britannica: Treaty of Nanking",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Treaty of Nanking.”",
+  "url": "https://www.britannica.com/event/Treaty-of-Nanking"
+ },
+ {
+  "id": "britannica_shimonoseki",
+  "title": "Encyclopaedia Britannica: Treaty of Shimonoseki",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Treaty of Shimonoseki.”",
+  "url": "https://www.britannica.com/event/Treaty-of-Shimonoseki"
+ },
+ {
+  "id": "britannica_boxerprotocol",
+  "title": "Encyclopaedia Britannica: Boxer Protocol",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Boxer Protocol.”",
+  "url": "https://www.britannica.com/event/Boxer-Protocol"
+ },
+ {
+  "id": "unesco_liangzhu",
+  "title": "UNESCO World Heritage Centre: Liangzhu Archaeological Site",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "UNESCO World Heritage Centre, “Liangzhu Archaeological Site” (inscribed 2019).",
+  "url": "https://whc.unesco.org/en/list/1443/"
+ },
+ {
+  "id": "unesco_yinxu",
+  "title": "UNESCO World Heritage Centre: Yin Xu",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "UNESCO World Heritage Centre, “Yin Xu” (inscribed 2006).",
+  "url": "https://whc.unesco.org/en/list/1114/"
+ },
+ {
+  "id": "hemudu_museum",
+  "title": "河姆渡遗址博物馆",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "河姆渡遗址博物馆官方网站及展陈说明。",
+  "url": "http://www.hemudusite.com/"
+ },
+ {
+  "id": "banpo_museum",
+  "title": "西安半坡博物馆",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "西安半坡博物馆官方网站及展陈说明。",
+  "url": "http://www.bpmuseum.com/"
+ },
+ {
+  "id": "erlitou_museum",
+  "title": "二里头夏都遗址博物馆",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "二里头夏都遗址博物馆官方网站及展陈说明。",
+  "url": "https://eltxdmuseum.com/"
+ },
+ {
+  "id": "taosi_museum",
+  "title": "陶寺遗址博物馆",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "陶寺遗址博物馆官方网站及展陈说明。",
+  "url": "http://www.taosinasp.cn"
+ },
+ {
+  "id": "sanxingdui_museum",
+  "title": "三星堆博物馆",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "三星堆博物馆官方网站及展陈说明。",
+  "url": "https://www.sxd.cn/"
+ },
+ {
+  "id": "henan_kaogu",
+  "title": "河南省文物考古研究院",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "河南省文物考古研究院：郑州商城遗址考古与研究资料。",
+  "url": "https://www.hnswwkgyjy.cn/"
+ },
+ {
+  "id": "chgis_intro",
+  "title": "CHGIS: China Historical Geographic Information System",
+  "kind": "data",
+  "kindLabel": "数据",
+  "citation": "CHGIS, Version 6. Fairbank Center for Chinese Studies, Harvard University & Center for Historical Geographical Studies, Fudan University.",
+  "url": "https://chgis.fas.harvard.edu/pages/intro",
+  "note": "历史地理学术数据库。本页仅参考其建置年代与地名考释，不同步分发其受限数据。"
+ },
+ {
+  "id": "chgis_tgaz_chengdu",
+  "title": "CHGIS TGAZ: 成都",
+  "kind": "data",
+  "kindLabel": "数据",
+  "citation": "CHGIS Temporal Gazetteer (TGAZ), entry hvd_44394: 成都.",
+  "url": "https://chgis.hudci.org/tgaz/placename/hvd_44394"
+ },
+ {
+  "id": "tan_qixiang",
+  "title": "谭其骧主编《中国历史地图集》",
+  "kind": "scholarly",
+  "kindLabel": "学术",
+  "citation": "谭其骧主编：《中国历史地图集》，中国地图出版社，1982—1988年。",
+  "note": "本系统疆域轮廓的主要比对参考，未直接复制图集图像或矢量数据。",
+  "url": null
+ },
+ {
+  "id": "historical_basemaps",
+  "title": "Historical Basemaps (aourednik)",
+  "kind": "data",
+  "kindLabel": "数据",
+  "citation": "Ourednik, André (ed.). Historical Basemaps: Historical Boundaries of World Countries and Cultural Regions. GitHub, GPL-3.0.",
+  "url": "https://github.com/aourednik/historical-basemaps",
+  "note": "早期（前1000、前500年）疆域示意轮廓取自该数据集；其自述为进行中的工作底图，须比对学术地图使用。"
+ },
+ {
+  "id": "jiangshan_atlas",
+  "title": "江山时序 Jiangshan Atlas",
+  "kind": "data",
+  "kindLabel": "数据",
+  "citation": "陈思杰等：江山时序（Jiangshan Atlas），GitHub，GPL-3.0；政权轮廓源自 Historical Basemaps。",
+  "url": "https://github.com/DeanChensj/jiangshan-map",
+  "note": "前403—1949年多数政权轮廓取自其快照数据中的 polity 图层（不含 CHGIS 府州边界）。本项目仅作教学演示性转用并注明出处。"
+ },
+ {
+  "id": "natural_earth",
+  "title": "Natural Earth 1:50m Admin 0 Countries",
+  "kind": "data",
+  "kindLabel": "数据",
+  "citation": "Natural Earth. Admin 0 – Countries, 1:50m scale. Public domain.",
+  "url": "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/",
+  "note": "现代世界底图与当代中国疆域参考。"
+ },
+ {
+  "id": "geodata_yellow",
+  "title": "TracksOfYu/geodata: Yellow River course changes",
+  "kind": "data",
+  "kindLabel": "数据",
+  "citation": "TracksOfYu, geodata: yellow-river-course-changes.geojson, GitHub, MIT License.",
+  "url": "https://github.com/TracksOfYu/geodata/blob/main/physical_data/yellow-river-course-changes.geojson",
+  "note": "黄河下游历史河道线数据；原始数据集分期较细且部分起止年标注存疑，本系统仅选取若干代表阶段并作说明。"
+ },
+ {
+  "id": "yrcc_plan",
+  "title": "水利部黄河水利委员会《黄河下游防洪规划》",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "水利部黄河水利委员会：《黄河下游防洪规划》，“河道概况”。",
+  "url": "http://xxfb.mwr.cn/slbk/slgh/lyghygcgh/202303/t20230320_1671985.html"
+ },
+ {
+  "id": "yrcc_kaifeng",
+  "title": "黄河网《治河机构在古都开封的历史变迁考》",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "黄河水利委员会黄河网：《治河机构在古都开封的历史变迁考》，2024年。",
+  "url": "http://hnb.yrcc.gov.cn/html/web/whhh/jxhh/1838884426861838338.html"
+ },
+ {
+  "id": "kepu_river",
+  "title": "科普中国：黄河下游河道变迁",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "中国科协“科普中国”：《黄河下游河道变迁》。",
+  "url": "https://kepu.net.cn/gb/practicecenter/201001_01_htgy/liushi/bianqian.html"
+ },
+ {
+  "id": "resci_river",
+  "title": "《资源科学》：过去2000年黄河中下游气候与土地覆被变化",
+  "kind": "scholarly",
+  "kindLabel": "学术",
+  "citation": "何凡能等：《过去2000年黄河中下游气候与土地覆被变化的若干特征》，《资源科学》2020年第42卷第1期。",
+  "url": "https://www.resci.cn/article/2020/1007-7588/1007-7588-42-1-3.shtml"
+ },
+ {
+  "id": "gov_century",
+  "title": "中共中央党史和文献研究院《中国共产党一百年大事记》",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "中共中央党史和文献研究院：《中国共产党一百年大事记（1921年7月—2021年6月）》，2021年。",
+  "url": "http://www.npc.gov.cn/c2/c30834/202106/t20210628_312170.html"
+ },
+ {
+  "id": "gov_2019_may4",
+  "title": "习近平《在纪念五四运动100周年大会上的讲话》",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "习近平：《在纪念五四运动100周年大会上的讲话》，2019年4月30日，《国务院公报》2019年第13号。",
+  "url": "https://www.gov.cn/gongbao/content/2019/content_5389309.htm"
+ },
+ {
+  "id": "gov_2022_olympics",
+  "title": "中国政府网：北京冬奥会开幕式",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "新华社：《习近平出席北京冬奥会开幕式》，中国政府网，2022年2月4日。",
+  "url": "https://www.gov.cn/xinwen/2022-02/04/content_5671994.htm"
+ },
+ {
+  "id": "cnsa_change6",
+  "title": "国家航天局：嫦娥六号任务圆满成功",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "国家航天局：《嫦娥六号任务圆满成功 实现世界首次月球背面采样返回》，2024年6月25日。",
+  "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10565180/content.html"
+ },
+ {
+  "id": "xinhua_2025_vday",
+  "title": "新华社：纪念抗战胜利80周年大会",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "新华社：《纪念中国人民抗日战争暨世界反法西斯战争胜利80周年大会在京隆重举行》，2025年9月3日。",
+  "url": "https://www.news.cn/20250903/86e0a8bd188e437b8de3302fc9512390/c.html"
+ },
+ {
+  "id": "xian_history",
+  "title": "西安市人民政府：建置沿革",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "西安市地方志办公室：《建置沿革》，西安市人民政府网站。",
+  "url": "https://www.xa.gov.cn/sq/csgk/lsyg/1.html"
+ },
+ {
+  "id": "luoyang_history",
+  "title": "洛阳市人民政府：历史沿革",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "洛阳市人民政府：《历史沿革》。",
+  "url": "https://www.ly.gov.cn/mlly/lsyg/"
+ },
+ {
+  "id": "kaifeng_history",
+  "title": "开封市人民政府：开封历史",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "开封市人民政府：《开封历史·历史沿革》。",
+  "url": "https://www.kaifeng.gov.cn/kfsrmzfwz/kfls/pc/content/content_1737105182550171648.html"
+ },
+ {
+  "id": "suzhou_history",
+  "title": "苏州市人民政府：政区沿革",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "苏州市人民政府：《政区沿革》。",
+  "url": "https://www.suzhou.gov.cn/szsrmzf/szsqsl2022/202605/decb04a44afe4f539675b21b7e2269a7.shtml"
+ },
+ {
+  "id": "chongqing_history",
+  "title": "重庆市人民政府：重庆概况·历史沿革",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "重庆市地方志办公室：《重庆概况·历史沿革》，重庆市人民政府网站。",
+  "url": "https://www.cq.gov.cn/zjcq/sqgk/cqsq/202412/t20241231_14378256.html"
+ },
+ {
+  "id": "zhengzhou_history",
+  "title": "河南省地方史志办公室：郑州市建置沿革",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "河南省地方史志办公室：《第二节 省辖市及所辖县（市）、区·郑州市》。",
+  "url": "http://www.hndsfz.cn/szfzg/2023/03-23/100314.html"
+ },
+ {
+  "id": "qufu_history",
+  "title": "《济宁市志》：曲阜市建置沿革",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "《济宁市志（1991—2010）》第一节“建置区划和自然环境”，山东省情资料库。",
+  "url": "https://shandong-chorography.org/database/b8/section/19/article/1576/"
+ },
+ {
+  "id": "beijing_history",
+  "title": "民政部地名研究所：党史中的地名·北京",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "民政部地名研究所闫雪怡整理：《红色印记·第14期｜党史中的地名：北京》，《中国民政》杂志，2021年，民政部网站转载。",
+  "url": "https://www.mca.gov.cn/n152/n166/c44538/content.html"
+ },
+ {
+  "id": "nanjing_history",
+  "title": "南京市人民政府：历史沿革",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "南京市地方志办公室：《历史沿革》，南京市人民政府网站。",
+  "url": "https://www.nanjing.gov.cn/zzb/njgl/csgk/lsyg/202609/t20260930_5920372.html"
+ },
+ {
+  "id": "shanghai_tongzhi",
+  "title": "《上海通志》第一章 建置沿革",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "上海市地方志办公室编：《上海通志》第一章“建置沿革”。",
+  "url": "https://shanghai.gov.cn/shanghai/newshanghai/上海通志.pdf"
+ },
+ {
+  "id": "shenzhen_history",
+  "title": "深圳政府在线：宝安县“五立五撤”",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "深圳市档案馆、i深圳：《宝安县“五立五撤”的风云变幻》，深圳政府在线，2023年。",
+  "url": "http://www.sz.gov.cn/szstory/202301/content/post_10394887.html"
+ },
+ {
+  "id": "guangzhou_history",
+  "title": "广东省人民政府：建置沿革",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "广东省人民政府地方志办公室：《建置沿革》，广东省人民政府门户网站。",
+  "url": "https://www.gd.gov.cn/zjgd/sqgk/jzyg/"
+ },
+ {
+  "id": "hangzhou_chgis",
+  "title": "CHGIS TGAZ: 杭州建置沿革",
+  "kind": "data",
+  "kindLabel": "数据",
+  "citation": "CHGIS Temporal Gazetteer (TGAZ), entries hvd_40092 / hvd_40100: 杭州沿革.",
+  "url": "https://chgis.hudci.org/tgaz/placename/hvd_40092"
+ },
+ {
+  "id": "hangzhou_history",
+  "title": "杭州网：杭州概况",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "杭州网：《杭州概况·史谈杭州》，2015年。",
+  "url": "https://hznews.hangzhou.com.cn/content/2015-10/23/content_5956883.htm"
+ },
+ {
+  "id": "xiashangzhou_duandai",
+  "title": "夏商周断代工程阶段成果报告",
+  "kind": "scholarly",
+  "kindLabel": "学术",
+  "citation": "夏商周断代工程专家组：《夏商周断代工程1996—2000年阶段成果报告（简本）》，世界图书出版公司，2000年。",
+  "note": "本系统所见的西周年代框架（如武王伐纣为前1046年）取自该工程，学界对个别年代仍有讨论。",
+  "url": null
+ },
+ {
+  "id": "britannica_selfstrengthening",
+  "title": "Encyclopaedia Britannica: Self-Strengthening Movement",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Self-Strengthening Movement.”",
+  "url": "https://www.britannica.com/event/Self-Strengthening-Movement"
+ },
+ {
+  "id": "liang_bianfa",
+  "title": "梁启超《变法通议》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "梁启超：《变法通议》，原载《时务报》，1896—1897年。",
+  "url": "https://zh.wikisource.org/wiki/變法通議"
+ },
+ {
+  "id": "qijiguang_shandong",
+  "title": "山东地情档案：戚继光库·最后岁月",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "山东省情库《戚继光库》第二辑《最后岁月》，引《戚少保年谱耆编》卷十二、董承诏《戚大将军孟诸公小传》。",
+  "url": "https://shandong-chorography.org/database/a/section/86/article/25/"
+ },
+ {
+  "id": "zhongwai_jiuyuezhang",
+  "title": "王铁崖编《中外旧约章汇编》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "王铁崖编：《中外旧约章汇编》（全三册），生活·读书·新知三联书店，1957—1962年。",
+  "note": "汇集1689—1949年中国与外国签订的条约、协定等旧约章，是查考近代不平等条约的基本工具书。",
+  "url": null
+ },
+ {
+  "id": "shae_qinhua_shi",
+  "title": "中国社会科学院近代史研究所《沙俄侵华史》",
+  "kind": "scholarly",
+  "kindLabel": "学术",
+  "citation": "中国社会科学院近代史研究所：《沙俄侵华史》（第1—4卷），人民出版社，1976—1990年。",
+  "note": "系统叙述沙皇俄国对中国的侵略，包括东北、西北边疆和1900年出兵东三省。",
+  "url": null
+ },
+ {
+  "id": "riben_qinhua_qishinian",
+  "title": "中国社会科学院近代史研究所《日本侵华七十年史》",
+  "kind": "scholarly",
+  "kindLabel": "学术",
+  "citation": "中国社会科学院近代史研究所：《日本侵华七十年史》，中国社会科学出版社，1992年。",
+  "note": "记述1874—1945年日本对台湾、东北、华北及全中国的侵略过程。",
+  "url": null
+ },
+ {
+  "id": "cass_haishenwai",
+  "title": "杨进《海参崴，再次触动中俄神经》",
+  "kind": "scholarly",
+  "kindLabel": "学术",
+  "citation": "杨进：《海参崴，再次触动中俄神经》，《世界知识》2009年第20期；中国社会科学院俄罗斯东欧中亚研究网转载。",
+  "note": "介绍海参崴的历史沿革、1858年《瑷珲条约》、1860年《中俄北京条约》及俄文名“符拉迪沃斯托克”的含义。",
+  "url": "http://euroasia.cssn.cn/xsyj/xsyj_elswj/201101/t20110118_1784570.shtml"
+ },
+ {
+  "id": "cass_luda",
+  "title": "中国社会科学院近代史研究所《中俄旅大租地条约——1898年3月27日》",
+  "kind": "scholarly",
+  "kindLabel": "学术",
+  "citation": "中国社会科学院近代史研究所网站：“《中俄旅大租地条约》——1898年3月27日”，2005年9月23日。",
+  "note": "记述沙俄强租旅顺、大连及中东铁路南满支线的经过和条约主要内容。",
+  "url": "http://jds.cssn.cn/xscg/xslw/201605/t20160506_5249746.shtml"
+ },
+ {
+  "id": "gov_taiwan_white",
+  "title": "国务院台湾事务办公室、国务院新闻办公室《台湾问题与新时代中国统一事业》白皮书",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "国务院台湾事务办公室、国务院新闻办公室：《台湾问题与新时代中国统一事业》白皮书，2022年8月10日。",
+  "note": "白皮书第一部分叙述台湾历史，包括1885年建省、1895年割让、1943年《开罗宣言》和1945年10月25日收复台湾。",
+  "url": "https://www.gov.cn/zhengce/2022-08/10/content_5704839.htm"
+ },
+ {
+  "id": "taiwan_tongshi",
+  "title": "连横《台湾通史》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "连横：《台湾通史》，台湾通史社，1920年。",
+  "note": "纪事上起隋代，下迄1895年乙未之役，保存台湾建省前后及乙未抗日的重要记载。",
+  "url": null
+ },
+ {
+  "id": "gov_wushe",
+  "title": "中共中央党史和文献研究院《莫那·鲁道：胆识过人的抗日英雄》",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "中共中央党史和文献研究院：“莫那·鲁道：胆识过人的抗日英雄（为了民族复兴·英雄烈士谱）”，2018年7月9日。",
+  "note": "介绍1930年台湾雾社起义和赛德克族领袖莫那·鲁道。",
+  "url": "https://www.dswxyjy.org.cn/n1/2018/0709/c244523-30134832.html"
+ },
+ {
+  "id": "people_soviet_1945",
+  "title": "人民网党史频道《挥师远东：苏联红军全歼关东军》",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "《浙江日报》：《挥师远东：苏联红军全歼关东军》，2015年8月31日；人民网党史频道转载。",
+  "note": "记述1945年8月9日苏联对日宣战、出兵中国东北及关东军覆灭。",
+  "url": "http://dangshi.people.com.cn/n/2015/0831/c85037-27535298.html"
+ },
+ {
+  "id": "zgkrzs",
+  "title": "军事科学院军事历史研究部《中国抗日战争史》",
+  "kind": "scholarly",
+  "kindLabel": "学术",
+  "citation": "军事科学院军事历史研究部：《中国抗日战争史》（全三卷），解放军出版社，1991—1994年。",
+  "note": "系统叙述1931—1945年抗日战争，包括淞沪、台儿庄、武汉、长沙、滇缅、豫湘桂等战役。",
+  "url": null
+ },
+ {
+  "id": "britannica_russojapanese",
+  "title": "Encyclopaedia Britannica: Russo-Japanese War",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Russo-Japanese War.”",
+  "note": "介绍1904—1905年日俄战争的起因、主要战役与《朴茨茅斯和约》。",
+  "url": "https://www.britannica.com/event/Russo-Japanese-War"
+ },
+ {
+  "id": "bai_shanxi",
+  "title": "山西省人民政府《白居易》",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "山西省人民政府网站：“白居易”，2020年7月24日。",
+  "note": "介绍白居易的籍贯、生平、仕历与文学地位。",
+  "url": "http://www.shanxi.gov.cn/zjsx/sxrw/mr/202007/t20200724_6047861.shtml"
+ },
+ {
+  "id": "qiujin_ji",
+  "title": "《秋瑾集》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "秋瑾：《秋瑾集》，上海古籍出版社，1979年。",
+  "note": "收录秋瑾诗文及部分书信。",
+  "url": null
+ },
+ {
+  "id": "qiujin_nianpu",
+  "title": "郭延礼《秋瑾年谱》",
+  "kind": "scholarly",
+  "kindLabel": "学术",
+  "citation": "郭延礼：《秋瑾年谱》，齐鲁书社，1983年。",
+  "note": "按年编排秋瑾生平、行踪与革命活动。",
+  "url": null
+ },
+ {
+  "id": "shaoxing_qiujin",
+  "title": "绍兴市文化旅游集团《秋瑾故居》",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "绍兴市文化旅游集团网站：“秋瑾故居”。",
+  "note": "介绍秋瑾故居及绍兴的革命纪念地。",
+  "url": "https://www.shaoxingtour.cn/rwjq/qjgj/lyjd.htm"
+ },
+ {
+  "id": "luxun_quanji",
+  "title": "《鲁迅全集》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "鲁迅：《鲁迅全集》（全18卷），人民文学出版社，2005年。",
+  "note": "收录鲁迅小说、杂文、书信、日记及译文。",
+  "url": null
+ },
+ {
+  "id": "luxun_museum",
+  "title": "北京鲁迅博物馆《原鲁迅生平展》",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "北京鲁迅博物馆：“原鲁迅生平展”，2021年10月27日。",
+  "note": "以绍兴、南京、日本、杭州绍兴南京、北京、厦门、广州、上海八段展示鲁迅生平。",
+  "url": "http://www.luxunmuseum.com.cn/html/201511/a1158.htm"
+ },
+ {
+  "id": "kangyouwei_ji",
+  "title": "《康有为全集》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "康有为著，姜义华、张荣华编校：《康有为全集》（全12册），中国人民大学出版社，2007年。",
+  "note": "收录康有为经学著作、政论、奏议、书信、游记与自编年谱《我史》等。",
+  "url": null
+ },
+ {
+  "id": "kang_nanhai",
+  "title": "佛山市南海区文化广电旅游体育局《康有为故居》",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "佛山市南海区文化广电旅游体育局：“康有为故居”，2024年7月19日。",
+  "note": "载康有为1858年3月19日生于广东南海丹灶苏村。",
+  "url": "http://www.nanhai.gov.cn/fsnhwgltj/gkmlpt/content/6/6049/mpost_6049442.html"
+ },
+ {
+  "id": "lidazhao_ji",
+  "title": "《李大钊全集》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "中国李大钊研究会编注：《李大钊全集》（全5卷），人民出版社，2013年修订本。",
+  "note": "收录李大钊政论、演讲、书信、诗词等。",
+  "url": null
+ },
+ {
+  "id": "lidazhao_museum",
+  "title": "乐亭县李大钊纪念馆《生平简介》",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "乐亭县李大钊纪念馆：“生平简介”。",
+  "note": "纪念馆生平陈列的文字简介。",
+  "url": "https://www.lidazhao.org.cn/spjj"
+ },
+ {
+  "id": "lidazhao_article",
+  "title": "中共中央党史和文献研究院《中国共产党的主要创始人李大钊的人生历程》",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "中共中央党史和文献研究院：“中国共产党的主要创始人李大钊的人生历程”，2012年9月26日。",
+  "note": "概述李大钊求学、任教、建党与就义经历。",
+  "url": "https://www.dswxyjy.org.cn/n/2012/0926/c244516-19117520.html"
+ },
+ {
+  "id": "deng_nianpu",
+  "title": "中共中央文献研究室《邓小平年谱（1904—1997）》",
+  "kind": "scholarly",
+  "kindLabel": "学术",
+  "citation": "中共中央文献研究室编：《邓小平年谱（1904—1997）》，中央文献出版社，2009年。",
+  "note": "按年记述邓小平生平与主要活动。",
+  "url": null
+ },
+ {
+  "id": "deng_museum",
+  "title": "邓小平故居陈列馆",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "邓小平故居陈列馆网站。",
+  "note": "邓小平故里管理局主办的陈列馆，设生平简介、小平故事等栏目。",
+  "url": "http://clg.dxpgl.cn/index.html"
+ },
+ {
+  "id": "deng_timeline",
+  "title": "人民网《领袖大事年表：邓小平》",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "人民网中国共产党新闻网：“领袖大事年表：邓小平”，2009年12月8日。",
+  "note": "列出邓小平1904—1997年的主要经历。",
+  "url": "https://cpc.people.com.cn/GB/143527/147177/10536615.html"
+ },
+ {
+  "id": "zhou_nianpu",
+  "title": "中共中央文献研究室《周恩来年谱》",
+  "kind": "scholarly",
+  "kindLabel": "学术",
+  "citation": "中共中央文献研究室编：《周恩来年谱（1898—1949）》，中央文献出版社，1989年；《周恩来年谱（1949—1976）》，中央文献出版社，1997年。",
+  "note": "按年记述周恩来各个时期的活动。",
+  "url": null
+ },
+ {
+  "id": "zhou_site",
+  "title": "淮安周恩来故里旅游景区",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "淮安周恩来故里旅游景区网站。",
+  "note": "介绍周恩来故居、纪念馆等纪念地。",
+  "url": "http://zel.huaian.gov.cn/col/11764_812531/index.html"
+ },
+ {
+  "id": "zuozongtang_ji",
+  "title": "《左宗棠全集》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "《左宗棠全集》编辑组编：《左宗棠全集》（全15册），岳麓书社，2014年。",
+  "note": "收录左宗棠奏稿、书信、诗文等。",
+  "url": null
+ },
+ {
+  "id": "zuo_hunan",
+  "title": "湖南省人民政府《左宗棠故居柳庄》",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "湖南省人民政府门户网站：“左宗棠故居柳庄”，2021年8月30日。",
+  "note": "记左宗棠1843年建柳庄，在此居住十四年。",
+  "url": "https://www.hunan.gov.cn/hnszf/c101480/202108/t20210830_20411822.html"
+ },
+ {
+  "id": "hu_hangzhou",
+  "title": "杭州市人民政府《走进胡雪岩故居》",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "杭州市人民政府（杭州西湖风景名胜区管委会）：“杭州城市学习探索之旅——走进胡雪岩故居”，2020年11月18日。",
+  "note": "讲解胡雪岩生平、阜康钱庄、胡庆余堂与故居沿革。",
+  "url": "https://westlake.hangzhou.gov.cn/art/2020/11/18/art_1598546_59014079.html"
+ },
+ {
+  "id": "hqyt",
+  "title": "杭州胡庆余堂集团有限公司《文化理念》",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "杭州胡庆余堂集团有限公司网站：“文化理念”。",
+  "note": "胡庆余堂企业历史与“戒欺”文化。",
+  "url": "http://www.hqyt.net/index.php/culture"
+ },
+ {
+  "id": "hu_cns",
+  "title": "中国新闻网《胡雪岩破产的真正原因》",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "中国新闻网：“胡雪岩破产的真正原因：放贷的大量资金成坏账”，2011年7月20日。",
+  "note": "分析1883年前后胡雪岩资金链断裂与阜康钱庄倒闭。",
+  "url": "https://www.chinanews.com.cn/cul/2011/07-20/3196317.shtml"
+ },
+ {
+  "id": "deng_wenxuan",
+  "title": "《邓小平文选》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "邓小平：《邓小平文选》（全3卷），人民出版社，1993—1994年。",
+  "note": "收录邓小平主要著作、讲话与谈话。",
+  "url": null
+ },
+ {
+  "id": "zhou_wenxuan",
+  "title": "《周恩来选集》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "周恩来：《周恩来选集》（上下卷），人民出版社，1980年、1984年。",
+  "note": "收录周恩来重要报告、文章、讲话和书信。",
+  "url": null
+ },
+ {
+  "id": "zjda_qiujin",
+  "title": "浙江档案数据库《浙江历史名人辞典·秋瑾》",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "浙江省档案局（馆）：《浙江历史名人辞典》“秋瑾”条，2012年9月12日。",
+  "url": "https://zjdy.zjdafw.gov.cn/art/2012/9/12/art_25_6531.html"
+ },
+ {
+  "id": "britannica_history_of_europe",
+  "title": "Encyclopaedia Britannica: History of Europe",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “History of Europe,” https://www.britannica.com/topic/history-of-Europe。",
+  "note": "欧洲从古代至当代的通史性参考条目，用于欧洲史比较年表。",
+  "url": "https://www.britannica.com/topic/history-of-Europe"
+ },
+ {
+  "id": "world_history",
+  "title": "吴于廑、齐世荣主编《世界史》",
+  "kind": "scholarly",
+  "kindLabel": "学术",
+  "citation": "吴于廑、齐世荣主编：《世界史》（古代史编、近代史编、现代史编），高等教育出版社，1992—1994年。",
+  "note": "中国高校通用世界史教材，用于欧洲史分期与重大事件的通史性核对。",
+  "url": null
+ },
+ {
+  "id": "britannica_silk_road",
+  "title": "Encyclopaedia Britannica: Silk Road",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Silk Road,” https://www.britannica.com/topic/Silk-Road。",
+  "url": "https://www.britannica.com/topic/Silk-Road"
+ },
+ {
+  "id": "unesco_silkroads",
+  "title": "UNESCO World Heritage Centre: Silk Roads: the Routes Network of Chang’an-Tianshan Corridor",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "UNESCO World Heritage Centre, “Silk Roads: the Routes Network of Chang’an-Tianshan Corridor,” World Heritage List No. 1442, 2014.",
+  "note": "2014年列入《世界遗产名录》的丝绸之路长安—天山廊道路网。",
+  "url": "https://whc.unesco.org/en/list/1442/"
+ },
+ {
+  "id": "britannica_marco_polo",
+  "title": "Encyclopaedia Britannica: Marco Polo",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Marco Polo,” https://www.britannica.com/biography/Marco-Polo。",
+  "url": "https://www.britannica.com/biography/Marco-Polo"
+ },
+ {
+  "id": "britannica_nestorianism",
+  "title": "Encyclopaedia Britannica: Nestorianism",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Nestorianism,” https://www.britannica.com/summary/Nestorianism。",
+  "url": "https://www.britannica.com/summary/Nestorianism"
+ },
+ {
+  "id": "nestorian_stele",
+  "title": "《大秦景教流行中国碑》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "《大秦景教流行中国碑》，唐建中二年（781）立，今存西安碑林博物馆。",
+  "note": "碑文记贞观九年（635）大秦景教传入长安，是唐代基督教东方教会的重要实物史料。",
+  "url": null
+ },
+ {
+  "id": "britannica_age_of_exploration",
+  "title": "Encyclopaedia Britannica: Age of Exploration",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Age of Exploration,” https://www.britannica.com/event/Age-of-Exploration。",
+  "url": "https://www.britannica.com/event/Age-of-Exploration"
+ },
+ {
+  "id": "britannica_ricci",
+  "title": "Encyclopaedia Britannica: Matteo Ricci",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Matteo Ricci,” https://www.britannica.com/biography/Matteo-Ricci。",
+  "url": "https://www.britannica.com/biography/Matteo-Ricci"
+ },
+ {
+  "id": "britannica_macau",
+  "title": "Encyclopaedia Britannica: Macau",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Macau,” https://www.britannica.com/place/Macau-Macau-China。",
+  "url": "https://www.britannica.com/place/Macau-Macau-China"
+ },
+ {
+  "id": "britannica_macartney",
+  "title": "Encyclopaedia Britannica: Macartney Embassy",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Macartney Embassy,” https://www.britannica.com/print/article/2213677。",
+  "url": "https://www.britannica.com/print/article/2213677"
+ },
+ {
+  "id": "britannica_world_war_i",
+  "title": "Encyclopaedia Britannica: World War I",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “World War I,” https://www.britannica.com/event/World-War-I。",
+  "url": "https://www.britannica.com/event/World-War-I"
+ },
+ {
+  "id": "britannica_world_war_ii",
+  "title": "Encyclopaedia Britannica: World War II",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “World War II,” https://www.britannica.com/event/World-War-II。",
+  "url": "https://www.britannica.com/event/World-War-II"
+ },
+ {
+  "id": "britannica_holocaust",
+  "title": "Encyclopaedia Britannica: Holocaust",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Holocaust,” https://www.britannica.com/event/Holocaust。",
+  "url": "https://www.britannica.com/event/Holocaust"
+ },
+ {
+  "id": "cass_wwi_laborers",
+  "title": "中国社会科学院近代史研究所：高文俭《“胜而被辱”——不能忘却的一战记忆》",
+  "kind": "scholarly",
+  "kindLabel": "学术",
+  "citation": "高文俭：《“胜而被辱”——不能忘却的一战记忆》，中国社会科学院近代史研究所网站，2021年1月28日。",
+  "note": "记一战期间英法在华招募约14万华工、约7万华工赴俄的历史。",
+  "url": "http://jds.cssn.cn/newzxdt/202101/t20210128_5298820.shtml"
+ },
+ {
+  "id": "britannica_korea",
+  "title": "Encyclopaedia Britannica: Korea",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Korea,” https://www.britannica.com/place/Korea。",
+  "note": "朝鲜半岛历史、三国时代、高丽、朝鲜王朝、日本殖民与战后分治的概览。",
+  "url": "https://www.britannica.com/place/Korea"
+ },
+ {
+  "id": "britannica_korean_war",
+  "title": "Encyclopaedia Britannica: Korean War",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Korean War,” https://www.britannica.com/event/Korean-War。",
+  "url": "https://www.britannica.com/event/Korean-War"
+ },
+ {
+  "id": "korea_history_net",
+  "title": "韩国国史编纂委员会《우리역사넷》",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "National Institute of Korean History, “우리역사넷” (Korean History On-line), https://contents.history.go.kr/。",
+  "note": "韩国国史编纂委员会制作运营的韩国史普及与教育网站。",
+  "url": "https://contents.history.go.kr/"
+ },
+ {
+  "id": "samguk_sagi",
+  "title": "金富轼《三国史记》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "金富轼：《三国史记》，1145年成书；韩国国史编纂委员会校勘本。",
+  "note": "高句丽、百济、新罗三国的纪年与列传，是三国史的基本史源之一；早期建国年代带有传说色彩。",
+  "url": "https://db.history.go.kr/"
+ },
+ {
+  "id": "samguk_yusa",
+  "title": "一然《三国遗事》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "一然：《三国遗事》，1281年成书；韩国国史编纂委员会校勘本。",
+  "note": "保存檀君神话、古朝鲜传说及三国佛教、文化史料。",
+  "url": "https://db.history.go.kr/"
+ },
+ {
+  "id": "goryeosa",
+  "title": "《高丽史》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "《高丽史》，朝鲜王朝官修，1451年成书；韩国国史编纂委员会校勘本。",
+  "note": "高丽王朝编制的纪传体官史，含世家、志、列传。",
+  "url": "https://db.history.go.kr/"
+ },
+ {
+  "id": "joseon_sillok",
+  "title": "《朝鲜王朝实录》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "《朝鲜王朝实录》，朝鲜王朝官修；韩国国史编纂委员会校勘本。",
+  "note": "朝鲜王朝按年月日记载的编年实录，是朝鲜时代政治、外交、制度与社会的基本史料。",
+  "url": "https://db.history.go.kr/"
+ },
+ {
+  "id": "britannica_japan",
+  "title": "Encyclopaedia Britannica: Japan",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Japan,” https://www.britannica.com/place/Japan。",
+  "note": "日本古代至现代政治、社会与文化概览。",
+  "url": "https://www.britannica.com/place/Japan"
+ },
+ {
+  "id": "nihon_shoki",
+  "title": "《日本书纪》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "舍人亲王等：《日本书纪》，720年成书；国史大系本。",
+  "url": null
+ },
+ {
+  "id": "un_imtfe",
+  "title": "United Nations International Law Commission: International Military Tribunal for the Far East",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "United Nations, International Law Commission, Special Proclamation by the Supreme Commander for the Allied Powers at Tokyo (19 January 1946) and Charter of the International Military Tribunal for the Far East, A/CN.4/368.",
+  "note": "联合国国际法委员会文件，收录远东国际军事法庭的设立通告与宪章。",
+  "url": "https://legal.un.org/ilc/documentation/english/a_cn4_368.pdf"
+ },
+ {
+  "id": "unesco_nanjing",
+  "title": "UNESCO Memory of the World: Documents of Nanjing Massacre",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "UNESCO, International Memory of the World Register, Documents of Nanjing Massacre (2015).",
+  "note": "联合国教科文组织世界记忆名录中的南京大屠杀档案。",
+  "url": "https://www.unesco.org/sites/default/files/china_nanjing_en.pdf"
+ },
+ {
+  "id": "un_cedaw_japan",
+  "title": "United Nations Committee on the Elimination of Discrimination against Women: Japan’s ninth periodic report (2024)",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "United Nations, Committee on the Elimination of Discrimination against Women, consideration of the ninth periodic report of Japan, 31 October 2024, G24/194/78.",
+  "note": "联合国消除对妇女歧视委员会审议日本第九次定期报告的文件，涉及“慰安妇”问题。",
+  "url": "https://documents.un.org/doc/undoc/gen/g24/194/78/pdf/g2419478.pdf"
+ },
+ {
+  "id": "ccps_china_theater",
+  "title": "中共中央党校（国家行政学院）：《正确二战史观视野下的中国战区》",
+  "kind": "scholarly",
+  "kindLabel": "学术",
+  "citation": "《正确二战史观视野下的中国战区》，《党史研究与教学》2025年第6期（总第308期），第4—21页；中共中央党校（国家行政学院）网站，2025年12月25日。",
+  "url": "https://jgk.ccps.gov.cn/item/itemDetail/90115.shtml"
+ },
+ {
+  "id": "ccps_war_resistance",
+  "title": "中共中央党校（国家行政学院）：《弘扬伟大抗战精神 砥砺新时代奋进力量（上）》",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "冉昊：《弘扬伟大抗战精神 砥砺新时代奋进力量（上）》，中共中央党校（国家行政学院）网络课程，2025年8月22日。",
+  "url": "https://e-cda.cn/portal/course_detail.do?menu=clazz&courseId=13717"
+ },
+ {
+  "id": "iwm_east_asia",
+  "title": "Imperial War Museums: Britain’s War in East Asia",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "Imperial War Museums, “Britain’s War in East Asia,” https://www.iwm.org.uk/history/second-world-war/war-against-japan/britains-war-east-asia。",
+  "url": "https://www.iwm.org.uk/history/second-world-war/war-against-japan/britains-war-east-asia"
+ },
+ {
+  "id": "iwm_singapore",
+  "title": "Imperial War Museums: Why Did Singapore Fall?",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "Imperial War Museums, “Why Did Singapore Fall?,” https://www.iwm.org.uk/history/second-world-war/war-against-japan/why-did-singapore-fall。",
+  "url": "https://www.iwm.org.uk/history/second-world-war/war-against-japan/why-did-singapore-fall"
+ },
+ {
+  "id": "iwm_burma",
+  "title": "Imperial War Museums: Burma Campaign",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "Imperial War Museums, “Burma Campaign,” https://www.iwm.org.uk/history/second-world-war/war-against-japan/burma-campaign。",
+  "url": "https://www.iwm.org.uk/history/second-world-war/war-against-japan/burma-campaign"
+ },
+ {
+  "id": "iwm_comfort",
+  "title": "Imperial War Museums: Sexual Slavery in Japan",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "Imperial War Museums, “Sexual Slavery in Japan,” https://www.iwm.org.uk/history/second-world-war/war-against-japan/comfort-system。",
+  "url": "https://www.iwm.org.uk/history/second-world-war/war-against-japan/comfort-system"
+ },
+ {
+  "id": "nlb_sookching",
+  "title": "National Library Board Singapore: Operation Sook Ching",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "National Library Board Singapore, “Operation Sook Ching,” https://www.nlb.gov.sg/main/article-detail?cmsuuid=cc4da337-3bcd-4f96-bdc6-5210646bdd90。",
+  "url": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=cc4da337-3bcd-4f96-bdc6-5210646bdd90"
+ },
+ {
+  "id": "awm_burma_railway",
+  "title": "Australian War Memorial: F Force on the Burma–Thailand Railway",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "Australian War Memorial, “F Force on the Burma–Thailand Railway,” https://wm.awm.gov.au/read/burma-thailand-railway。",
+  "url": "https://wm.awm.gov.au/read/burma-thailand-railway"
+ },
+ {
+  "id": "niod_japanese_occupation",
+  "title": "NIOD: The Japanese Occupation and Pacific War (in numbers)",
+  "kind": "scholarly",
+  "kindLabel": "学术",
+  "citation": "NIOD Institute for War, Holocaust and Genocide Studies, “The Japanese Occupation and Pacific War (in numbers),” https://www.niod.nl/en/questions/the-japanese-occupation-and-pacific-war-in-numbers/。",
+  "url": "https://www.niod.nl/en/questions/the-japanese-occupation-and-pacific-war-in-numbers/"
+ },
+ {
+  "id": "national_ww2_museum_bataan",
+  "title": "The National WWII Museum: Battle of Bataan",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "The National WWII Museum, “Battle of Bataan,” https://www.nationalww2museum.org/war/topics/battle-bataan-death-march。",
+  "url": "https://www.nationalww2museum.org/war/topics/battle-bataan-death-march"
+ },
+ {
+  "id": "britannica_vietnam",
+  "title": "Encyclopaedia Britannica: Vietnam",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Vietnam,” https://www.britannica.com/place/Vietnam。",
+  "note": "越南历史、政治、社会与文化的通览条目。",
+  "url": "https://www.britannica.com/place/Vietnam"
+ },
+ {
+  "id": "britannica_laos",
+  "title": "Encyclopaedia Britannica: Laos",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Laos,” https://www.britannica.com/place/Laos。",
+  "note": "老挝历史、政治、社会与文化的通览条目。",
+  "url": "https://www.britannica.com/place/Laos"
+ },
+ {
+  "id": "britannica_thailand",
+  "title": "Encyclopaedia Britannica: Thailand",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Thailand,” https://www.britannica.com/place/Thailand。",
+  "note": "泰国历史、政治、社会与文化的通览条目。",
+  "url": "https://www.britannica.com/place/Thailand"
+ },
+ {
+  "id": "britannica_cambodia",
+  "title": "Encyclopaedia Britannica: Cambodia",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Cambodia,” https://www.britannica.com/place/Cambodia。",
+  "note": "柬埔寨历史、政治、社会与文化的通览条目。",
+  "url": "https://www.britannica.com/place/Cambodia"
+ },
+ {
+  "id": "britannica_philippines",
+  "title": "Encyclopaedia Britannica: Philippines",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Philippines,” https://www.britannica.com/place/Philippines。",
+  "note": "菲律宾历史、政治、社会与文化的通览条目。",
+  "url": "https://www.britannica.com/place/Philippines"
+ },
+ {
+  "id": "britannica_myanmar",
+  "title": "Encyclopaedia Britannica: Myanmar",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Myanmar,” https://www.britannica.com/place/Myanmar。",
+  "note": "缅甸历史、政治、社会与文化的通览条目。",
+  "url": "https://www.britannica.com/place/Myanmar"
+ },
+ {
+  "id": "britannica_malaysia",
+  "title": "Encyclopaedia Britannica: Malaysia",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Malaysia,” https://www.britannica.com/place/Malaysia。",
+  "note": "马来西亚历史、政治、社会与文化的通览条目。",
+  "url": "https://www.britannica.com/place/Malaysia"
+ },
+ {
+  "id": "britannica_singapore",
+  "title": "Encyclopaedia Britannica: Singapore",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Singapore,” https://www.britannica.com/place/Singapore。",
+  "note": "新加坡历史、政治、社会与文化的通览条目。",
+  "url": "https://www.britannica.com/place/Singapore"
+ },
+ {
+  "id": "britannica_indonesia",
+  "title": "Encyclopaedia Britannica: Indonesia",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Indonesia,” https://www.britannica.com/place/Indonesia。",
+  "note": "印度尼西亚历史、政治、社会与文化的通览条目。",
+  "url": "https://www.britannica.com/place/Indonesia"
+ },
+ {
+  "id": "britannica_brunei",
+  "title": "Encyclopaedia Britannica: Brunei",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Brunei,” https://www.britannica.com/place/Brunei。",
+  "note": "文莱历史、政治、社会与文化的通览条目。",
+  "url": "https://www.britannica.com/place/Brunei"
+ },
+ {
+  "id": "britannica_timor_leste",
+  "title": "Encyclopaedia Britannica: Timor-Leste",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Timor-Leste,” https://www.britannica.com/place/Timor-Leste。",
+  "note": "东帝汶历史、政治、社会与文化的通览条目。",
+  "url": "https://www.britannica.com/place/Timor-Leste"
+ },
+ {
+  "id": "zhenla_fengtu_ji",
+  "title": "周达观《真腊风土记》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "周达观：《真腊风土记》，元贞元年（1295）随使真腊，1296—1297年留居；中华书局校注本。",
+  "note": "元代使节周达观对真腊（吴哥王朝）都城、社会、物产与贸易的实地记录。",
+  "url": null
+ },
+ {
+  "id": "studytimes_thailand",
+  "title": "学习时报：古代历史上的中泰友好交往",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "方天建：《古代历史上的中泰友好交往》，《学习时报》2025年7月4日。",
+  "note": "中央党校（国家行政学院）主办《学习时报》网站文章，利用《明太祖实录》等文献梳理中泰早期交往。",
+  "url": "https://www.studytimes.cn/wscy/202507/t20250704_81488.html"
+ },
+ {
+  "id": "macaumemory_philippines",
+  "title": "澳门记忆：菲律宾西班牙军队进攻马尼拉城外帕的中国城，大规模屠杀华人",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "澳门记忆项目：“菲律宾西班牙军队进攻马尼拉城外帕的中国城，大规模屠杀华人”，https://www.macaumemory.mo/entries_861a605eec974ae998890e858ecb3930。",
+  "note": "记1603年（万历三十一年）马尼拉西班牙殖民当局屠杀华人的事件。",
+  "url": "https://www.macaumemory.mo/entries_861a605eec974ae998890e858ecb3930"
+ },
+ {
+  "id": "jseas_lanxang",
+  "title": "Journal of Asian History: The Limits of Empire: The Ming Dynasty and the Lān Xāng Kingdom (1402–1613)",
+  "kind": "scholarly",
+  "kindLabel": "学术",
+  "citation": "Zhang Chen, “The Limits of Empire: A Study of the Relationship between the Ming Dynasty and the Lān Xāng Kingdom (1402–1613),” Journal of Asian History 59 (2025).",
+  "note": "研究1402—1613年明朝与老挝澜沧王国的朝贡、使节与政治关系，指出澜沧于1402年首次遣使明朝。",
+  "url": "https://jah.harrassowitz-library.com/article/JAH/2025/1-2/6"
+ },
+ {
+  "id": "yantie_lun",
+  "title": "桓宽《盐铁论》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "桓宽：《盐铁论》，中华书局点校本。",
+  "note": "西汉昭帝始元六年（前81年）盐铁会议的记录与贤良文学、桑弘羊论辩，是研究西汉财政、工商与边疆政策的核心文献。",
+  "url": "https://zh.wikisource.org/wiki/鹽鐵論"
+ },
+ {
+  "id": "mengxi_bitan",
+  "title": "沈括《梦溪笔谈》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "沈括：《梦溪笔谈》，中华书局校证本。",
+  "note": "北宋科技与见闻笔记，卷18《技艺》记载布衣毕昇用胶泥活字印刷的方法。",
+  "url": "https://zh.wikisource.org/wiki/夢溪筆談"
+ },
+ {
+  "id": "xiyuan_jilu",
+  "title": "宋慈《洗冤集录》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "宋慈：《洗冤集录》，中华书局校注本。",
+  "note": "南宋法医检验著作，系统记录验尸、验伤、急救与勘验程序，是世界较早的系统法医学文献之一。",
+  "url": "https://zh.wikisource.org/wiki/洗冤集錄"
+ },
+ {
+  "id": "bencao_gangmu",
+  "title": "李时珍《本草纲目》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "李时珍：《本草纲目》，人民卫生出版社校注本。",
+  "note": "李时珍在明万历年间编成的药物学巨著，收录药物、方剂与植物、矿物、动物知识；万历二十四年（1596）首次刊行。",
+  "url": "https://zh.wikisource.org/wiki/本草綱目"
+ },
+ {
+  "id": "tiangong_kaiwu",
+  "title": "宋应星《天工开物》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "宋应星：《天工开物》，中华书局校注本。",
+  "note": "明末科技著作，记述农业、纺织、制盐、冶铸、造纸、兵器、舟车等生产技术；崇祯十年（1637）初刊。",
+  "url": "https://zh.wikisource.org/wiki/天工開物"
+ },
+ {
+  "id": "ming_muzong_shilu",
+  "title": "《明穆宗实录》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "《明穆宗实录》，中央研究院历史语言研究所校印本。",
+  "note": "记录明穆宗隆庆年间朝政、财政、海禁与对外关系；隆庆开关的相关讨论见其中。",
+  "url": null
+ },
+ {
+  "id": "britannica_ancient_egypt",
+  "title": "Encyclopaedia Britannica: Ancient Egypt",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Ancient Egypt,” https://www.britannica.com/place/ancient-Egypt。",
+  "note": "古埃及通史条目，包含中王国、新王国、拉美西斯二世等分期与年代。",
+  "url": "https://www.britannica.com/place/ancient-Egypt"
+ },
+ {
+  "id": "britannica_mesopotamia",
+  "title": "Encyclopaedia Britannica: Mesopotamia",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Mesopotamia,” https://www.britannica.com/place/Mesopotamia-historical-region-Asia。",
+  "note": "两河流域古代文明通览，包含苏美尔、巴比伦、亚述与楔形文字法律传统。",
+  "url": "https://www.britannica.com/place/Mesopotamia-historical-region-Asia"
+ },
+ {
+  "id": "britannica_hammurabi",
+  "title": "Encyclopaedia Britannica: Hammurabi",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Hammurabi,” https://www.britannica.com/biography/Hammurabi。",
+  "note": "巴比伦国王汉谟拉比及其法典条目的传记与年代说明。",
+  "url": "https://www.britannica.com/biography/Hammurabi"
+ },
+ {
+  "id": "britannica_india",
+  "title": "Encyclopaedia Britannica: India",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “India,” https://www.britannica.com/place/India。",
+  "note": "印度历史与文明通览，涵盖吠陀时期、孔雀王朝、笈多王朝、德里苏丹国、莫卧儿帝国与近现代。",
+  "url": "https://www.britannica.com/place/India"
+ },
+ {
+  "id": "britannica_maurya",
+  "title": "Encyclopaedia Britannica: Chandragupta",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Chandragupta,” https://www.britannica.com/biography/Chandragupta。",
+  "note": "孔雀王朝创立者旃陀罗笈多的传记与帝国建立背景。",
+  "url": "https://www.britannica.com/biography/Chandragupta"
+ },
+ {
+  "id": "britannica_ashoka",
+  "title": "Encyclopaedia Britannica: Ashoka",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Ashoka,” https://www.britannica.com/summary/Ashoka。",
+  "note": "孔雀王朝阿育王的统治、佛教护持与石刻诏书概要。",
+  "url": "https://www.britannica.com/summary/Ashoka"
+ },
+ {
+  "id": "britannica_gupta",
+  "title": "Encyclopaedia Britannica: Gupta dynasty",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Gupta dynasty,” https://www.britannica.com/topic/Gupta-dynasty。",
+  "note": "笈多王朝的政治、文化与科学成就条目。",
+  "url": "https://www.britannica.com/topic/Gupta-dynasty"
+ },
+ {
+  "id": "britannica_islamic_world",
+  "title": "Encyclopaedia Britannica: Islamic world",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Islamic world,” https://www.britannica.com/topic/Islamic-world。",
+  "note": "伊斯兰世界的兴起、哈里发国家、阿拔斯王朝、贸易与知识网络通览。",
+  "url": "https://www.britannica.com/topic/Islamic-world"
+ },
+ {
+  "id": "britannica_mongol_empire",
+  "title": "Encyclopaedia Britannica: Mongol empire",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Mongol empire,” https://www.britannica.com/place/Mongol-empire。",
+  "note": "1206年成吉思汗建立大蒙古国及其后在欧亚大陆的扩张。",
+  "url": "https://www.britannica.com/place/Mongol-empire"
+ },
+ {
+  "id": "britannica_delhi_sultanate",
+  "title": "Encyclopaedia Britannica: Delhi sultanate",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Delhi sultanate,” https://www.britannica.com/place/Delhi-sultanate。",
+  "note": "1206—1526年德里苏丹国的政治史与北印度伊斯兰王朝。",
+  "url": "https://www.britannica.com/place/Delhi-sultanate"
+ },
+ {
+  "id": "britannica_mali",
+  "title": "Encyclopaedia Britannica: Mali empire",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Mali empire,” https://www.britannica.com/place/Mali-historical-empire-Africa。",
+  "note": "西非马里帝国的兴起、贸易、宗教与曼萨·穆萨时期的繁荣。",
+  "url": "https://www.britannica.com/place/Mali-historical-empire-Africa"
+ },
+ {
+  "id": "britannica_mansa_musa",
+  "title": "Encyclopaedia Britannica: Mūsā I of Mali",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Mūsā I of Mali,” https://www.britannica.com/biography/Musa-I-of-Mali。",
+  "note": "马里帝国曼萨·穆萨的朝觐、黄金与西非—地中海贸易。",
+  "url": "https://www.britannica.com/biography/Musa-I-of-Mali"
+ },
+ {
+  "id": "britannica_ethiopia",
+  "title": "Encyclopaedia Britannica: History of Ethiopia",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “History of Ethiopia,” https://www.britannica.com/topic/history-of-Ethiopia。",
+  "note": "埃塞俄比亚历史通览，包含阿克苏姆王国及其红海贸易。",
+  "url": "https://www.britannica.com/topic/history-of-Ethiopia"
+ },
+ {
+  "id": "britannica_great_zimbabwe",
+  "title": "Encyclopaedia Britannica: Great Zimbabwe",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Great Zimbabwe,” https://www.britannica.com/place/Great-Zimbabwe。",
+  "note": "南部非洲大津巴布韦石构遗址的年代、贸易与政治经济。",
+  "url": "https://www.britannica.com/place/Great-Zimbabwe"
+ },
+ {
+  "id": "britannica_maya",
+  "title": "Encyclopaedia Britannica: Maya",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Maya,” https://www.britannica.com/topic/Maya-people。",
+  "note": "玛雅文明的前古典、古典与后古典时期，包含古典期城邦与历法。",
+  "url": "https://www.britannica.com/topic/Maya-people"
+ },
+ {
+  "id": "britannica_aztec",
+  "title": "Encyclopaedia Britannica: Aztec",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Aztec,” https://www.britannica.com/topic/Aztec。",
+  "note": "阿兹特克文明的城邦、特诺奇蒂特兰与西班牙征服。",
+  "url": "https://www.britannica.com/topic/Aztec"
+ },
+ {
+  "id": "britannica_tenochtitlan",
+  "title": "Encyclopaedia Britannica: Tenochtitlán",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Tenochtitlán,” https://www.britannica.com/place/Tenochtitlan。",
+  "note": "特诺奇蒂特兰的建城、城市结构与西班牙征服。",
+  "url": "https://www.britannica.com/place/Tenochtitlan"
+ },
+ {
+  "id": "britannica_inca",
+  "title": "Encyclopaedia Britannica: Inca",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Inca,” https://www.britannica.com/topic/Inca。",
+  "note": "印加帝国的扩张、库斯科、道路与行政体系。",
+  "url": "https://www.britannica.com/topic/Inca"
+ },
+ {
+  "id": "britannica_slave_trade",
+  "title": "Encyclopaedia Britannica: transatlantic slave trade",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Transatlantic slave trade,” https://www.britannica.com/topic/transatlantic-slave-trade。",
+  "note": "大西洋奴隶贸易的规模、路线、废止与人口后果。",
+  "url": "https://www.britannica.com/topic/transatlantic-slave-trade"
+ },
+ {
+  "id": "britannica_mughal",
+  "title": "Encyclopaedia Britannica: Mughal Empire",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Mughal Empire,” https://www.britannica.com/place/Mughal-Empire。",
+  "note": "莫卧儿帝国的建立、阿克巴改革、文化与殖民扩张。",
+  "url": "https://www.britannica.com/place/Mughal-Empire"
+ },
+ {
+  "id": "britannica_plassey",
+  "title": "Encyclopaedia Britannica: Battle of Plassey",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Battle of Plassey,” https://www.britannica.com/event/Battle-of-Plassey。",
+  "note": "1757年普拉西战役与英国东印度公司在孟加拉扩张的关键事件。",
+  "url": "https://www.britannica.com/event/Battle-of-Plassey"
+ },
+ {
+  "id": "britannica_american_revolution",
+  "title": "Encyclopaedia Britannica: American Revolution",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “American Revolution,” https://www.britannica.com/event/American-Revolution。",
+  "note": "北美十三殖民地独立战争、建国与革命后果。",
+  "url": "https://www.britannica.com/event/American-Revolution"
+ },
+ {
+  "id": "britannica_haitian_revolution",
+  "title": "Encyclopaedia Britannica: Haitian Revolution",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Haitian Revolution,” https://www.britannica.com/event/Haitian-Revolution。",
+  "note": "圣多明各奴隶起义、海地独立与加勒比奴隶制的冲击。",
+  "url": "https://www.britannica.com/event/Haitian-Revolution"
+ },
+ {
+  "id": "britannica_latin_america",
+  "title": "Encyclopaedia Britannica: Wars of independence, Latin American history",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Wars of independence, Latin American history,” https://www.britannica.com/event/wars-of-independence-Latin-American-history。",
+  "note": "19世纪初拉丁美洲独立战争的背景、进程与政治后果。",
+  "url": "https://www.britannica.com/event/wars-of-independence-Latin-American-history"
+ },
+ {
+  "id": "britannica_scramble_africa",
+  "title": "Encyclopaedia Britannica: Scramble for Africa",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Scramble for Africa,” https://www.britannica.com/event/Scramble-for-Africa。",
+  "note": "1880年代欧洲列强对非洲的瓜分、柏林会议与殖民边界。",
+  "url": "https://www.britannica.com/event/Scramble-for-Africa"
+ },
+ {
+  "id": "britannica_great_depression",
+  "title": "Encyclopaedia Britannica: Great Depression",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “Great Depression,” https://www.britannica.com/event/Great-Depression。",
+  "note": "1929年经济危机的起源、传播与政治社会后果。",
+  "url": "https://www.britannica.com/event/Great-Depression"
+ },
+ {
+  "id": "britannica_league_of_nations",
+  "title": "Encyclopaedia Britannica: League of Nations",
+  "kind": "reference",
+  "kindLabel": "参考",
+  "citation": "Encyclopaedia Britannica, “League of Nations,” https://www.britannica.com/topic/League-of-Nations。",
+  "note": "国际联盟的成立、成员国、安全机制与失败。",
+  "url": "https://www.britannica.com/topic/League-of-Nations"
+ },
+ {
+  "id": "un_history",
+  "title": "United Nations: History of the United Nations",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "United Nations, “History of the United Nations,” https://www.un.org/en/about-us/history-of-the-un。",
+  "note": "联合国官方历史页面，记述1945年旧金山会议与联合国成立。",
+  "url": "https://www.un.org/en/about-us/history-of-the-un"
+ },
+ {
+  "id": "zhenguan_zhengyao",
+  "title": "吴兢《贞观政要》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "吴兢：《贞观政要》，上海古籍出版社点校本。",
+  "note": "唐玄宗时史臣吴兢编撰的贞观朝政论汇编，分类记述唐太宗与魏征、房玄龄等大臣的问答，是研究贞观之治与魏征谏诤的主要文献。",
+  "url": "https://ctext.org/zhenguan-zhengyao/zhs"
+ },
+ {
+  "id": "fan_nianpu",
+  "title": "楼钥《范文正公年谱》",
+  "kind": "primary",
+  "kindLabel": "年谱",
+  "citation": "楼钥：《范文正公年谱》，收入《范文正公集》附录。",
+  "note": "宋人楼钥编次的范仲淹年谱，记其生卒、科第、宦迹与迁贬，是范仲淹生平的基础编年资料。",
+  "url": null
+ },
+ {
+  "id": "fan_wenzheng_gong_ji",
+  "title": "《范文正公集》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "范仲淹：《范文正公集》，四部丛刊本。",
+  "note": "范仲淹诗文与奏议的通行合集，收录《岳阳楼记》《渔家傲·秋思》等作品。",
+  "url": null
+ },
+ {
+  "id": "wang_anshi_ji",
+  "title": "王安石《临川先生文集》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "王安石：《临川先生文集》，中华书局点校本。",
+  "note": "王安石诗文与政论总集，收录《上仁宗皇帝言事书》《答司马谏议书》《泊船瓜洲》等。",
+  "url": null
+ },
+ {
+  "id": "wang_anshi_nianpu",
+  "title": "蔡上翔《王荆公年谱考略》",
+  "kind": "scholarly",
+  "kindLabel": "年谱",
+  "citation": "蔡上翔：《王荆公年谱考略》，上海人民出版社点校本。",
+  "note": "清人蔡上翔为王安石编年的考订著作，辨析其生平行事与变法年代。",
+  "url": null
+ },
+ {
+  "id": "su_shi_wenji",
+  "title": "苏轼《苏轼文集》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "苏轼：《苏轼文集》，中华书局点校本。",
+  "note": "苏轼散文、赋、奏议、书信等汇编，收录《赤壁赋》《答谢民师书》等。",
+  "url": null
+ },
+ {
+  "id": "su_shi_shiji",
+  "title": "苏轼《苏轼诗集》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "苏轼：《苏轼诗集》，中华书局点校本。",
+  "note": "苏轼诗歌汇编，收录《题西林壁》《饮湖上初晴后雨》等。",
+  "url": null
+ },
+ {
+  "id": "su_shi_nianpu",
+  "title": "孔凡礼《苏轼年谱》",
+  "kind": "scholarly",
+  "kindLabel": "年谱",
+  "citation": "孔凡礼：《苏轼年谱》，中华书局1998年版。",
+  "note": "今人编纂的苏轼年谱，按年考订其行踪、交游、贬谪与创作。",
+  "url": null
+ },
+ {
+  "id": "yu_qian_ji",
+  "title": "《于忠肃公集》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "于谦：《于忠肃公集》，四部丛刊本。",
+  "note": "于谦诗文与奏议合集，收录《石灰吟》《咏煤炭》等署名作品；部分诗作的著作权与文字有异说。",
+  "url": null
+ },
+ {
+  "id": "chouhai_tubian",
+  "title": "郑若曾《筹海图编》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "郑若曾：《筹海图编》，中华书局点校本。",
+  "note": "明代海防与倭寇研究图籍，由胡宗宪任浙江总督时主持、郑若曾等编纂，保留东南沿海防务与倭寇活动资料。",
+  "url": null
+ },
+ {
+  "id": "zeng_nianpu",
+  "title": "黎庶昌《曾国藩年谱》",
+  "kind": "primary",
+  "kindLabel": "年谱",
+  "citation": "黎庶昌：《曾国藩年谱》，岳麓书社点校本。",
+  "note": "清末黎庶昌编次的曾国藩年谱，记其科第、团练、湘军与督抚经历。",
+  "url": null
+ },
+ {
+  "id": "zeng_wenzheng_gong_ji",
+  "title": "《曾文正公全集》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "曾国藩：《曾文正公全集》，岳麓书社点校本。",
+  "note": "曾国藩家书、奏稿、日记、文集等汇编，收录《讨粤匪檄》等。",
+  "url": null
+ },
+ {
+  "id": "hu_shi_quanji",
+  "title": "《胡适全集》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "胡适：《胡适全集》，安徽教育出版社2003年版。",
+  "note": "胡适著作总集，收录《文学改良刍议》《尝试集》《中国哲学史大纲》等。",
+  "url": null
+ },
+ {
+  "id": "hushih_memorial",
+  "title": "中央研究院胡适纪念馆：胡适先生略传",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "中央研究院胡适纪念馆：“胡适先生略传”，https://hushih.mh.sinica.edu.tw/Hushih_Content?mid=116。",
+  "note": "胡适纪念馆官方生平略传，记其出生、求学、任教、驻美与晚年。",
+  "url": "https://hushih.mh.sinica.edu.tw/Hushih_Content?mid=116"
+ },
+ {
+  "id": "yudafu_quanji",
+  "title": "《郁达夫全集》",
+  "kind": "primary",
+  "kindLabel": "典籍",
+  "citation": "郁达夫：《郁达夫全集》，浙江大学出版社2007年版。",
+  "note": "郁达夫小说、散文、诗词与书信总集，收录《沉沦》《故都的秋》等。",
+  "url": null
+ },
+ {
+  "id": "chinawriter_yudafu",
+  "title": "中国作家网：郁达夫",
+  "kind": "official",
+  "kindLabel": "机构",
+  "citation": "中国作家网：“郁达夫”，http://www.chinawriter.com.cn/xdzj/168.shtml。",
+  "note": "中国作家网现代作家资料页，记郁达夫生卒、留学、创造社与南洋经历。",
+  "url": "http://www.chinawriter.com.cn/xdzj/168.shtml"
+ }
+]

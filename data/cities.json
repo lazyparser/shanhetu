@@ -1,0 +1,1161 @@
+{
+ "meta": {
+  "title": "山河纪年 · 城市沿革",
+  "note": "每条名称记录对应“当时最常用的城名或政区名”，并非全部并存的行政层级名称。区间之外不在地图上标注该城。",
+  "blankPolicy": "尚未查明起讫年代的名称不予补写，保留待补。"
+ },
+ "cities": [
+  {
+   "id": "xian",
+   "modern": "西安",
+   "coords": [
+    108.94,
+    34.34
+   ],
+   "priority": 1,
+   "region": "关中",
+   "summary": "西周丰镐、秦咸阳与汉唐长安所在区域。今日西安之名始于明洪武二年（1369）改奉元路为西安府；城址与政区名称历经多次变迁。",
+   "nameNote": "仅列主要城名/政区名；同一时期可能另有县、府、路等并存的名称。",
+   "records": [
+    {
+     "name": "丰镐",
+     "from": -1046,
+     "to": -771,
+     "note": "西周都城丰京、镐京，在今西安西南沣河两岸；与后世长安城并非同一城址。",
+     "sources": [
+      {
+       "id": "shiji",
+       "loc": "卷4《周本纪》"
+      },
+      {
+       "id": "xian_history",
+       "loc": "建置沿革"
+      }
+     ]
+    },
+    {
+     "name": "长安",
+     "from": -202,
+     "to": 9,
+     "note": "汉高祖定都长安；城位于今西安西北。",
+     "sources": [
+      {
+       "id": "shiji",
+       "loc": "卷8《高祖本纪》"
+      },
+      {
+       "id": "xian_history",
+       "loc": "建置沿革"
+      }
+     ]
+    },
+    {
+     "name": "常安",
+     "from": 9,
+     "to": 25,
+     "note": "王莽建立新朝，改长安为常安。",
+     "sources": [
+      {
+       "id": "hanshu",
+       "loc": "卷99《王莽传》"
+      }
+     ]
+    },
+    {
+     "name": "长安",
+     "from": 25,
+     "to": 1369,
+     "note": "东汉、隋、唐等朝沿用长安之名；隋建大兴城，唐复称长安。",
+     "sources": [
+      {
+       "id": "xian_history",
+       "loc": "建置沿革"
+      }
+     ]
+    },
+    {
+     "name": "西安",
+     "from": 1369,
+     "to": null,
+     "note": "明洪武二年（1369）改奉元路为西安府，“西安”之名由此而来；1928年设市。",
+     "sources": [
+      {
+       "id": "xian_history",
+       "loc": "建置沿革"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "xian_history",
+     "loc": "建置沿革"
+    }
+   ]
+  },
+  {
+   "id": "luoyang",
+   "modern": "洛阳",
+   "coords": [
+    112.45,
+    34.62
+   ],
+   "priority": 1,
+   "region": "中原",
+   "summary": "洛水之北的千年古都。西周成周、东周王城、东汉雒阳、隋唐东都、武周神都均在此，曹魏以后“洛阳”之写作也逐渐固定。",
+   "nameNote": "东汉“雒阳”与曹魏以后的“洛阳”为同一城市的不同写法；隋唐东都、武周神都为别称。",
+   "records": [
+    {
+     "name": "成周",
+     "from": -1040,
+     "to": -771,
+     "note": "周公营建洛邑，西周称成周；另有王城。",
+     "sources": [
+      {
+       "id": "luoyang_history",
+       "loc": "历史沿革"
+      }
+     ]
+    },
+    {
+     "name": "洛邑",
+     "from": -770,
+     "to": -249,
+     "note": "周平王东迁洛邑，东周以此为都；战国时秦庄襄王元年（前249）置三川郡。",
+     "sources": [
+      {
+       "id": "luoyang_history",
+       "loc": "历史沿革"
+      },
+      {
+       "id": "shiji",
+       "loc": "卷4《周本纪》"
+      }
+     ]
+    },
+    {
+     "name": "洛阳",
+     "from": -249,
+     "to": 25,
+     "note": "秦汉洛阳县；西汉都长安，洛阳为河南郡治。",
+     "sources": [
+      {
+       "id": "luoyang_history",
+       "loc": "历史沿革"
+      }
+     ]
+    },
+    {
+     "name": "雒阳",
+     "from": 25,
+     "to": 220,
+     "note": "东汉定都洛阳，因汉为火德，文献多写作“雒阳”。",
+     "sources": [
+      {
+       "id": "houhanshu",
+       "loc": "卷1上《光武帝纪》"
+      },
+      {
+       "id": "luoyang_history",
+       "loc": "历史沿革"
+      }
+     ]
+    },
+    {
+     "name": "洛阳",
+     "from": 220,
+     "to": null,
+     "note": "黄初元年（220）曹丕定都洛阳，变雒阳为洛阳；隋唐为东都，武周时称神都。",
+     "sources": [
+      {
+       "id": "luoyang_history",
+       "loc": "历史沿革"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "luoyang_history",
+     "loc": "历史沿革"
+    }
+   ]
+  },
+  {
+   "id": "beijing",
+   "modern": "北京",
+   "coords": [
+    116.4,
+    39.9
+   ],
+   "priority": 1,
+   "region": "华北",
+   "summary": "从燕都蓟城、辽南京、金中都、元大都到明清北京，北京的名称与都城地位层层累积。",
+   "nameNote": "北京地区在不同时期另有幽州、涿郡、析津府、顺天府等政区名；此处仅列主要城名/都城名。",
+   "records": [
+    {
+     "name": "蓟",
+     "from": -1046,
+     "to": 938,
+     "note": "西周封召公于燕，燕都蓟城；汉唐间为幽州等治所，城名与政区名多有更易。",
+     "sources": [
+      {
+       "id": "shiji",
+       "loc": "卷34《燕召公世家》"
+      },
+      {
+       "id": "beijing_history",
+       "loc": "建置沿革"
+      }
+     ]
+    },
+    {
+     "name": "南京（燕京）",
+     "from": 938,
+     "to": 1153,
+     "note": "辽会同元年（938）升幽州为南京，又号燕京，为陪都。",
+     "sources": [
+      {
+       "id": "beijing_history",
+       "loc": "建置沿革"
+      },
+      {
+       "id": "liaoshi",
+       "loc": "卷40《地理志四》"
+      }
+     ]
+    },
+    {
+     "name": "中都",
+     "from": 1153,
+     "to": 1272,
+     "note": "金贞元元年（1153）海陵王迁都燕京，改称中都。",
+     "sources": [
+      {
+       "id": "beijing_history",
+       "loc": "建置沿革"
+      },
+      {
+       "id": "jinshi",
+       "loc": "卷24《地理志上》"
+      }
+     ]
+    },
+    {
+     "name": "大都",
+     "from": 1272,
+     "to": 1368,
+     "note": "元至元九年（1272）命名新建都城为大都，定为京师。",
+     "sources": [
+      {
+       "id": "beijing_history",
+       "loc": "建置沿革"
+      },
+      {
+       "id": "yuanshi",
+       "loc": "卷58《地理志一》"
+      }
+     ]
+    },
+    {
+     "name": "北平",
+     "from": 1368,
+     "to": 1403,
+     "note": "明洪武元年（1368）改元大都为北平府。",
+     "sources": [
+      {
+       "id": "beijing_history",
+       "loc": "建置沿革"
+      },
+      {
+       "id": "mingshi",
+       "loc": "卷40《地理志一》"
+      }
+     ]
+    },
+    {
+     "name": "北京",
+     "from": 1403,
+     "to": 1928,
+     "note": "明永乐元年（1403）改北平为北京；永乐十九年（1421）正式迁都。清因之，称京师、顺天府。",
+     "sources": [
+      {
+       "id": "beijing_history",
+       "loc": "建置沿革"
+      },
+      {
+       "id": "mingshi",
+       "loc": "卷40《地理志一》"
+      }
+     ]
+    },
+    {
+     "name": "北平",
+     "from": 1928,
+     "to": 1949,
+     "note": "1928年国民政府改北京为北平。",
+     "sources": [
+      {
+       "id": "beijing_history",
+       "loc": "建置沿革"
+      }
+     ]
+    },
+    {
+     "name": "北京",
+     "from": 1949,
+     "to": null,
+     "note": "1949年9月中国人民政治协商会议决定定都北平，改名北京。",
+     "sources": [
+      {
+       "id": "beijing_history",
+       "loc": "建置沿革"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "beijing_history",
+     "loc": "建置沿革"
+    }
+   ]
+  },
+  {
+   "id": "nanjing",
+   "modern": "南京",
+   "coords": [
+    118.8,
+    32.06
+   ],
+   "priority": 1,
+   "region": "江南",
+   "summary": "金陵、秣陵、建业、建康、江宁、应天、南京——六朝古都与明清名城，名称几乎随每一次王朝更替而改易。",
+   "nameNote": "六朝时期建业/建康城位于今南京市区；江宁、应天等为不同时期的府州名。",
+   "records": [
+    {
+     "name": "金陵",
+     "from": -333,
+     "to": -210,
+     "note": "相传楚威王灭越后置金陵邑；具体年代与性质尚有讨论。",
+     "sources": [
+      {
+       "id": "nanjing_history",
+       "loc": "历史沿革"
+      }
+     ]
+    },
+    {
+     "name": "秣陵",
+     "from": -210,
+     "to": 229,
+     "note": "秦改金陵为秣陵县；东汉建安十六年（211）孙权移治秣陵，次年改称建业。",
+     "sources": [
+      {
+       "id": "nanjing_history",
+       "loc": "历史沿革"
+      }
+     ]
+    },
+    {
+     "name": "建业",
+     "from": 229,
+     "to": 313,
+     "note": "孙权称帝后以建业为都；西晋灭吴后仍称建业。",
+     "sources": [
+      {
+       "id": "nanjing_history",
+       "loc": "历史沿革"
+      },
+      {
+       "id": "sanguozhi",
+       "loc": "卷47《吴主传》"
+      }
+     ]
+    },
+    {
+     "name": "建康",
+     "from": 313,
+     "to": 589,
+     "note": "晋建兴元年（313）改建业为建康，东晋南朝皆都于此。",
+     "sources": [
+      {
+       "id": "nanjing_history",
+       "loc": "历史沿革"
+      },
+      {
+       "id": "jinshu",
+       "loc": "卷6《元帝纪》"
+      }
+     ]
+    },
+    {
+     "name": "江宁",
+     "from": 589,
+     "to": 1129,
+     "note": "隋灭陈后废建康，唐五代至北宋此地多称江宁、昇州；南唐都江宁府。",
+     "sources": [
+      {
+       "id": "nanjing_history",
+       "loc": "历史沿革"
+      }
+     ]
+    },
+    {
+     "name": "建康",
+     "from": 1129,
+     "to": 1356,
+     "note": "南宋建炎三年（1129）升江宁府为建康府，为陪都；元改为建康路、集庆路。",
+     "sources": [
+      {
+       "id": "nanjing_history",
+       "loc": "历史沿革"
+      }
+     ]
+    },
+    {
+     "name": "应天",
+     "from": 1356,
+     "to": 1368,
+     "note": "元至正十六年（1356）朱元璋攻取集庆，改称应天府。",
+     "sources": [
+      {
+       "id": "nanjing_history",
+       "loc": "历史沿革"
+      }
+     ]
+    },
+    {
+     "name": "南京",
+     "from": 1368,
+     "to": 1645,
+     "note": "洪武元年（1368）以应天府为南京，明朝在此建都，1421年后为留都。",
+     "sources": [
+      {
+       "id": "nanjing_history",
+       "loc": "历史沿革"
+      }
+     ]
+    },
+    {
+     "name": "江宁",
+     "from": 1645,
+     "to": 1912,
+     "note": "清顺治二年（1645）改应天府为江宁府，统辖今南京地区。",
+     "sources": [
+      {
+       "id": "nanjing_history",
+       "loc": "历史沿革"
+      },
+      {
+       "id": "qingshigao",
+       "loc": "卷58《地理志五》"
+      }
+     ]
+    },
+    {
+     "name": "南京",
+     "from": 1912,
+     "to": null,
+     "note": "1912年中华民国临时政府在南京成立；1927年国民政府定都南京，1928年设南京特别市。",
+     "sources": [
+      {
+       "id": "nanjing_history",
+       "loc": "历史沿革"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "nanjing_history",
+     "loc": "历史沿革"
+    }
+   ]
+  },
+  {
+   "id": "kaifeng",
+   "modern": "开封",
+   "coords": [
+    114.31,
+    34.8
+   ],
+   "priority": 2,
+   "region": "中原",
+   "summary": "魏都大梁、唐汴州、北宋东京开封府。城名由“大梁”“浚仪”“汴州”到“开封”，叠压着黄河冲积平原上的多座城址。",
+   "nameNote": "开封城址屡受黄河水患影响，宋以后多次淤毁、重修；此处仅列主要城名。",
+   "records": [
+    {
+     "name": "大梁",
+     "from": -361,
+     "to": -225,
+     "note": "魏惠王迁都大梁；前225年秦将王贲引河水灌城，魏亡。",
+     "sources": [
+      {
+       "id": "shiji",
+       "loc": "卷44《魏世家》"
+      },
+      {
+       "id": "kaifeng_history",
+       "loc": "历史沿革"
+      }
+     ]
+    },
+    {
+     "name": "浚仪",
+     "from": -225,
+     "to": 576,
+     "note": "秦改大梁为浚仪；西汉置浚仪县，此名沿用约八百年。",
+     "sources": [
+      {
+       "id": "kaifeng_history",
+       "loc": "历史沿革"
+      }
+     ]
+    },
+    {
+     "name": "汴州",
+     "from": 576,
+     "to": 960,
+     "note": "北周建德五年（576）改梁州为汴州，“汴”名由此始；唐、五代因之。",
+     "sources": [
+      {
+       "id": "kaifeng_history",
+       "loc": "历史沿革"
+      }
+     ]
+    },
+    {
+     "name": "开封",
+     "from": 960,
+     "to": null,
+     "note": "北宋定都开封，称东京开封府；金时称南京，明清为开封府。",
+     "sources": [
+      {
+       "id": "kaifeng_history",
+       "loc": "历史沿革"
+      },
+      {
+       "id": "songshi",
+       "loc": "卷85《地理志一》"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "kaifeng_history",
+     "loc": "历史沿革"
+    }
+   ]
+  },
+  {
+   "id": "hangzhou",
+   "modern": "杭州",
+   "coords": [
+    120.16,
+    30.27
+   ],
+   "priority": 2,
+   "region": "江南",
+   "summary": "秦钱唐县、隋杭州、南宋临安府。西湖与钱塘江之间的这座城，在南宋成为都城。",
+   "nameNote": "南宋“临安”与隋唐以来的“杭州”同城异名。",
+   "records": [
+    {
+     "name": "钱唐",
+     "from": -222,
+     "to": 589,
+     "note": "秦置钱唐县，属会稽郡；隋开皇九年（589）废钱唐郡置杭州。",
+     "sources": [
+      {
+       "id": "hangzhou_chgis",
+       "loc": "杭州沿革"
+      },
+      {
+       "id": "hangzhou_history",
+       "loc": "杭州概况"
+      }
+     ]
+    },
+    {
+     "name": "杭州",
+     "from": 589,
+     "to": 1129,
+     "note": "隋开皇九年（589）置杭州，“杭州”之名始此；唐、吴越、北宋因之。",
+     "sources": [
+      {
+       "id": "hangzhou_history",
+       "loc": "杭州概况"
+      },
+      {
+       "id": "hangzhou_chgis",
+       "loc": "杭州沿革"
+      }
+     ]
+    },
+    {
+     "name": "临安",
+     "from": 1129,
+     "to": 1276,
+     "note": "南宋建炎三年（1129）升杭州为临安府，绍兴八年（1138）正式定都临安。",
+     "sources": [
+      {
+       "id": "hangzhou_history",
+       "loc": "杭州概况"
+      }
+     ]
+    },
+    {
+     "name": "杭州",
+     "from": 1276,
+     "to": null,
+     "note": "元至元十三年（1276）改临安府为杭州路，杭州之名恢复。",
+     "sources": [
+      {
+       "id": "hangzhou_chgis",
+       "loc": "杭州沿革"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "hangzhou_history",
+     "loc": "杭州概况"
+    }
+   ]
+  },
+  {
+   "id": "guangzhou",
+   "modern": "广州",
+   "coords": [
+    113.26,
+    23.13
+   ],
+   "priority": 2,
+   "region": "岭南",
+   "summary": "任嚣筑番禺城，南越国都番禺；三国东吴分交州置广州，广州得名并沿用至今。",
+   "nameNote": "广州城址自秦汉番禺城以来大体未移；隋唐以后另有南海郡、广州路、广州府等称。",
+   "records": [
+    {
+     "name": "番禺",
+     "from": -214,
+     "to": 226,
+     "note": "秦始皇平定岭南，设南海郡，治番禺；南越国及汉南海郡皆都/治番禺。",
+     "sources": [
+      {
+       "id": "guangzhou_history",
+       "loc": "建置沿革"
+      },
+      {
+       "id": "shiji",
+       "loc": "卷113《南越列传》"
+      }
+     ]
+    },
+    {
+     "name": "广州",
+     "from": 226,
+     "to": null,
+     "note": "三国东吴黄武五年（226）分交州置广州，州治番禺，“广州”之名由此始。",
+     "sources": [
+      {
+       "id": "guangzhou_history",
+       "loc": "建置沿革"
+      },
+      {
+       "id": "jinshu",
+       "loc": "卷15《地理志下》"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "guangzhou_history",
+     "loc": "建置沿革"
+    }
+   ]
+  },
+  {
+   "id": "chengdu",
+   "modern": "成都",
+   "coords": [
+    104.07,
+    30.66
+   ],
+   "priority": 2,
+   "region": "巴蜀",
+   "summary": "秦灭蜀后置蜀郡、成都县。城名两千余年未改，唐代曾升为成都府，并一度号“南京”。",
+   "nameNote": "成都城名长期稳定；唐代成都府一度为“南京”陪都，但城市本名仍为成都。",
+   "records": [
+    {
+     "name": "成都",
+     "from": -316,
+     "to": null,
+     "note": "秦惠文王更元九年（前316）灭蜀，置蜀郡；成都为郡治。唐至德二载（757）升蜀郡为成都府，宋元明清因之，1921年设成都市。",
+     "sources": [
+      {
+       "id": "huayangguozhi",
+       "loc": "卷3《蜀志》"
+      },
+      {
+       "id": "chgis_tgaz_chengdu",
+       "loc": "成都沿革"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "chgis_tgaz_chengdu",
+     "loc": "成都沿革"
+    }
+   ]
+  },
+  {
+   "id": "suzhou",
+   "modern": "苏州",
+   "coords": [
+    120.58,
+    31.3
+   ],
+   "priority": 2,
+   "region": "江南",
+   "summary": "吴都阖闾城、秦吴县、隋苏州、宋平江府；明清为苏州府，是江南水网与运河网络中的核心城市。",
+   "nameNote": "苏州古城址基本稳定；此处仅列主要城名/政区名，五代吴越时另有中吴府等称。",
+   "records": [
+    {
+     "name": "吴",
+     "from": -514,
+     "to": -222,
+     "note": "吴王阖闾迁都于此，筑阖闾城；后为越、楚所并。",
+     "sources": [
+      {
+       "id": "shiji",
+       "loc": "卷31《吴太伯世家》"
+      },
+      {
+       "id": "suzhou_history",
+       "loc": "政区沿革"
+      }
+     ]
+    },
+    {
+     "name": "吴县",
+     "from": -222,
+     "to": 589,
+     "note": "秦置吴县，为会稽郡治；两汉六朝因之。",
+     "sources": [
+      {
+       "id": "suzhou_history",
+       "loc": "政区沿革"
+      }
+     ]
+    },
+    {
+     "name": "苏州",
+     "from": 589,
+     "to": 1113,
+     "note": "隋开皇九年（589）废吴郡，始称苏州。",
+     "sources": [
+      {
+       "id": "suzhou_history",
+       "loc": "政区沿革"
+      }
+     ]
+    },
+    {
+     "name": "平江",
+     "from": 1113,
+     "to": 1369,
+     "note": "宋政和三年（1113）升苏州为平江府；元改平江路；1356年张士诚改称隆平府。",
+     "sources": [
+      {
+       "id": "suzhou_history",
+       "loc": "政区沿革"
+      }
+     ]
+    },
+    {
+     "name": "苏州",
+     "from": 1369,
+     "to": null,
+     "note": "明洪武二年（1369）改平江路为苏州府，清代因之；1928年建苏州市。",
+     "sources": [
+      {
+       "id": "suzhou_history",
+       "loc": "政区沿革"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "suzhou_history",
+     "loc": "政区沿革"
+    }
+   ]
+  },
+  {
+   "id": "shanghai",
+   "modern": "上海",
+   "coords": [
+    121.47,
+    31.23
+   ],
+   "priority": 1,
+   "region": "江南",
+   "summary": "从滨海渔村、上海镇到上海县，再到近代远东都会与今日超大城市。上海是“从无到有”的近现代城市形成样本。",
+   "nameNote": "今上海市区在唐天宝十载（751）置华亭县后渐次开发；1292年设上海县是“上海”作为政区名的开始。",
+   "records": [
+    {
+     "name": "上海",
+     "from": 1292,
+     "to": 1927,
+     "note": "南宋景定末年至咸淳初已有上海镇；元至元二十九年（1292）分华亭县地置上海县，属松江府。",
+     "sources": [
+      {
+       "id": "shanghai_tongzhi",
+       "loc": "第一章 建置沿革"
+      }
+     ]
+    },
+    {
+     "name": "上海特别市",
+     "from": 1927,
+     "to": 1930,
+     "note": "1927年7月7日上海特别市政府成立，列为国民政府直辖市。",
+     "sources": [
+      {
+       "id": "shanghai_tongzhi",
+       "loc": "第一章 建置沿革"
+      }
+     ]
+    },
+    {
+     "name": "上海市",
+     "from": 1930,
+     "to": null,
+     "note": "1930年7月改称上海市；1949年5月27日上海解放。",
+     "sources": [
+      {
+       "id": "shanghai_tongzhi",
+       "loc": "第一章 建置沿革"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "shanghai_tongzhi",
+     "loc": "第一章 建置沿革"
+    }
+   ]
+  },
+  {
+   "id": "shenzhen",
+   "modern": "深圳",
+   "coords": [
+    114.06,
+    22.54
+   ],
+   "priority": 2,
+   "region": "岭南",
+   "summary": "东晋宝安县、明清新安县，1979年改宝安县为深圳市。深圳的“从无到有”与改革开放、经济特区建设紧密相连。",
+   "nameNote": "宝安县/新安县历史上辖境远大于今日深圳市，且屡有废置；此处只标主要县名与建市后的名称。",
+   "records": [
+    {
+     "name": "宝安",
+     "from": 331,
+     "to": 1573,
+     "note": "东晋咸和六年（331）置宝安县，治所在今深圳南头一带；建置屡有废置。",
+     "sources": [
+      {
+       "id": "shenzhen_history",
+       "loc": "宝安县“五立五撤”"
+      }
+     ]
+    },
+    {
+     "name": "新安",
+     "from": 1573,
+     "to": 1914,
+     "note": "明万历元年（1573）设新安县，治所仍在南头。",
+     "sources": [
+      {
+       "id": "shenzhen_history",
+       "loc": "宝安县“五立五撤”"
+      }
+     ]
+    },
+    {
+     "name": "宝安",
+     "from": 1914,
+     "to": 1979,
+     "note": "1914年因与河南新安县重名，复称宝安县。",
+     "sources": [
+      {
+       "id": "shenzhen_history",
+       "loc": "宝安县“五立五撤”"
+      }
+     ]
+    },
+    {
+     "name": "深圳",
+     "from": 1979,
+     "to": null,
+     "note": "1979年3月5日国务院批复宝安县改设为深圳市；1980年设经济特区。",
+     "sources": [
+      {
+       "id": "shenzhen_history",
+       "loc": "宝安县“五立五撤”"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "shenzhen_history",
+     "loc": "宝安县“五立五撤”"
+    }
+   ]
+  },
+  {
+   "id": "chongqing",
+   "modern": "重庆",
+   "coords": [
+    106.55,
+    29.56
+   ],
+   "priority": 2,
+   "region": "巴蜀",
+   "summary": "巴国故地、秦江州、隋渝州、宋恭州，南宋淳熙十六年（1189）升恭州为重庆府，“重庆”由此得名。",
+   "nameNote": "重庆另有巴郡、楚州等名称；此处仅列主要城名/州府名。",
+   "records": [
+    {
+     "name": "江州",
+     "from": -316,
+     "to": 581,
+     "note": "秦灭巴置巴郡，治江州县；今重庆主城为巴郡江州治所。",
+     "sources": [
+      {
+       "id": "huayangguozhi",
+       "loc": "卷1《巴志》"
+      },
+      {
+       "id": "chongqing_history",
+       "loc": "历史沿革"
+      }
+     ]
+    },
+    {
+     "name": "渝州",
+     "from": 581,
+     "to": 1102,
+     "note": "隋开皇元年（581）改楚州为渝州，重庆简称“渝”源于此。",
+     "sources": [
+      {
+       "id": "chongqing_history",
+       "loc": "历史沿革"
+      }
+     ]
+    },
+    {
+     "name": "恭州",
+     "from": 1102,
+     "to": 1189,
+     "note": "北宋崇宁元年（1102）改渝州为恭州。",
+     "sources": [
+      {
+       "id": "chongqing_history",
+       "loc": "历史沿革"
+      }
+     ]
+    },
+    {
+     "name": "重庆",
+     "from": 1189,
+     "to": null,
+     "note": "南宋淳熙十六年（1189）升恭州为重庆府；1929年重庆建市，1997年设直辖市。",
+     "sources": [
+      {
+       "id": "chongqing_history",
+       "loc": "历史沿革"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "chongqing_history",
+     "loc": "历史沿革"
+    }
+   ]
+  },
+  {
+   "id": "zhengzhou",
+   "modern": "郑州",
+   "coords": [
+    113.63,
+    34.75
+   ],
+   "priority": 2,
+   "region": "中原",
+   "summary": "商代郑州商城所在。隋开皇三年（583）改荥州为郑州，“郑州”作为政区名出现；20世纪成为河南省会。",
+   "nameNote": "早期郑州州治不在今日郑州老城，后移治管城；本图以今郑州市区位示意。",
+   "records": [
+    {
+     "name": "郑州",
+     "from": 583,
+     "to": 596,
+     "note": "隋开皇三年（583）改荥州为郑州，治成皋（今荥阳汜水）。",
+     "sources": [
+      {
+       "id": "zhengzhou_history",
+       "loc": "郑州市"
+      }
+     ]
+    },
+    {
+     "name": "管州",
+     "from": 596,
+     "to": 606,
+     "note": "隋开皇十六年（596）改郑州为管州。",
+     "sources": [
+      {
+       "id": "zhengzhou_history",
+       "loc": "郑州市"
+      }
+     ]
+    },
+    {
+     "name": "郑州",
+     "from": 606,
+     "to": 1913,
+     "note": "隋大业二年（606）复名郑州；此后规格屡有升降，但“郑州”之名沿用。",
+     "sources": [
+      {
+       "id": "zhengzhou_history",
+       "loc": "郑州市"
+      }
+     ]
+    },
+    {
+     "name": "郑县",
+     "from": 1913,
+     "to": 1928,
+     "note": "1913年改郑州为郑县。",
+     "sources": [
+      {
+       "id": "zhengzhou_history",
+       "loc": "郑州市"
+      }
+     ]
+    },
+    {
+     "name": "郑州市",
+     "from": 1928,
+     "to": 1931,
+     "note": "1928年废郑县设郑州市。",
+     "sources": [
+      {
+       "id": "zhengzhou_history",
+       "loc": "郑州市"
+      }
+     ]
+    },
+    {
+     "name": "郑县",
+     "from": 1931,
+     "to": 1948,
+     "note": "1931年复为郑县。",
+     "sources": [
+      {
+       "id": "zhengzhou_history",
+       "loc": "郑州市"
+      }
+     ]
+    },
+    {
+     "name": "郑州市",
+     "from": 1948,
+     "to": null,
+     "note": "1948年郑州解放后设郑州市；1954年成为河南省会。",
+     "sources": [
+      {
+       "id": "zhengzhou_history",
+       "loc": "郑州市"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "zhengzhou_history",
+     "loc": "郑州市"
+    }
+   ]
+  },
+  {
+   "id": "qufu",
+   "modern": "曲阜",
+   "coords": [
+    116.99,
+    35.6
+   ],
+   "priority": 3,
+   "region": "山东",
+   "summary": "鲁国故都、孔子故里。西周至战国称鲁，楚灭鲁后为鲁县，隋开皇十六年（596）定名曲阜。",
+   "nameNote": "曲阜县名在宋金间曾改仙源、又复曲阜；1986年撤县设市。",
+   "records": [
+    {
+     "name": "鲁",
+     "from": -1046,
+     "to": -249,
+     "note": "西周封周公于鲁，都曲阜；春秋战国时为鲁国都城。",
+     "sources": [
+      {
+       "id": "shiji",
+       "loc": "卷33《鲁周公世家》"
+      },
+      {
+       "id": "qufu_history",
+       "loc": "曲阜市建置沿革"
+      }
+     ]
+    },
+    {
+     "name": "鲁县",
+     "from": -249,
+     "to": 596,
+     "note": "楚灭鲁后置鲁县；灭鲁年代有异说，本系统从《曲阜市建置沿革》所记作前249年。汉至隋因之。",
+     "sources": [
+      {
+       "id": "qufu_history",
+       "loc": "曲阜市建置沿革"
+      }
+     ]
+    },
+    {
+     "name": "曲阜",
+     "from": 596,
+     "to": null,
+     "note": "隋开皇十六年（596）初定县名为曲阜；1012年改仙源，1129年复名曲阜；1986年撤县设市。",
+     "sources": [
+      {
+       "id": "qufu_history",
+       "loc": "曲阜市建置沿革"
+      }
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "qufu_history",
+     "loc": "曲阜市建置沿革"
+    }
+   ]
+  }
+ ]
+}

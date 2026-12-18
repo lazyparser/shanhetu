@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f2ead9">
+  <title>山河纪年 · 中国与世界历史时空图谱</title>
+  <meta name="description" content="从约公元前2070年（夏）到1949年的中国与世界历史时空图谱：拖动时间轴，看中国、世界史、欧洲、朝鲜半岛、日本与东南亚的史事、疆域、城市、黄河改道与二十四位人物的行迹；可按中国史、世界史、欧洲史、中西关系、朝鲜半岛、中韩关系、日本、日本侵略、东南亚、东南亚关系切换范围。所有数据附来源，存疑处留白。">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="vendor/leaflet.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="山河纪年">
+      <span class="brand-seal" aria-hidden="true"><span>山</span><span>河</span></span>
+      <span class="brand-text">
+        <span class="brand-title">山河纪年</span>
+        <span class="brand-sub">CHRONICLES OF CHINA &amp; THE WORLD · 前2070—1949</span>
+      </span>
+    </a>
+    <nav class="mode-tabs" aria-label="视图模式">
+      <button type="button" class="mode-tab is-active" data-mode="macro" aria-pressed="true">山河编年</button>
+      <button type="button" class="mode-tab" data-mode="bio" aria-pressed="false">人物行迹</button>
+    </nav>
+    <div class="top-actions">
+      <button type="button" class="icon-btn" id="btnZoomOut" aria-label="缩小地图" title="缩小地图">−</button>
+      <button type="button" class="icon-btn" id="btnZoomIn" aria-label="放大地图" title="放大地图">＋</button>
+      <button type="button" class="text-btn" id="btnWorld">世界视角</button>
+      <button type="button" class="text-btn" id="btnChina">聚焦中国</button>
+      <button type="button" class="text-btn" id="btnLayers" aria-expanded="false" aria-controls="layersPopover">图层</button>
+      <button type="button" class="text-btn solid" id="btnMethod">数据与方法</button>
+    </div>
+  </header>
+
+  <main class="stage" id="stage">
+    <div id="map" aria-label="可缩放的中国历史地图"></div>
+    <div class="vignette" aria-hidden="true"></div>
+
+    <div class="map-actions-mobile" aria-label="地图操作">
+      <button type="button" data-mobile-action="zoom-out" aria-label="缩小地图">−</button>
+      <button type="button" data-mobile-action="zoom-in" aria-label="放大地图">＋</button>
+      <button type="button" data-mobile-action="world">世界</button>
+      <button type="button" data-mobile-action="china">中国</button>
+      <button type="button" data-mobile-action="layers">图层</button>
+    </div>
+
+    <aside class="info-card" id="infoCard" aria-live="polite" aria-label="当前详情"></aside>
+
+    <aside class="right-panel" id="rightPanel" aria-label="史事列表与人物行迹">
+      <div class="panel-handle" aria-hidden="true"></div>
+      <div id="panelContent"></div>
+    </aside>
+
+    <div class="map-notice" id="mapNotice">
+      <span class="notice-mark">※</span>
+      <span>疆域为示意性近似，非测绘边界。</span>
+      <button type="button" class="link-btn" data-open-method>数据与方法</button>
+    </div>
+
+    <div class="time-float" id="timeFloat" aria-hidden="true">
+      <div class="time-float-kicker"><span class="tf-live-dot"></span><span id="timeFloatKicker">自动巡游</span></div>
+      <div class="time-float-date" id="timeFloatDate"></div>
+      <div class="time-float-sub" id="timeFloatSub"></div>
+      <div class="time-float-progress"><span id="timeFloatProgress"></span></div>
+    </div>
+
+    <section class="timeline" id="timeline" aria-label="时间轴">
+      <div class="tl-left">
+        <div class="tl-kicker"><span>时间轴</span><span class="tl-kicker-en">TIMELINE</span></div>
+        <div class="tl-readout" id="tlReadout"><span class="tl-era-word"></span><span class="tl-year"></span><span class="tl-rest"></span></div>
+        <div class="tl-controls">
+          <button type="button" class="play-btn" id="btnPlay" aria-label="自动巡游时间轴" title="自动巡游 / 暂停（空格）"><span class="play-icon" aria-hidden="true"></span></button>
+          <span class="play-label" id="playLabel">自动巡游</span>
+          <div class="precision" role="group" aria-label="时间轴精度">
+            <button type="button" data-precision="year" class="is-active" aria-pressed="true">年</button>
+            <button type="button" data-precision="month" aria-pressed="false">月</button>
+            <button type="button" data-precision="day" aria-pressed="false">日</button>
+          </div>
+        </div>
+      </div>
+      <div class="tl-main">
+        <div class="tl-toolbar">
+          <span class="tl-hint">拖动游标 · ← → 微调 · 滚轮缩放时间轴</span>
+          <span class="tl-view-label" id="tlViewLabel"></span>
+          <label class="tl-speed" title="播放速度（默认 1x）">
+            <span class="tl-speed-label">速度</span>
+            <select id="playSpeed" aria-label="播放速度">
+              <option value="10">10x</option>
+              <option value="5">5x</option>
+              <option value="2">2x</option>
+              <option value="1" selected>1x</option>
+              <option value="0.5">0.5x</option>
+              <option value="0.1">0.1x</option>
+            </select>
+          </label>
+          <div class="tl-zoom" role="group" aria-label="时间轴缩放">
+            <button type="button" data-tl-zoom="out" aria-label="缩小时间轴" title="缩小时间轴">−</button>
+            <button type="button" data-tl-zoom="in" aria-label="放大时间轴" title="放大时间轴">＋</button>
+            <button type="button" data-tl-zoom="reset" title="回到全览">全览</button>
+          </div>
+        </div>
+        <div class="tl-ruler" id="tlRuler">
+          <canvas id="tlCanvas" aria-hidden="true"></canvas>
+          <div class="tl-cursor" id="tlCursor" aria-hidden="true"><span class="tl-cursor-knob"></span></div>
+          <div class="tl-hover" id="tlHover" aria-hidden="true"></div>
+          <input type="range" id="tlRange" class="tl-range" aria-label="时间轴（按年、月或日移动）" min="0" max="0" step="1" value="0">
+        </div>
+        <div class="tl-ticks" id="tlTicks" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <div class="layers-popover" id="layersPopover" hidden>
+      <div class="popover-head">
+        <div>
+          <div class="popover-kicker">LAYERS</div>
+          <div class="popover-title">图层</div>
+        </div>
+        <button type="button" class="popover-close" id="layersClose" aria-label="关闭图层面板">×</button>
+      </div>
+      <div class="popover-body">
+        <label class="layer-row"><input type="checkbox" data-layer="territory" checked><span class="layer-swatch swatch-territory"></span><span><b>疆域快照</b><small>历代政权轮廓（示意性近似）</small></span></label>
+        <label class="layer-row"><input type="checkbox" data-layer="modern" checked><span class="layer-swatch swatch-modern"></span><span><b>现代中国参考</b><small>虚线为今日国界位置参照</small></span></label>
+        <label class="layer-row"><input type="checkbox" data-layer="cities" checked><span class="layer-swatch swatch-city"></span><span><b>城市与地名</b><small>名称随时代切换（年精度）</small></span></label>
+        <label class="layer-row"><input type="checkbox" data-layer="rivers" checked><span class="layer-swatch swatch-river"></span><span><b>黄河下游故道</b><small>九段代表河道，示意性</small></span></label>
+        <label class="layer-row"><input type="checkbox" data-layer="events" checked><span class="layer-swatch swatch-event"></span><span><b>本期史事</b><small>当前时段史事（右栏附前后邻近）</small></span></label>
+        <label class="layer-row"><input type="checkbox" data-layer="routes" checked><span class="layer-swatch swatch-route"></span><span><b>人物路线</b><small>人物模式中显示，顺序连线</small></span></label>
+        <label class="layer-row"><input type="checkbox" data-layer="geoLabels" checked><span class="layer-swatch swatch-label"></span><span><b>地理注记</b><small>今日海域、高原与平原名称</small></span></label>
+      </div>
+      <div class="popover-foot">疆域轮廓与河道均为教学演示用示意数据，使用前请核对原始来源。</div>
+    </div>
+
+    <div class="loading-screen" id="loadingScreen">
+      <div class="loading-inner">
+        <div class="loading-seal" aria-hidden="true">山河</div>
+        <div class="loading-title">山河纪年</div>
+        <div class="loading-sub" id="loadingSub">正在展开山河长卷…</div>
+        <div class="loading-bar"><span></span></div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<div class="modal-backdrop" id="methodBackdrop" hidden>
+  <div class="method-modal" role="dialog" aria-modal="true" aria-labelledby="methodHeading" tabindex="-1">
+    <div class="method-head">
+      <div>
+        <div class="method-kicker">METHOD &amp; SOURCES</div>
+        <h2 class="method-title" id="methodHeading">数据与方法</h2>
+      </div>
+      <button type="button" class="icon-btn method-close" id="methodClose" aria-label="关闭数据与方法">×</button>
+    </div>
+    <div class="method-tabs" role="tablist" aria-label="数据与方法分区">
+      <button type="button" class="method-tab is-active" data-method-tab="guide" role="tab" aria-selected="true">读图指南</button>
+      <button type="button" class="method-tab" data-method-tab="sources" role="tab" aria-selected="false">数据来源</button>
+      <button type="button" class="method-tab" data-method-tab="coverage" role="tab" aria-selected="false">数据与显示</button>
+    </div>
+    <div class="method-body" id="methodBody" role="tabpanel"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="vendor/leaflet.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

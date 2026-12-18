@@ -1,0 +1,7749 @@
+{
+ "meta": {
+  "title": "山河纪年 · 人物行迹",
+  "note": "每个人物的行迹节点按时间先后排列；连线为示意，不是实测路线。年代/地点有争议处均以文字标注。",
+  "credits": "生平框架据所列典籍、年谱、文集、馆藏与机构资料；诗文引文据《论语》《全唐诗》《全唐文》及李白、杜甫、白居易、苏轼、范仲淹、王安石、魏征、秋瑾、鲁迅、康有为、李大钊、周恩来、左宗棠等文集。"
+ },
+ "people": [
+  {
+   "id": "confucius",
+   "name": "孔子",
+   "style": "仲尼",
+   "dates": "前551—前479",
+   "era": "春秋",
+   "role": "思想家、教育家，儒家学派创始人",
+   "seal": "孔",
+   "summary": "孔子是春秋末期鲁国人，创立的儒家学说以“仁”“礼”为核心，长期成为东亚政治伦理与教育的基础。其生平细节多出自《史记·孔子世家》与《论语》，部分行止的年代和地点仍有争议。",
+   "travelNote": "生卒年、适宜年代及部分周游行止因文献异说较多，均以“约”或“待考”标示；连线只表示顺序，不是实测路线。",
+   "stops": [
+    {
+     "id": "confucius-birth",
+     "y": -551,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "birth",
+     "title": "生于鲁国陬邑",
+     "place": "陬邑（今山东曲阜）",
+     "lon": 116.99,
+     "lat": 35.6,
+     "summary": "孔子名丘，字仲尼，生于鲁国昌平乡陬邑。先祖为宋国贵族，父叔梁纥，母颜徵在。",
+     "work": null,
+     "dateNote": "传统纪年。出生月日有异说，本图不采用。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "shiji",
+       "loc": "卷47《孔子世家》"
+      },
+      {
+       "id": "sep_confucius",
+       "loc": "Life"
+      }
+     ]
+    },
+    {
+     "id": "confucius-luoyi",
+     "y": -518,
+     "m": null,
+     "d": null,
+     "approx": true,
+     "precision": "year",
+     "kind": "travel",
+     "title": "适周问礼",
+     "place": "洛邑（今河南洛阳）",
+     "lon": 112.45,
+     "lat": 34.62,
+     "summary": "《史记》载孔子适周，问礼于老聃，观周室典章。此行具体年代与细节，古籍记载不一，近代学者多有辨疑。",
+     "work": null,
+     "dateNote": "约年；一说在前535年前后，本图取前518年说，仅作示意。",
+     "locNote": "周王城洛邑。",
+     "sources": [
+      {
+       "id": "shiji",
+       "loc": "卷47《孔子世家》"
+      },
+      {
+       "id": "sep_confucius",
+       "loc": "Life and the “Questions on Rites” tradition"
+      }
+     ]
+    },
+    {
+     "id": "confucius-office",
+     "y": -500,
+     "m": null,
+     "d": null,
+     "approx": true,
+     "precision": "year",
+     "kind": "office",
+     "title": "任鲁国大司寇，参与夹谷之会",
+     "place": "鲁国（今山东曲阜）",
+     "lon": 116.99,
+     "lat": 35.6,
+     "summary": "鲁定公时，孔子由中都宰升任司空、大司寇，并参与齐鲁夹谷之会，据礼力争。夹谷地望有异说，本点标其任职的鲁都。",
+     "work": null,
+     "dateNote": "约年前500年前后；月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "shiji",
+       "loc": "卷47《孔子世家》"
+      },
+      {
+       "id": "zuozhuan",
+       "loc": "定公十年"
+      }
+     ]
+    },
+    {
+     "id": "confucius-wei",
+     "y": -497,
+     "m": null,
+     "d": null,
+     "approx": true,
+     "precision": "year",
+     "kind": "travel",
+     "title": "去鲁适卫，开始周游列国",
+     "place": "卫都帝丘（今河南濮阳）",
+     "lon": 115.03,
+     "lat": 35.76,
+     "summary": "孔子因鲁国君臣不治，率弟子离开鲁国，首站至卫，居帝丘。此后十四年间往来卫、曹、宋、郑、陈、蔡、楚等地。",
+     "work": null,
+     "dateNote": "鲁定公十三年（前497）去鲁，具体月份待考。",
+     "locNote": "卫都帝丘，在今河南濮阳一带。",
+     "sources": [
+      {
+       "id": "shiji",
+       "loc": "卷47《孔子世家》"
+      }
+     ]
+    },
+    {
+     "id": "confucius-chencai",
+     "y": -489,
+     "m": null,
+     "d": null,
+     "approx": true,
+     "precision": "year",
+     "kind": "travel",
+     "title": "陈蔡之困",
+     "place": "陈蔡之间（今河南淮阳、上蔡一带）",
+     "lon": 114.6,
+     "lat": 33.58,
+     "summary": "孔子周游至陈、蔡之间，被两国大夫发兵围困，绝粮，弟子病困。孔子仍讲诵弦歌不衰，子路、子贡、颜回各抒己见。",
+     "work": null,
+     "dateNote": "约年；《史记》载“孔子迁于蔡三岁”，诸家系年略有差异。",
+     "locNote": "陈蔡之间为区域，不在某一点。",
+     "sources": [
+      {
+       "id": "shiji",
+       "loc": "卷47《孔子世家》"
+      },
+      {
+       "id": "lunyu",
+       "loc": "《卫灵公》"
+      }
+     ]
+    },
+    {
+     "id": "confucius-chu",
+     "y": -488,
+     "m": null,
+     "d": null,
+     "approx": true,
+     "precision": "year",
+     "kind": "travel",
+     "title": "至楚地，会见叶公",
+     "place": "楚地负函（今河南信阳一带）",
+     "lon": 114.09,
+     "lat": 32.15,
+     "summary": "楚昭王遣使聘孔子，孔子欲往，途中仍与弟子讲学。相传孔子至楚地见叶公，论“近者说，远者来”之政。是否到达楚都郢，学界有争议。",
+     "work": null,
+     "dateNote": "约年；具体行止有争议，本图取负函说示意。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "shiji",
+       "loc": "卷47《孔子世家》"
+      },
+      {
+       "id": "lunyu",
+       "loc": "《子路》"
+      }
+     ]
+    },
+    {
+     "id": "confucius-return",
+     "y": -484,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "writing",
+     "title": "返鲁，整理典籍、聚徒讲学",
+     "place": "鲁国（今山东曲阜）",
+     "lon": 116.99,
+     "lat": 35.6,
+     "summary": "孔子离鲁十四年后返回，不再求仕，专心教授弟子、整理典籍。孔子自称“述而不作，信而好古”；《论语》由弟子及再传弟子辑录其言行而成，非孔子亲撰。",
+     "work": {
+      "title": "《论语·述而》",
+      "quote": "述而不作，信而好古。",
+      "note": "《论语》为孔子弟子及再传弟子辑录，约成书于战国前期。",
+      "source": "lunyu"
+     },
+     "dateNote": "鲁哀公十一年（前484）返鲁；月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "shiji",
+       "loc": "卷47《孔子世家》"
+      },
+      {
+       "id": "lunyu",
+       "loc": "《述而》"
+      }
+     ]
+    },
+    {
+     "id": "confucius-death",
+     "y": -479,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "death",
+     "title": "孔子卒于鲁",
+     "place": "鲁国（今山东曲阜）",
+     "lon": 116.99,
+     "lat": 35.6,
+     "summary": "孔子卒，享年七十三岁（传统算法），葬于鲁城北泗水之上。弟子守丧，后世尊为“至圣先师”。",
+     "work": null,
+     "dateNote": "传统纪年。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "shiji",
+       "loc": "卷47《孔子世家》"
+      },
+      {
+       "id": "sep_confucius",
+       "loc": "Legacy"
+      }
+     ]
+    }
+   ],
+   "works": [
+    {
+     "title": "《论语》",
+     "quote": "吾十有五而志于学，三十而立，四十而不惑。",
+     "note": "《论语·为政》记孔子自述。全书由弟子及再传弟子辑录。",
+     "source": "lunyu"
+    },
+    {
+     "title": "《春秋》（传统署名）",
+     "quote": "",
+     "note": "传统以《春秋》为孔子据鲁史修订，近代以来学者对其著作权与性质多有讨论，本系统不将其作为已证成的孔子著作。",
+     "source": "shiji"
+    }
+   ],
+   "sources": [
+    {
+     "id": "shiji",
+     "loc": "卷47《孔子世家》"
+    },
+    {
+     "id": "lunyu",
+     "loc": "全书"
+    },
+    {
+     "id": "sep_confucius",
+     "loc": "Biography and thought"
+    }
+   ]
+  },
+  {
+   "id": "weizheng",
+   "name": "魏征",
+   "style": "字玄成",
+   "dates": "580—643",
+   "era": "唐",
+   "role": "政治家、谏臣、史学家",
+   "seal": "魏",
+   "summary": "魏征是唐初政治家，以直言敢谏著称。早年先后为元宝藏典书记、李密掌书记，后随李密降唐，入太子李建成东宫；玄武门之变后归李世民，历任谏议大夫、秘书监、侍中，封郑国公。其谏诤与贞观年间的制度、用人、纳谏密切相关。",
+   "travelNote": "魏征籍贯有内黄、巨鹿、馆陶等异说；早年行踪与部分任职年月在不同史料中略有差异。本图取主要转折，具体月日以待考标示。",
+   "stops": [
+    {
+     "id": "wei-birth",
+     "y": 580,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "birth",
+     "title": "生于魏州内黄",
+     "place": "内黄（今河南内黄）",
+     "lon": 115.79,
+     "lat": 35.97,
+     "summary": "魏征，字玄成，魏州内黄人，祖籍巨鹿下曲阳（今河北晋州西）；一说馆陶（今河北馆陶）人。少孤贫，曾出家为道士，好读书，尤留意纵横之说。",
+     "work": null,
+     "dateNote": "生年580年；籍贯有内黄、巨鹿、馆陶等异说。",
+     "locNote": "本点取魏州内黄说。",
+     "sources": [
+      {
+       "id": "jiutangshu",
+       "loc": "卷71《魏征传》"
+      },
+      {
+       "id": "xintangshu",
+       "loc": "卷97《魏征传》"
+      }
+     ]
+    },
+    {
+     "id": "wei-wagang",
+     "y": 617,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "为元宝藏典书记，后入李密幕",
+     "place": "武阳（今河北大名一带）",
+     "lon": 115.15,
+     "lat": 36.28,
+     "summary": "隋末大乱，武阳郡丞元宝藏起兵响应李密，召魏征为典书记。李密读其书檄，召为元帅府文学参军，掌记室。",
+     "work": null,
+     "dateNote": "义宁元年（617）；具体月日待考。",
+     "locNote": "武阳为郡名，治所在今河北大名一带。",
+     "sources": [
+      {
+       "id": "jiutangshu",
+       "loc": "卷71《魏征传》"
+      },
+      {
+       "id": "xintangshu",
+       "loc": "卷97《魏征传》"
+      }
+     ]
+    },
+    {
+     "id": "wei-tang",
+     "y": 618,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "随李密降唐，自请安辑山东",
+     "place": "黎阳（今河南浚县）",
+     "lon": 114.55,
+     "lat": 35.68,
+     "summary": "李密败后，魏征随其入关降唐。久久不被重用，自请安辑山东，被授秘书丞，乘驿至黎阳，致书李勣等，劝其归唐。",
+     "work": null,
+     "dateNote": "武德元年（618）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "jiutangshu",
+       "loc": "卷71《魏征传》"
+      },
+      {
+       "id": "xintangshu",
+       "loc": "卷97《魏征传》"
+      }
+     ]
+    },
+    {
+     "id": "wei-xuanwumen",
+     "y": 626,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "玄武门之变后，任谏议大夫",
+     "place": "长安（今陕西西安）",
+     "lon": 108.94,
+     "lat": 34.34,
+     "summary": "玄武门之变后，李世民即位，器重魏征，任为谏议大夫，数引入内廷问政。魏征以敢言直谏著称，前后陈谏二百余事。",
+     "work": null,
+     "dateNote": "武德九年（626）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "jiutangshu",
+       "loc": "卷71《魏征传》"
+      },
+      {
+       "id": "xintangshu",
+       "loc": "卷97《魏征传》"
+      },
+      {
+       "id": "zhenguan_zhengyao",
+       "loc": "《求谏》《任贤》等篇"
+      }
+     ]
+    },
+    {
+     "id": "wei-mishu",
+     "y": 629,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任秘书监，参预朝政",
+     "place": "长安（今陕西西安）",
+     "lon": 108.94,
+     "lat": 34.34,
+     "summary": "贞观三年（629），魏征以秘书监参预朝政，主持校定四部图书，并奉敕监修《隋书》等前代史。",
+     "work": null,
+     "dateNote": "贞观三年（629）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "jiutangshu",
+       "loc": "卷71《魏征传》"
+      },
+      {
+       "id": "xintangshu",
+       "loc": "卷97《魏征传》"
+      }
+     ]
+    },
+    {
+     "id": "wei-shizhong",
+     "y": 633,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任侍中，进爵郑国公",
+     "place": "长安（今陕西西安）",
+     "lon": 108.94,
+     "lat": 34.34,
+     "summary": "贞观七年（633），魏征任侍中，进左光禄大夫，封郑国公。他继续对朝政、用人、纳谏与簿书等提出批评，为贞观之治的重要谏臣。",
+     "work": null,
+     "dateNote": "贞观七年（633）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "jiutangshu",
+       "loc": "卷71《魏征传》"
+      },
+      {
+       "id": "xintangshu",
+       "loc": "卷97《魏征传》"
+      }
+     ]
+    },
+    {
+     "id": "wei-death",
+     "y": 643,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "death",
+     "title": "病逝于长安",
+     "place": "长安（今陕西西安）",
+     "lon": 108.94,
+     "lat": 34.34,
+     "summary": "贞观十七年（643），魏征病逝。唐太宗亲临哭吊，废朝五日，命陪葬昭陵。其后因荐举、谏议等事，太宗一度怀疑并停其子叔玉婚事。",
+     "work": null,
+     "dateNote": "贞观十七年（643）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "jiutangshu",
+       "loc": "卷71《魏征传》"
+      },
+      {
+       "id": "xintangshu",
+       "loc": "卷97《魏征传》"
+      }
+     ]
+    }
+   ],
+   "works": [
+    {
+     "title": "《谏太宗十思疏》",
+     "quote": "求木之长者，必固其根本；欲流之远者，必浚其泉源。",
+     "note": "贞观十一年（637）上唐太宗，后世传本文字略有异同；见《贞观政要》《全唐文》等。",
+     "source": "zhenguan_zhengyao"
+    },
+    {
+     "title": "《隋书》",
+     "quote": "",
+     "note": "魏征等奉敕监修，纪传体隋史；魏征任秘书监时主持修撰。",
+     "source": "suishu"
+    }
+   ],
+   "sources": [
+    {
+     "id": "jiutangshu",
+     "loc": "卷71《魏征传》"
+    },
+    {
+     "id": "xintangshu",
+     "loc": "卷97《魏征传》"
+    },
+    {
+     "id": "zhenguan_zhengyao",
+     "loc": "全书"
+    }
+   ]
+  },
+  {
+   "id": "libai",
+   "name": "李白",
+   "style": "太白",
+   "dates": "701—762",
+   "era": "唐",
+   "role": "诗人，号青莲居士",
+   "seal": "白",
+   "summary": "李白是盛唐最具影响力的诗人之一，诗风雄奇豪放、想象丰富。他一生漫游南北，曾供奉翰林，安史之乱中因入永王幕府获罪流放，遇赦后卒于当涂。",
+   "travelNote": "出生地有碎叶、蜀中两说；早年行迹与若干诗篇的系年、地点存在争议，均以“约”或“待考”标示。路线连线仅示顺序，不是精确行程复原。",
+   "stops": [
+    {
+     "id": "libai-birth",
+     "y": 701,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "birth",
+     "title": "生于西域碎叶（一说蜀中）",
+     "place": "碎叶（今吉尔吉斯斯坦托克马克）",
+     "lon": 75.3,
+     "lat": 42.84,
+     "summary": "李白，字太白，号青莲居士。祖籍陇西成纪，先世隋末流寓西域。关于其出生地，有碎叶与蜀中两说；本图取《新唐书》及当代多数学者采用的碎叶说，并标注存疑。",
+     "work": null,
+     "dateNote": "生年701年；月日待考。",
+     "locNote": "碎叶城位置与李白出生地均有争议，本点为示意。",
+     "sources": [
+      {
+       "id": "xintangshu",
+       "loc": "卷202《文艺传中·李白》"
+      },
+      {
+       "id": "britannica_libai",
+       "loc": "Early life"
+      }
+     ]
+    },
+    {
+     "id": "libai-shu",
+     "y": 705,
+     "m": null,
+     "d": null,
+     "approx": true,
+     "precision": "year",
+     "kind": "travel",
+     "title": "随父迁居蜀中绵州昌隆",
+     "place": "昌隆（今四川江油）",
+     "lon": 104.75,
+     "lat": 31.78,
+     "summary": "神龙元年（705）前后，其家自西域迁回蜀中，居绵州昌隆县青莲乡。李白少年在蜀读书、观百家，又习剑术、好游仙。",
+     "work": null,
+     "dateNote": "《新唐书》称“神龙初，遁还，客巴西”，约705年，月份待考。",
+     "locNote": "今四川江油青莲镇。",
+     "sources": [
+      {
+       "id": "xintangshu",
+       "loc": "卷202《文艺传中·李白》"
+      },
+      {
+       "id": "britannica_libai",
+       "loc": "Early life"
+      }
+     ]
+    },
+    {
+     "id": "libai-leave-shu",
+     "y": 725,
+     "m": null,
+     "d": null,
+     "approx": true,
+     "precision": "year",
+     "kind": "travel",
+     "title": "仗剑去国，出蜀远游",
+     "place": "江陵（今湖北荆州）",
+     "lon": 112.24,
+     "lat": 30.33,
+     "summary": "李白出三峡，经江陵、洞庭、庐山、金陵、扬州等地漫游。其《上安州裴长史书》自述“仗剑去国，辞亲远游”，沿途广交名士、散金济人。",
+     "work": {
+      "title": "《上安州裴长史书》",
+      "quote": "仗剑去国，辞亲远游。",
+      "note": "李白自述早年出蜀经历；全文见《全唐文》。",
+      "source": "quantangwen"
+     },
+     "dateNote": "出蜀年代有开元十三年（725）与十四年（726）等说，此取725年。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "quantangwen",
+       "loc": "李白《上安州裴长史书》"
+      },
+      {
+       "id": "britannica_libai",
+       "loc": "Wandering years"
+      }
+     ]
+    },
+    {
+     "id": "libai-anlu",
+     "y": 727,
+     "m": null,
+     "d": null,
+     "approx": true,
+     "precision": "year",
+     "kind": "travel",
+     "title": "酒隐安陆，与许氏成婚",
+     "place": "安陆（今湖北安陆）",
+     "lon": 113.69,
+     "lat": 31.26,
+     "summary": "李白在安陆与故相许圉师孙女结婚，此后约十年间以安陆为中心，往来襄阳、江夏、洛阳、太原等地，干谒求仕。",
+     "work": null,
+     "dateNote": "约年；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "quantangwen",
+       "loc": "李白《上安州裴长史书》"
+      },
+      {
+       "id": "britannica_libai",
+       "loc": "Marriage and early career"
+      }
+     ]
+    },
+    {
+     "id": "libai-changan",
+     "y": 742,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "奉诏入京，供奉翰林",
+     "place": "长安（今陕西西安）",
+     "lon": 108.94,
+     "lat": 34.34,
+     "summary": "天宝元年（742），李白因玉真公主、吴筠等推荐，奉诏入长安，供奉翰林。三年后“赐金放还”。供奉翰林期间所作《清平调》诸诗，系年及真伪尚有讨论。",
+     "work": {
+      "title": "《清平调三首·其一》",
+      "quote": "云想衣裳花想容，春风拂槛露华浓。",
+      "note": "传为李白供奉翰林时所作；具体系年有争议。",
+      "source": "quantangshi"
+     },
+     "dateNote": "入京为天宝元年（742）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "xintangshu",
+       "loc": "卷202《文艺传中·李白》"
+      },
+      {
+       "id": "jiutangshu",
+       "loc": "卷190下《文苑传下·李白》"
+      },
+      {
+       "id": "britannica_libai",
+       "loc": "Court service"
+      }
+     ]
+    },
+    {
+     "id": "libai-luoyang",
+     "y": 744,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "travel",
+     "title": "赐金放还，洛阳逢杜甫",
+     "place": "洛阳（今河南洛阳）",
+     "lon": 112.45,
+     "lat": 34.62,
+     "summary": "天宝三载（744），李白离开长安，东至洛阳，与杜甫相识。二人同游梁、宋，又于齐鲁间再会，成为文学史上的佳话。",
+     "work": null,
+     "dateNote": "天宝三载（744）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "xintangshu",
+       "loc": "卷202《文艺传中·李白》"
+      },
+      {
+       "id": "jiutangshu",
+       "loc": "卷190下《文苑传下·杜甫》"
+      }
+     ]
+    },
+    {
+     "id": "libai-liangsong",
+     "y": 744,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "travel",
+     "title": "与杜甫、高适同游梁宋",
+     "place": "宋州（今河南商丘）",
+     "lon": 115.65,
+     "lat": 34.4,
+     "summary": "李白与杜甫、高适同游梁宋，登吹台、琴台，纵酒论文。杜甫后来在《遣怀》《昔游》中追忆这段经历。",
+     "work": null,
+     "dateNote": "约与洛阳之会同在744年；具体行程有异说。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "xintangshu",
+       "loc": "卷202《文艺传中·李白》"
+      },
+      {
+       "id": "quantangshi",
+       "loc": "杜甫《遣怀》《昔游》"
+      }
+     ]
+    },
+    {
+     "id": "libai-jiangjinjiu",
+     "y": 752,
+     "m": null,
+     "d": null,
+     "approx": true,
+     "precision": "year",
+     "kind": "writing",
+     "title": "作《将进酒》（系年待考）",
+     "place": "梁宋—嵩山一带（今河南）",
+     "lon": 112.96,
+     "lat": 34.46,
+     "summary": "《将进酒》是李白最著名的乐府诗之一，以“君不见黄河之水天上来”开篇，抒发怀才不遇的愤激与对人生的旷达。此诗系年与写作地点有异说，本图取天宝后期梁宋—嵩山一带说。",
+     "work": {
+      "title": "《将进酒》",
+      "quote": "君不见黄河之水天上来，奔流到海不复回。",
+      "note": "系年与写作地点诸说不一，此取天宝后期说。",
+      "source": "quantangshi"
+     },
+     "dateNote": "约年；约752年，具体年月与地点有争议。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "quantangshi",
+       "loc": "李白《将进酒》"
+      },
+      {
+       "id": "britannica_libai",
+       "loc": "Major works"
+      }
+     ]
+    },
+    {
+     "id": "libai-yongwang",
+     "y": 756,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "入永王李璘幕府",
+     "place": "浔阳（今江西九江）",
+     "lon": 116.0,
+     "lat": 29.7,
+     "summary": "安史之乱中，李白曾入永王李璘幕府。至德元载（756）永王引兵东下，李白作《永王东巡歌》十一首。次年永王兵败，李白因附逆获罪。",
+     "work": null,
+     "dateNote": "至德元载（756）；月份待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "xintangshu",
+       "loc": "卷202《文艺传中·李白》"
+      },
+      {
+       "id": "jiutangshu",
+       "loc": "卷190下《文苑传下·李白》"
+      }
+     ]
+    },
+    {
+     "id": "libai-exile",
+     "y": 757,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "系浔阳狱，长流夜郎",
+     "place": "浔阳（今江西九江）",
+     "lon": 116.0,
+     "lat": 29.7,
+     "summary": "永王兵败后，李白被系浔阳狱，经宋若思、崔涣等营救出狱，仍被判长流夜郎。",
+     "work": null,
+     "dateNote": "至德二载（757）；月份待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "xintangshu",
+       "loc": "卷202《文艺传中·李白》"
+      },
+      {
+       "id": "jiutangshu",
+       "loc": "卷190下《文苑传下·李白》"
+      }
+     ]
+    },
+    {
+     "id": "libai-baidi",
+     "y": 759,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "writing",
+     "title": "至白帝城遇赦，作《早发白帝城》",
+     "place": "白帝城（今重庆奉节）",
+     "lon": 109.46,
+     "lat": 31.02,
+     "summary": "李白流放夜郎，行至巫山、白帝城一带遇赦，随即乘舟东下江陵。名篇《早发白帝城》即写此行。",
+     "work": {
+      "title": "《早发白帝城》",
+      "quote": "朝辞白帝彩云间，千里江陵一日还。两岸猿声啼不住，轻舟已过万重山。",
+      "note": "乾元二年（759）遇赦东归途中所作。",
+      "source": "quantangshi"
+     },
+     "dateNote": "乾元二年（759）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "xintangshu",
+       "loc": "卷202《文艺传中·李白》"
+      },
+      {
+       "id": "quantangshi",
+       "loc": "李白《早发白帝城》"
+      }
+     ]
+    },
+    {
+     "id": "libai-death",
+     "y": 762,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "death",
+     "title": "卒于当涂",
+     "place": "当涂（今安徽马鞍山）",
+     "lon": 118.49,
+     "lat": 31.56,
+     "summary": "李白晚年依附当涂令李阳冰，宝应元年（762）卒于当涂，初葬龙山，后迁青山。民间“捉月”“骑鲸”等传说并非信史。",
+     "work": null,
+     "dateNote": "宝应元年（762）；月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "xintangshu",
+       "loc": "卷202《文艺传中·李白》"
+      },
+      {
+       "id": "britannica_libai",
+       "loc": "Death and legacy"
+      }
+     ]
+    }
+   ],
+   "works": [
+    {
+     "title": "《将进酒》",
+     "quote": "君不见黄河之水天上来，奔流到海不复回。",
+     "note": "约作于天宝后期；地点与系年有争议。",
+     "source": "quantangshi"
+    },
+    {
+     "title": "《早发白帝城》",
+     "quote": "朝辞白帝彩云间，千里江陵一日还。",
+     "note": "乾元二年遇赦东归时作。",
+     "source": "quantangshi"
+    },
+    {
+     "title": "《清平调三首》",
+     "quote": "云想衣裳花想容，春风拂槛露华浓。",
+     "note": "传为供奉翰林时所作，系年有争议。",
+     "source": "quantangshi"
+    }
+   ],
+   "sources": [
+    {
+     "id": "xintangshu",
+     "loc": "卷202《文艺传中·李白》"
+    },
+    {
+     "id": "jiutangshu",
+     "loc": "卷190下《文苑传下·李白》"
+    },
+    {
+     "id": "britannica_libai",
+     "loc": "Biography"
+    },
+    {
+     "id": "quantangshi",
+     "loc": "李白诗"
+    },
+    {
+     "id": "quantangwen",
+     "loc": "李白文"
+    }
+   ]
+  },
+  {
+   "id": "dufu",
+   "name": "杜甫",
+   "style": "子美",
+   "dates": "712—770",
+   "era": "唐",
+   "role": "诗人，自号少陵野老，世称“诗圣”",
+   "seal": "杜",
+   "summary": "杜甫是唐代伟大的现实主义诗人，其诗广泛反映安史之乱前后的社会现实，被称为“诗史”。他一生仕途困顿、流寓多地，晚年寓居成都草堂与夔州，最终卒于湘江舟中。",
+   "travelNote": "杜甫的生卒年、部分诗篇系年与卒地有不同记载；年代和地点存疑处均标注“约”“待考”或“有异说”。路线连线仅示先后顺序。",
+   "stops": [
+    {
+     "id": "dufu-birth",
+     "y": 712,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "birth",
+     "title": "生于河南巩县",
+     "place": "巩县（今河南巩义）",
+     "lon": 112.98,
+     "lat": 34.75,
+     "summary": "杜甫，字子美，祖籍襄阳，曾祖时迁居河南巩县。其祖父杜审言为初唐诗人，杜甫自幼受到良好文学熏陶。",
+     "work": null,
+     "dateNote": "生年712年；月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "jiutangshu",
+       "loc": "卷190下《文苑传下·杜甫》"
+      },
+      {
+       "id": "xintangshu",
+       "loc": "卷201《文艺传上·杜甫》"
+      }
+     ]
+    },
+    {
+     "id": "dufu-taishan",
+     "y": 736,
+     "m": null,
+     "d": null,
+     "approx": true,
+     "precision": "year",
+     "kind": "writing",
+     "title": "漫游齐赵，作《望岳》",
+     "place": "泰山（今山东泰安）",
+     "lon": 117.1,
+     "lat": 36.25,
+     "summary": "青年杜甫漫游齐、赵之间，登泰山而作《望岳》，以“会当凌绝顶，一览众山小”抒发抱负。此诗系年有开元后期诸说，本图取736年说。",
+     "work": {
+      "title": "《望岳》",
+      "quote": "会当凌绝顶，一览众山小。",
+      "note": "少年杜甫漫游齐赵时作；系年有异说。",
+      "source": "quantangshi"
+     },
+     "dateNote": "约年；约736年，具体年月有异说。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "quantangshi",
+       "loc": "杜甫《望岳》"
+      },
+      {
+       "id": "jiutangshu",
+       "loc": "卷190下《文苑传下·杜甫》"
+      }
+     ]
+    },
+    {
+     "id": "dufu-luoyang",
+     "y": 744,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "travel",
+     "title": "洛阳遇李白",
+     "place": "洛阳（今河南洛阳）",
+     "lon": 112.45,
+     "lat": 34.62,
+     "summary": "天宝三载（744），杜甫在洛阳与李白相识，同游梁宋，又同高适登吹台。杜甫后来多次在诗中追忆李白。",
+     "work": null,
+     "dateNote": "天宝三载（744）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "jiutangshu",
+       "loc": "卷190下《文苑传下·杜甫》"
+      },
+      {
+       "id": "xintangshu",
+       "loc": "卷201《文艺传上·杜甫》"
+      }
+     ]
+    },
+    {
+     "id": "dufu-changan",
+     "y": 755,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "授右卫率府兵曹参军",
+     "place": "长安（今陕西西安）",
+     "lon": 108.94,
+     "lat": 34.34,
+     "summary": "杜甫困居长安近十年，天宝十四载（755）始得右卫率府兵曹参军之职。同年冬，安史之乱爆发。",
+     "work": null,
+     "dateNote": "天宝十四载（755）；月份待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "jiutangshu",
+       "loc": "卷190下《文苑传下·杜甫》"
+      },
+      {
+       "id": "xintangshu",
+       "loc": "卷201《文艺传上·杜甫》"
+      }
+     ]
+    },
+    {
+     "id": "dufu-chunwang",
+     "y": 757,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "writing",
+     "title": "身陷长安，作《春望》",
+     "place": "长安（今陕西西安）",
+     "lon": 108.94,
+     "lat": 34.34,
+     "summary": "至德二载（757）春，杜甫身陷叛军占据的长安，目睹国破家亡，写下《春望》。同年四月，他逃至凤翔，被肃宗任为左拾遗。",
+     "work": {
+      "title": "《春望》",
+      "quote": "国破山河在，城春草木深。感时花溅泪，恨别鸟惊心。",
+      "note": "至德二载春在长安身陷叛军时作。",
+      "source": "quantangshi"
+     },
+     "dateNote": "至德二载（757）春；《春望》具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "quantangshi",
+       "loc": "杜甫《春望》"
+      },
+      {
+       "id": "jiutangshu",
+       "loc": "卷190下《文苑传下·杜甫》"
+      }
+     ]
+    },
+    {
+     "id": "dufu-tonggu",
+     "y": 759,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "travel",
+     "title": "由秦州、同谷入蜀",
+     "place": "同谷（今甘肃成县）",
+     "lon": 105.7,
+     "lat": 33.75,
+     "summary": "乾元二年（759），杜甫弃官，由秦州（今甘肃天水）南下同谷，再经蜀道入成都。一路艰险，写下《秦州杂诗》《同谷七歌》等。",
+     "work": null,
+     "dateNote": "乾元二年（759）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "jiutangshu",
+       "loc": "卷190下《文苑传下·杜甫》"
+      },
+      {
+       "id": "xintangshu",
+       "loc": "卷201《文艺传上·杜甫》"
+      }
+     ]
+    },
+    {
+     "id": "dufu-chengdu",
+     "y": 760,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "travel",
+     "title": "在成都浣花溪营建草堂",
+     "place": "成都（今四川成都）",
+     "lon": 104.07,
+     "lat": 30.66,
+     "summary": "杜甫在成都西郊浣花溪畔营建草堂，结束了一段颠沛流离的生活。此后数年间，他得到严武等地方官员的接济。",
+     "work": null,
+     "dateNote": "上元元年（760）；月份待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "jiutangshu",
+       "loc": "卷190下《文苑传下·杜甫》"
+      },
+      {
+       "id": "xintangshu",
+       "loc": "卷201《文艺传上·杜甫》"
+      }
+     ]
+    },
+    {
+     "id": "dufu-maowu",
+     "y": 761,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "writing",
+     "title": "作《茅屋为秋风所破歌》",
+     "place": "成都（今四川成都）",
+     "lon": 104.07,
+     "lat": 30.66,
+     "summary": "上元二年（761）秋，草堂为秋风所破，杜甫作《茅屋为秋风所破歌》，由自身困境推及天下寒士，留下“安得广厦千万间”的名句。",
+     "work": {
+      "title": "《茅屋为秋风所破歌》",
+      "quote": "安得广厦千万间，大庇天下寒士俱欢颜，风雨不动安如山。",
+      "note": "上元二年（761）作于成都草堂。",
+      "source": "quantangshi"
+     },
+     "dateNote": "上元二年（761）秋；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "quantangshi",
+       "loc": "杜甫《茅屋为秋风所破歌》"
+      },
+      {
+       "id": "xintangshu",
+       "loc": "卷201《文艺传上·杜甫》"
+      }
+     ]
+    },
+    {
+     "id": "dufu-zizhou",
+     "y": 763,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "writing",
+     "title": "闻官军收河南河北",
+     "place": "梓州（今四川三台）",
+     "lon": 105.09,
+     "lat": 31.1,
+     "summary": "广德元年（763）春，杜甫流寓梓州，闻官军收复河南河北、安史之乱结束，写下被后人称为“生平第一首快诗”的《闻官军收河南河北》。",
+     "work": {
+      "title": "《闻官军收河南河北》",
+      "quote": "剑外忽传收蓟北，初闻涕泪满衣裳。",
+      "note": "广德元年春作于梓州。",
+      "source": "quantangshi"
+     },
+     "dateNote": "广德元年（763）春；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "quantangshi",
+       "loc": "杜甫《闻官军收河南河北》"
+      },
+      {
+       "id": "jiutangshu",
+       "loc": "卷190下《文苑传下·杜甫》"
+      }
+     ]
+    },
+    {
+     "id": "dufu-kuizhou",
+     "y": 767,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "writing",
+     "title": "寓居夔州，作《登高》",
+     "place": "夔州（今重庆奉节）",
+     "lon": 109.46,
+     "lat": 31.02,
+     "summary": "大历元年（766）杜甫移居夔州，在此居住近两年，创作达到又一高峰。大历二年（767）重阳，他登高作《登高》，被誉为“古今七言律诗第一”。",
+     "work": {
+      "title": "《登高》",
+      "quote": "风急天高猿啸哀，渚清沙白鸟飞回。无边落木萧萧下，不尽长江滚滚来。",
+      "note": "大历二年（767）重阳作于夔州。",
+      "source": "quantangshi"
+     },
+     "dateNote": "大历二年（767）秋；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "quantangshi",
+       "loc": "杜甫《登高》"
+      },
+      {
+       "id": "jiutangshu",
+       "loc": "卷190下《文苑传下·杜甫》"
+      }
+     ]
+    },
+    {
+     "id": "dufu-death",
+     "y": 770,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "death",
+     "title": "卒于湘江舟中",
+     "place": "耒阳附近（今湖南耒阳）",
+     "lon": 112.86,
+     "lat": 26.42,
+     "summary": "大历五年（770）冬，杜甫携家出峡，漂泊于荆、湘之间，卒于湘江舟中。关于其卒地，有耒阳、长沙等不同说法；耒阳说源于《旧唐书》等记载。",
+     "work": null,
+     "dateNote": "大历五年（770）冬；月日与卒地有异说。",
+     "locNote": "本点标传统所说的耒阳附近，不代表定论。",
+     "sources": [
+      {
+       "id": "jiutangshu",
+       "loc": "卷190下《文苑传下·杜甫》"
+      },
+      {
+       "id": "xintangshu",
+       "loc": "卷201《文艺传上·杜甫》"
+      }
+     ]
+    }
+   ],
+   "works": [
+    {
+     "title": "《春望》",
+     "quote": "国破山河在，城春草木深。",
+     "note": "至德二载春作于长安。",
+     "source": "quantangshi"
+    },
+    {
+     "title": "《茅屋为秋风所破歌》",
+     "quote": "安得广厦千万间，大庇天下寒士俱欢颜。",
+     "note": "上元二年作于成都草堂。",
+     "source": "quantangshi"
+    },
+    {
+     "title": "《闻官军收河南河北》",
+     "quote": "剑外忽传收蓟北，初闻涕泪满衣裳。",
+     "note": "广德元年春作于梓州。",
+     "source": "quantangshi"
+    },
+    {
+     "title": "《登高》",
+     "quote": "无边落木萧萧下，不尽长江滚滚来。",
+     "note": "大历二年作于夔州。",
+     "source": "quantangshi"
+    }
+   ],
+   "sources": [
+    {
+     "id": "jiutangshu",
+     "loc": "卷190下《文苑传下·杜甫》"
+    },
+    {
+     "id": "xintangshu",
+     "loc": "卷201《文艺传上·杜甫》"
+    },
+    {
+     "id": "britannica_dufu",
+     "loc": "Biography"
+    },
+    {
+     "id": "quantangshi",
+     "loc": "杜甫诗"
+    }
+   ]
+  },
+  {
+   "id": "baijuyi",
+   "name": "白居易",
+   "style": "乐天，号香山居士、醉吟居士",
+   "dates": "772—846",
+   "era": "唐",
+   "role": "诗人，新乐府运动主要倡导者",
+   "seal": "白",
+   "summary": "白居易是唐代重要诗人，祖籍太原，生于河南新郑，官至太子少傅、刑部尚书。他倡导新乐府运动，强调“文章合为时而著，歌诗合为事而作”，代表作有《长恨歌》《琵琶行》《卖炭翁》等。",
+   "travelNote": "白居易的仕历和主要行踪据两《唐书》本传、年谱与诗文互证；具体到任月日部分从略，路线只表示先后顺序。",
+   "stops": [
+    {
+     "id": "baijuyi-birth",
+     "y": 772,
+     "m": 2,
+     "d": 28,
+     "approx": false,
+     "precision": "day",
+     "kind": "birth",
+     "title": "生于河南新郑",
+     "place": "新郑（今河南新郑）",
+     "lon": 113.74,
+     "lat": 34.39,
+     "summary": "白居易，字乐天，号香山居士，又号醉吟先生。祖籍太原，曾祖父时迁居下邽，本人出生于河南新郑。",
+     "work": null,
+     "dateNote": "公历772年2月28日（唐大历七年正月二十日），依通行中西历对照。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "jiutangshu",
+       "loc": "《白居易传》"
+      },
+      {
+       "id": "bai_shanxi",
+       "loc": "生平"
+      }
+     ]
+    },
+    {
+     "id": "baijuyi-jinshi",
+     "y": 800,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "study",
+     "title": "进士及第",
+     "place": "长安（今陕西西安）",
+     "lon": 108.94,
+     "lat": 34.34,
+     "summary": "贞元十六年（800），白居易进士及第，随后任秘书省校书郎。中唐科举与文学圈的经历，为他后来的讽谕诗创作提供了政治关怀。",
+     "work": null,
+     "dateNote": "贞元十六年（800）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "jiutangshu",
+       "loc": "《白居易传》"
+      },
+      {
+       "id": "xintangshu",
+       "loc": "《白居易传》"
+      }
+     ]
+    },
+    {
+     "id": "baijuyi-zhouzhi",
+     "y": 806,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任盩厔县尉，作《长恨歌》",
+     "place": "盩厔（今陕西周至）",
+     "lon": 108.22,
+     "lat": 34.16,
+     "summary": "元和元年（806），白居易罢校书郎，授盩厔县尉。相传与友人游仙游寺，作《长恨歌》，借唐玄宗、杨贵妃故事抒写兴亡之感。",
+     "work": {
+      "title": "《长恨歌》",
+      "quote": "在天愿作比翼鸟，在地愿为连理枝。",
+      "note": "以唐玄宗、杨贵妃故事为题材的长篇叙事诗。",
+      "source": "quantangshi"
+     },
+     "dateNote": "元和元年（806）；作诗月份待考。",
+     "locNote": "盩厔即今陕西周至；仙游寺在县城附近。",
+     "sources": [
+      {
+       "id": "jiutangshu",
+       "loc": "《白居易传》"
+      },
+      {
+       "id": "quantangshi",
+       "loc": "白居易《长恨歌》"
+      }
+     ]
+    },
+    {
+     "id": "baijuyi-shiyi",
+     "y": 808,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任左拾遗",
+     "place": "长安（今陕西西安）",
+     "lon": 108.94,
+     "lat": 34.34,
+     "summary": "元和三年（808），白居易任左拾遗，屡次上疏言事，并以《秦中吟》《新乐府》等讽谕诗批评时政。",
+     "work": null,
+     "dateNote": "元和三年（808）；月份待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "jiutangshu",
+       "loc": "《白居易传》"
+      },
+      {
+       "id": "xintangshu",
+       "loc": "《白居易传》"
+      }
+     ]
+    },
+    {
+     "id": "baijuyi-jiangzhou",
+     "y": 815,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "贬为江州司马",
+     "place": "江州（今江西九江）",
+     "lon": 115.99,
+     "lat": 29.71,
+     "summary": "元和十年（815），宰相武元衡遇刺，白居易上疏请捕凶手，被指越职言事，贬为江州司马。江州之贬是他政治抱负受挫的转折点。",
+     "work": null,
+     "dateNote": "元和十年（815）；具体到任月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "jiutangshu",
+       "loc": "《白居易传》"
+      },
+      {
+       "id": "xintangshu",
+       "loc": "《白居易传》"
+      }
+     ]
+    },
+    {
+     "id": "baijuyi-pipa",
+     "y": 816,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "writing",
+     "title": "作《琵琶行》",
+     "place": "江州（今江西九江）",
+     "lon": 115.99,
+     "lat": 29.71,
+     "summary": "元和十一年（816）秋，白居易在江州送客，闻舟中琵琶声，作《琵琶行》，借琵琶女身世抒发自己迁谪之感。",
+     "work": {
+      "title": "《琵琶行》",
+      "quote": "同是天涯沦落人，相逢何必曾相识。",
+      "note": "长篇叙事诗，作于江州司马任上。",
+      "source": "quantangshi"
+     },
+     "dateNote": "元和十一年（816）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "quantangshi",
+       "loc": "白居易《琵琶行》"
+      }
+     ]
+    },
+    {
+     "id": "baijuyi-zhongzhou",
+     "y": 819,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任忠州刺史",
+     "place": "忠州（今重庆忠县）",
+     "lon": 108.04,
+     "lat": 30.3,
+     "summary": "元和十三年（818）冬，白居易被任为忠州刺史，次年到任。在忠州城东山坡种花，称其地为“东坡”。",
+     "work": null,
+     "dateNote": "元和十四年（819）到任；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "jiutangshu",
+       "loc": "《白居易传》"
+      },
+      {
+       "id": "bai_shanxi",
+       "loc": "生平"
+      }
+     ]
+    },
+    {
+     "id": "baijuyi-hangzhou",
+     "y": 822,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任杭州刺史",
+     "place": "杭州（今浙江杭州）",
+     "lon": 120.16,
+     "lat": 30.25,
+     "summary": "长庆二年（822），白居易出任杭州刺史，主持疏浚六井、修筑西湖堤防，并作《钱塘湖石记》。",
+     "work": null,
+     "dateNote": "长庆二年（822）；七月任命、十月到任。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "jiutangshu",
+       "loc": "《白居易传》"
+      },
+      {
+       "id": "bai_shanxi",
+       "loc": "生平"
+      }
+     ]
+    },
+    {
+     "id": "baijuyi-suzhou",
+     "y": 825,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任苏州刺史",
+     "place": "苏州（今江苏苏州）",
+     "lon": 120.62,
+     "lat": 31.3,
+     "summary": "宝历元年（825），白居易出任苏州刺史，五月到任。翌年因病去职，此后与刘禹锡唱和，晚年多居洛阳。",
+     "work": null,
+     "dateNote": "宝历元年（825）五月到任，宝历二年（826）因病去职。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "jiutangshu",
+       "loc": "《白居易传》"
+      },
+      {
+       "id": "xintangshu",
+       "loc": "《白居易传》"
+      }
+     ]
+    },
+    {
+     "id": "baijuyi-death",
+     "y": 846,
+     "m": 9,
+     "d": 8,
+     "approx": false,
+     "precision": "day",
+     "kind": "death",
+     "title": "卒于洛阳",
+     "place": "洛阳（今河南洛阳）",
+     "lon": 112.45,
+     "lat": 34.62,
+     "summary": "会昌六年（846），白居易卒于洛阳，年七十五，葬于洛阳香山。他晚年笃信佛教，号香山居士。",
+     "work": null,
+     "dateNote": "公历846年9月8日（会昌六年八月十四日）。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "jiutangshu",
+       "loc": "《白居易传》"
+      },
+      {
+       "id": "bai_shanxi",
+       "loc": "生平"
+      }
+     ]
+    }
+   ],
+   "works": [
+    {
+     "title": "《长恨歌》",
+     "quote": "在天愿作比翼鸟，在地愿为连理枝。",
+     "note": "长篇叙事诗，以唐玄宗、杨贵妃故事为题材。",
+     "source": "quantangshi"
+    },
+    {
+     "title": "《琵琶行》",
+     "quote": "同是天涯沦落人，相逢何必曾相识。",
+     "note": "作于江州司马任上。",
+     "source": "quantangshi"
+    },
+    {
+     "title": "《卖炭翁》",
+     "quote": "可怜身上衣正单，心忧炭贱愿天寒。",
+     "note": "《新乐府》名篇，写卖炭老人的疾苦。",
+     "source": "quantangshi"
+    }
+   ],
+   "sources": [
+    {
+     "id": "jiutangshu",
+     "loc": "《白居易传》"
+    },
+    {
+     "id": "xintangshu",
+     "loc": "《白居易传》"
+    },
+    {
+     "id": "quantangshi",
+     "loc": "白居易诗"
+    },
+    {
+     "id": "bai_shanxi",
+     "loc": "生平"
+    }
+   ]
+  },
+  {
+   "id": "fanzhongyan",
+   "name": "范仲淹",
+   "style": "字希文，谥文正",
+   "dates": "989—1052",
+   "era": "北宋",
+   "role": "政治家、文学家",
+   "seal": "范",
+   "summary": "范仲淹是北宋政治家、文学家。他出身寒素，进士及第后历任地方官，主持庆历新政，在西北边防、吏治、教育与水利等方面均有建树；其《岳阳楼记》《渔家傲·秋思》等诗文广为传诵。",
+   "travelNote": "范仲淹仕途屡经贬谪，地方任职的头衔与到离时间在年谱中多有不同记载；本图取主要宦迹，连线只示顺序。",
+   "stops": [
+    {
+     "id": "fan-birth",
+     "y": 989,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "birth",
+     "title": "生于徐州",
+     "place": "徐州（今江苏徐州）",
+     "lon": 117.18,
+     "lat": 34.26,
+     "summary": "范仲淹，字希文，祖籍邠州，后徙家苏州吴县。父范墉任武宁军节度掌书记，范仲淹生于徐州官舍。",
+     "work": null,
+     "dateNote": "端拱二年（989）；具体月日有记载，本图只取年。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷314《范仲淹传》"
+      },
+      {
+       "id": "fan_nianpu",
+       "loc": "端拱二年条"
+      }
+     ]
+    },
+    {
+     "id": "fan-guangde",
+     "y": 1015,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "进士及第，授广德军司理参军",
+     "place": "广德（今安徽广德）",
+     "lon": 119.42,
+     "lat": 30.89,
+     "summary": "大中祥符八年（1015），范仲淹进士及第，授广德军司理参军，主管狱讼。此后历任集庆军节度推官、秘书省校书郎等职。",
+     "work": null,
+     "dateNote": "大中祥符八年（1015）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷314《范仲淹传》"
+      },
+      {
+       "id": "fan_nianpu",
+       "loc": "大中祥符八年条"
+      }
+     ]
+    },
+    {
+     "id": "fan-xinghua",
+     "y": 1025,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "知兴化县，倡议修筑捍海堰",
+     "place": "兴化（今江苏兴化）",
+     "lon": 119.84,
+     "lat": 32.94,
+     "summary": "天圣三年（1025），范仲淹知兴化县。面对海水倒灌，他倡议修筑捍海堰，后调离而由张纶等续成，民称“范公堤”。",
+     "work": null,
+     "dateNote": "天圣三年（1025）知兴化；捍海堰于天圣六年（1028）前后完工。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷314《范仲淹传》"
+      },
+      {
+       "id": "fan_nianpu",
+       "loc": "天圣三年至六年条"
+      }
+     ]
+    },
+    {
+     "id": "fan-youji",
+     "y": 1033,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "召为右司谏",
+     "place": "开封（今河南开封）",
+     "lon": 114.31,
+     "lat": 34.8,
+     "summary": "明道二年（1033），范仲淹召为右司谏。因谏止废郭皇后等事，出知睦州；此后又知苏州、饶州、润州等地。",
+     "work": null,
+     "dateNote": "明道二年（1033）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷314《范仲淹传》"
+      },
+      {
+       "id": "fan_nianpu",
+       "loc": "明道二年条"
+      }
+     ]
+    },
+    {
+     "id": "fan-raozhou",
+     "y": 1036,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "知饶州",
+     "place": "饶州（今江西鄱阳）",
+     "lon": 116.68,
+     "lat": 28.99,
+     "summary": "景祐三年（1036），范仲淹因论斥宰相吕夷简，被贬知饶州。其“先忧后乐”的政治关怀与屡贬不屈的经历相联系。",
+     "work": null,
+     "dateNote": "景祐三年（1036）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷314《范仲淹传》"
+      },
+      {
+       "id": "fan_nianpu",
+       "loc": "景祐三年条"
+      }
+     ]
+    },
+    {
+     "id": "fan-yanzhou",
+     "y": 1040,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任陕西经略安抚副使兼知延州",
+     "place": "延州（今陕西延安）",
+     "lon": 109.49,
+     "lat": 36.59,
+     "summary": "康定元年（1040），西夏战事吃紧，范仲淹以龙图阁直学士任陕西经略安抚副使，兼知延州，整顿边防、修筑城寨，西北边防渐固。",
+     "work": null,
+     "dateNote": "康定元年（1040）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷314《范仲淹传》"
+      },
+      {
+       "id": "fan_nianpu",
+       "loc": "康定元年条"
+      }
+     ]
+    },
+    {
+     "id": "fan-qingli",
+     "y": 1043,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任参知政事，推行庆历新政",
+     "place": "开封（今河南开封）",
+     "lon": 114.31,
+     "lat": 34.8,
+     "summary": "庆历三年（1043），范仲淹任枢密副使、参知政事，与富弼等上《答手诏条陈十事》，推行以整顿吏治、裁减冗官为中心的“庆历新政”。",
+     "work": null,
+     "dateNote": "庆历三年（1043）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷314《范仲淹传》"
+      },
+      {
+       "id": "fan_nianpu",
+       "loc": "庆历三年条"
+      }
+     ]
+    },
+    {
+     "id": "fan-dengzhou",
+     "y": 1046,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "writing",
+     "title": "知邓州，撰《岳阳楼记》",
+     "place": "邓州（今河南邓州）",
+     "lon": 112.09,
+     "lat": 32.69,
+     "summary": "庆历新政失败后，范仲淹出知邓州。应友人滕子京之请，作《岳阳楼记》，以“先天下之忧而忧，后天下之乐而乐”名句传世。",
+     "work": {
+      "title": "《岳阳楼记》",
+      "quote": "先天下之忧而忧，后天下之乐而乐。",
+      "note": "庆历六年（1046）应滕子京之请作于邓州。",
+      "source": "fan_wenzheng_gong_ji"
+     },
+     "dateNote": "庆历六年（1046）；《岳阳楼记》所署九月十五日。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷314《范仲淹传》"
+      },
+      {
+       "id": "fan_nianpu",
+       "loc": "庆历六年条"
+      },
+      {
+       "id": "fan_wenzheng_gong_ji",
+       "loc": "《岳阳楼记》"
+      }
+     ]
+    },
+    {
+     "id": "fan-death",
+     "y": 1052,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "death",
+     "title": "卒于徐州",
+     "place": "徐州（今江苏徐州）",
+     "lon": 117.18,
+     "lat": 34.26,
+     "summary": "皇祐四年（1052），范仲淹由青州赴颍州任，途中病逝于徐州。谥“文正”，有《范文正公集》传世。",
+     "work": null,
+     "dateNote": "皇祐四年（1052）；具体月日有记载，本图只取年。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷314《范仲淹传》"
+      },
+      {
+       "id": "fan_nianpu",
+       "loc": "皇祐四年条"
+      }
+     ]
+    }
+   ],
+   "works": [
+    {
+     "title": "《岳阳楼记》",
+     "quote": "先天下之忧而忧，后天下之乐而乐。",
+     "note": "庆历六年（1046）作于邓州。",
+     "source": "fan_wenzheng_gong_ji"
+    },
+    {
+     "title": "《渔家傲·秋思》",
+     "quote": "浊酒一杯家万里，燕然未勒归无计。",
+     "note": "北宋边塞词，写戍边之苦；见《范文正公集》。",
+     "source": "fan_wenzheng_gong_ji"
+    }
+   ],
+   "sources": [
+    {
+     "id": "songshi",
+     "loc": "卷314《范仲淹传》"
+    },
+    {
+     "id": "fan_nianpu",
+     "loc": "全书"
+    },
+    {
+     "id": "fan_wenzheng_gong_ji",
+     "loc": "全书"
+    }
+   ]
+  },
+  {
+   "id": "wanganshi",
+   "name": "王安石",
+   "style": "字介甫，号半山",
+   "dates": "1021—1086",
+   "era": "北宋",
+   "role": "政治家、文学家、改革家",
+   "seal": "王",
+   "summary": "王安石是北宋政治家、文学家、思想家。宋神宗时主持熙宁变法，推行青苗、免役、市易、保甲等新法；因守旧派反对而两度罢相，退居江宁。其诗文风格峭拔，政论与变法思想影响深远。",
+   "travelNote": "王安石两次罢相、复相与地方任期在不同年谱中系月略有差异；本图取主要转折，行迹连线仅示先后。",
+   "stops": [
+    {
+     "id": "wang-birth",
+     "y": 1021,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "birth",
+     "title": "生于抚州临川",
+     "place": "临川（今江西抚州）",
+     "lon": 116.36,
+     "lat": 27.95,
+     "summary": "王安石，字介甫，号半山，抚州临川人。父王益历任州县官，王安石少随父宦游，读书志于经世。",
+     "work": null,
+     "dateNote": "天禧五年（1021）；本图只取年。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷327《王安石传》"
+      },
+      {
+       "id": "wang_anshi_ji",
+       "loc": "《临川先生文集》"
+      },
+      {
+       "id": "wang_anshi_nianpu",
+       "loc": "天禧五年条"
+      }
+     ]
+    },
+    {
+     "id": "wang-yangzhou",
+     "y": 1042,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "进士及第，签书淮南判官",
+     "place": "扬州（今江苏扬州）",
+     "lon": 119.41,
+     "lat": 32.39,
+     "summary": "庆历二年（1042），王安石进士及第，签书淮南判官，治所在扬州。此后历任鄞县知县、舒州通判等职。",
+     "work": null,
+     "dateNote": "庆历二年（1042）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷327《王安石传》"
+      },
+      {
+       "id": "wang_anshi_nianpu",
+       "loc": "庆历二年条"
+      }
+     ]
+    },
+    {
+     "id": "wang-yinxian",
+     "y": 1047,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "知鄞县",
+     "place": "鄞县（今浙江宁波）",
+     "lon": 121.55,
+     "lat": 29.87,
+     "summary": "庆历七年（1047），王安石知鄞县，组织兴修水利、贷谷与民，颇有政绩。其地方治理经验后来成为变法主张的一部分。",
+     "work": null,
+     "dateNote": "庆历七年（1047）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷327《王安石传》"
+      },
+      {
+       "id": "wang_anshi_nianpu",
+       "loc": "庆历七年条"
+      }
+     ]
+    },
+    {
+     "id": "wang-jiangdong",
+     "y": 1057,
+     "m": null,
+     "d": null,
+     "approx": true,
+     "precision": "year",
+     "kind": "office",
+     "title": "提点江东刑狱",
+     "place": "江宁（今江苏南京）",
+     "lon": 118.8,
+     "lat": 32.06,
+     "summary": "嘉祐年间，王安石任提点江东刑狱，按察江南东路司法与行政。他上书仁宗，系统提出改革吏治、理财与养兵的主张。",
+     "work": null,
+     "dateNote": "约嘉祐三年（1058）；具体到任期与年月待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷327《王安石传》"
+      },
+      {
+       "id": "wang_anshi_nianpu",
+       "loc": "嘉祐三年条"
+      }
+     ]
+    },
+    {
+     "id": "wang-can-zheng",
+     "y": 1069,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任参知政事，主持变法",
+     "place": "开封（今河南开封）",
+     "lon": 114.31,
+     "lat": 34.8,
+     "summary": "熙宁二年（1069），宋神宗任王安石为参知政事，设立制置三司条例司，陆续推行青苗、免役、均输、市易、保甲等新法。",
+     "work": null,
+     "dateNote": "熙宁二年（1069）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷327《王安石传》"
+      },
+      {
+       "id": "wang_anshi_nianpu",
+       "loc": "熙宁二年条"
+      }
+     ]
+    },
+    {
+     "id": "wang-xiang",
+     "y": 1070,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "拜同中书门下平章事",
+     "place": "开封（今河南开封）",
+     "lon": 114.31,
+     "lat": 34.8,
+     "summary": "熙宁三年（1070），王安石拜同中书门下平章事，位居宰相，继续推行新法，同时与司马光、韩琦等反对者展开长期争论。",
+     "work": null,
+     "dateNote": "熙宁三年（1070）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷327《王安石传》"
+      },
+      {
+       "id": "wang_anshi_nianpu",
+       "loc": "熙宁三年条"
+      }
+     ]
+    },
+    {
+     "id": "wang-baxiang",
+     "y": 1074,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "罢相，出知江宁府",
+     "place": "江宁（今江苏南京）",
+     "lon": 118.8,
+     "lat": 32.06,
+     "summary": "熙宁七年（1074），因新法迭遭反对、变法派内部矛盾加剧，王安石罢相，出知江宁府。次年又奉召还京，复任宰相。",
+     "work": null,
+     "dateNote": "熙宁七年（1074）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷327《王安石传》"
+      },
+      {
+       "id": "wang_anshi_nianpu",
+       "loc": "熙宁七年条"
+      }
+     ]
+    },
+    {
+     "id": "wang-fuxiang",
+     "y": 1076,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "复相后再罢，退居江宁",
+     "place": "开封（今河南开封）",
+     "lon": 114.31,
+     "lat": 34.8,
+     "summary": "熙宁八年（1075）王安石复相，翌年再次罢相，出判江宁府。此后退居江宁半山园，不问政事，元祐元年（1086）卒。",
+     "work": null,
+     "dateNote": "熙宁九年（1076）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷327《王安石传》"
+      },
+      {
+       "id": "wang_anshi_nianpu",
+       "loc": "熙宁八年至九年条"
+      }
+     ]
+    },
+    {
+     "id": "wang-death",
+     "y": 1086,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "death",
+     "title": "卒于江宁",
+     "place": "江宁（今江苏南京）",
+     "lon": 118.8,
+     "lat": 32.06,
+     "summary": "元祐元年（1086），王安石卒于江宁。其新法在保守派执政后多被废除，其诗文与政论后世编为《临川先生文集》。",
+     "work": null,
+     "dateNote": "元祐元年（1086）；本图只取年。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷327《王安石传》"
+      },
+      {
+       "id": "wang_anshi_nianpu",
+       "loc": "元祐元年条"
+      }
+     ]
+    }
+   ],
+   "works": [
+    {
+     "title": "《泊船瓜洲》",
+     "quote": "春风又绿江南岸，明月何时照我还。",
+     "note": "王安石晚年退居江宁时所作；见《临川先生文集》。",
+     "source": "wang_anshi_ji"
+    },
+    {
+     "title": "《答司马谏议书》",
+     "quote": "度义而后动，是而不见可悔故也。",
+     "note": "熙宁变法期间答司马光来信；见《临川先生文集》。",
+     "source": "wang_anshi_ji"
+    },
+    {
+     "title": "《元日》",
+     "quote": "爆竹声中一岁除，春风送暖入屠苏。",
+     "note": "见《临川先生文集》。",
+     "source": "wang_anshi_ji"
+    }
+   ],
+   "sources": [
+    {
+     "id": "songshi",
+     "loc": "卷327《王安石传》"
+    },
+    {
+     "id": "wang_anshi_ji",
+     "loc": "全书"
+    },
+    {
+     "id": "wang_anshi_nianpu",
+     "loc": "全书"
+    }
+   ]
+  },
+  {
+   "id": "sushi",
+   "name": "苏轼",
+   "style": "字子瞻，号东坡居士，世称苏东坡",
+   "dates": "1037—1101",
+   "era": "北宋",
+   "role": "文学家、书画家、政治家",
+   "seal": "苏",
+   "summary": "苏轼是北宋文学家、书画家、政治家。其诗文、词、赋、书画俱有盛名，与父苏洵、弟苏辙合称“三苏”。仕途历仁宗、英宗、神宗、哲宗、徽宗五朝，因新法政争与“乌台诗案”多次被贬，晚岁远贬惠州、儋州。",
+   "travelNote": "苏轼的仕宦与贬谪路线复杂，部分任职、贬所与作品系年有异说；本图取主要转折，连线只示顺序，不表示实际交通路线。",
+   "stops": [
+    {
+     "id": "su-birth",
+     "y": 1037,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "birth",
+     "title": "生于眉州眉山",
+     "place": "眉山（今四川眉山）",
+     "lon": 103.85,
+     "lat": 30.08,
+     "summary": "苏轼，字子瞻，号东坡居士，眉州眉山人。父苏洵、弟苏辙并有文名，后世合称“三苏”。",
+     "work": null,
+     "dateNote": "生年1037年；本图只取年。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷338《苏轼传》"
+      },
+      {
+       "id": "su_shi_nianpu",
+       "loc": "景祐四年条"
+      }
+     ]
+    },
+    {
+     "id": "su-kaifeng",
+     "y": 1057,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "study",
+     "title": "进士及第",
+     "place": "开封（今河南开封）",
+     "lon": 114.31,
+     "lat": 34.8,
+     "summary": "嘉祐二年（1057），苏轼进士及第，主考官欧阳修激赏其文。同年母丧，归蜀守制；嘉祐六年（1061）应制科，入三等。",
+     "work": null,
+     "dateNote": "嘉祐二年（1057）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷338《苏轼传》"
+      },
+      {
+       "id": "su_shi_nianpu",
+       "loc": "嘉祐二年条"
+      }
+     ]
+    },
+    {
+     "id": "su-fengxiang",
+     "y": 1061,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任凤翔府签判",
+     "place": "凤翔（今陕西凤翔）",
+     "lon": 107.39,
+     "lat": 34.52,
+     "summary": "嘉祐六年（1061），苏轼应制科后授大理评事，签书凤翔府判官。这是他第一次地方任职，开始接触民政与司法。",
+     "work": null,
+     "dateNote": "嘉祐六年（1061）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷338《苏轼传》"
+      },
+      {
+       "id": "su_shi_nianpu",
+       "loc": "嘉祐六年条"
+      }
+     ]
+    },
+    {
+     "id": "su-hangzhou",
+     "y": 1071,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任杭州通判",
+     "place": "杭州（今浙江杭州）",
+     "lon": 120.15,
+     "lat": 30.25,
+     "summary": "熙宁四年（1071），苏轼因反对王安石新法中的部分措施，请求外任，通判杭州。他在杭州处理刑狱、赈灾与河工，并写下大量西湖山水诗。",
+     "work": null,
+     "dateNote": "熙宁四年（1071）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷338《苏轼传》"
+      },
+      {
+       "id": "su_shi_nianpu",
+       "loc": "熙宁四年条"
+      }
+     ]
+    },
+    {
+     "id": "su-mizhou",
+     "y": 1074,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "知密州",
+     "place": "密州（今山东诸城）",
+     "lon": 119.41,
+     "lat": 35.99,
+     "summary": "熙宁七年（1074），苏轼由杭州通判改知密州。在密州作《江城子·密州出猎》《水调歌头·明月几时有》等。",
+     "work": null,
+     "dateNote": "熙宁七年（1074）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷338《苏轼传》"
+      },
+      {
+       "id": "su_shi_nianpu",
+       "loc": "熙宁七年条"
+      }
+     ]
+    },
+    {
+     "id": "su-xuzhou",
+     "y": 1077,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "知徐州",
+     "place": "徐州（今江苏徐州）",
+     "lon": 117.18,
+     "lat": 34.26,
+     "summary": "熙宁十年（1077），苏轼知徐州。黄河决口、水逼徐州城时，他组织军民筑堤抗洪，保全城池。",
+     "work": null,
+     "dateNote": "熙宁十年（1077）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷338《苏轼传》"
+      },
+      {
+       "id": "su_shi_nianpu",
+       "loc": "熙宁十年条"
+      }
+     ]
+    },
+    {
+     "id": "su-huzhou",
+     "y": 1079,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "知湖州，乌台诗案",
+     "place": "湖州（今浙江湖州）",
+     "lon": 120.09,
+     "lat": 30.89,
+     "summary": "元丰二年（1079），苏轼知湖州，因所谓“乌台诗案”被逮至京，下御史台狱。后经多方营救，贬为黄州团练副使。",
+     "work": null,
+     "dateNote": "元丰二年（1079）；具体月日以年谱为宜。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷338《苏轼传》"
+      },
+      {
+       "id": "su_shi_nianpu",
+       "loc": "元丰二年条"
+      }
+     ]
+    },
+    {
+     "id": "su-huangzhou",
+     "y": 1080,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "贬黄州团练副使",
+     "place": "黄州（今湖北黄冈）",
+     "lon": 114.88,
+     "lat": 30.45,
+     "summary": "元丰三年（1080），苏轼至黄州，以团练副使安置，不得签书公事。他躬耕东坡，自号东坡居士，作《赤壁赋》《念奴娇·赤壁怀古》等。",
+     "work": null,
+     "dateNote": "元丰三年（1080）；具体到黄州月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷338《苏轼传》"
+      },
+      {
+       "id": "su_shi_nianpu",
+       "loc": "元丰三年条"
+      }
+     ]
+    },
+    {
+     "id": "su-kaifeng2",
+     "y": 1086,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "还朝任翰林学士",
+     "place": "开封（今河南开封）",
+     "lon": 114.31,
+     "lat": 34.8,
+     "summary": "元祐元年（1086），哲宗即位、高太后垂帘，苏轼被召还京，任中书舍人、翰林学士等，参与起草诏令。因与司马光等政见不合，又自请外任。",
+     "work": null,
+     "dateNote": "元祐元年（1086）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷338《苏轼传》"
+      },
+      {
+       "id": "su_shi_nianpu",
+       "loc": "元祐元年条"
+      }
+     ]
+    },
+    {
+     "id": "su-hangzhou2",
+     "y": 1089,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "再知杭州，疏浚西湖",
+     "place": "杭州（今浙江杭州）",
+     "lon": 120.15,
+     "lat": 30.25,
+     "summary": "元祐四年（1089），苏轼再知杭州。他疏浚西湖、修筑堤岸，后人称为“苏堤”；又设病坊、赈济灾民。",
+     "work": null,
+     "dateNote": "元祐四年（1089）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷338《苏轼传》"
+      },
+      {
+       "id": "su_shi_nianpu",
+       "loc": "元祐四年条"
+      }
+     ]
+    },
+    {
+     "id": "su-huizhou",
+     "y": 1094,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "贬惠州",
+     "place": "惠州（今广东惠州）",
+     "lon": 114.42,
+     "lat": 23.11,
+     "summary": "绍圣元年（1094），苏轼被贬惠州。他在岭南生活数载，写下“日啖荔枝三百颗，不辞长作岭南人”等诗句，并关心当地水利与民生。",
+     "work": null,
+     "dateNote": "绍圣元年（1094）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷338《苏轼传》"
+      },
+      {
+       "id": "su_shi_nianpu",
+       "loc": "绍圣元年条"
+      }
+     ]
+    },
+    {
+     "id": "su-danzhou",
+     "y": 1097,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "贬儋州",
+     "place": "儋州（今海南儋州）",
+     "lon": 109.58,
+     "lat": 19.52,
+     "summary": "绍圣四年（1097），苏轼再贬儋州。他在海南教民耕作、兴办学堂，与当地士人交游；徽宗即位后北归。",
+     "work": null,
+     "dateNote": "绍圣四年（1097）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷338《苏轼传》"
+      },
+      {
+       "id": "su_shi_nianpu",
+       "loc": "绍圣四年条"
+      }
+     ]
+    },
+    {
+     "id": "su-death",
+     "y": 1101,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "death",
+     "title": "北归途中卒于常州",
+     "place": "常州（今江苏常州）",
+     "lon": 119.97,
+     "lat": 31.81,
+     "summary": "建中靖国元年（1101），苏轼遇赦北归，途中病逝于常州。其诗文、书画与政治生涯跨越北宋后期，后世编为《苏轼文集》《苏轼诗集》等。",
+     "work": null,
+     "dateNote": "建中靖国元年（1101）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "songshi",
+       "loc": "卷338《苏轼传》"
+      },
+      {
+       "id": "su_shi_nianpu",
+       "loc": "建中靖国元年条"
+      }
+     ]
+    }
+   ],
+   "works": [
+    {
+     "title": "《念奴娇·赤壁怀古》",
+     "quote": "大江东去，浪淘尽，千古风流人物。",
+     "note": "元丰五年（1082）前后作于黄州。",
+     "source": "su_shi_shiji"
+    },
+    {
+     "title": "《赤壁赋》",
+     "quote": "寄蜉蝣于天地，渺沧海之一粟。",
+     "note": "元丰五年（1082）作于黄州；见《苏轼文集》。",
+     "source": "su_shi_wenji"
+    },
+    {
+     "title": "《题西林壁》",
+     "quote": "不识庐山真面目，只缘身在此山中。",
+     "note": "元丰七年（1084）游庐山作；见《苏轼诗集》。",
+     "source": "su_shi_shiji"
+    }
+   ],
+   "sources": [
+    {
+     "id": "songshi",
+     "loc": "卷338《苏轼传》"
+    },
+    {
+     "id": "su_shi_nianpu",
+     "loc": "全书"
+    },
+    {
+     "id": "su_shi_wenji",
+     "loc": "全书"
+    },
+    {
+     "id": "su_shi_shiji",
+     "loc": "全书"
+    }
+   ]
+  },
+  {
+   "id": "yuqian",
+   "name": "于谦",
+   "style": "字廷益，号节庵",
+   "dates": "1398—1457",
+   "era": "明",
+   "role": "政治家、军事家",
+   "seal": "于",
+   "summary": "于谦是明代政治家、军事家。永乐进士，宣德年间巡抚河南、山西；土木堡之变后拥立景帝、任兵部尚书，主持北京保卫战，击退瓦剌，是明朝中的关键人物。1457年“夺门之变”后遇害，后获平反。",
+   "travelNote": "于谦巡抚两省、巡按各地的任期与行程在《明史》和年谱中记录不一；本图取主要转折，连线只示顺序。",
+   "stops": [
+    {
+     "id": "yuqian-birth",
+     "y": 1398,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "birth",
+     "title": "生于杭州钱塘",
+     "place": "杭州（今浙江杭州）",
+     "lon": 120.15,
+     "lat": 30.25,
+     "summary": "于谦，字廷益，号节庵，浙江杭州府钱塘县人。少年读书有过目成诵之誉，后中永乐进士。",
+     "work": null,
+     "dateNote": "洪武三十一年（1398）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "mingshi",
+       "loc": "卷170《于谦传》"
+      },
+      {
+       "id": "yu_qian_ji",
+       "loc": "附录生平资料"
+      }
+     ]
+    },
+    {
+     "id": "yuqian-jinshi",
+     "y": 1421,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "study",
+     "title": "进士及第",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "永乐十九年（1421），于谦中进士。此后授御史，巡按江西、河南、山西等地，以刚正著称。",
+     "work": null,
+     "dateNote": "永乐十九年（1421）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "mingshi",
+       "loc": "卷170《于谦传》"
+      }
+     ]
+    },
+    {
+     "id": "yuqian-yushi",
+     "y": 1426,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "授山西道监察御史",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "宣德初，于谦授山西道监察御史。曾随宣宗平定汉王朱高煦之叛，以严词斥责高煦，得到宣宗赏识。",
+     "work": null,
+     "dateNote": "约宣德元年（1426）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "mingshi",
+       "loc": "卷170《于谦传》"
+      }
+     ]
+    },
+    {
+     "id": "yuqian-xunfu",
+     "y": 1430,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "以兵部右侍郎巡抚河南、山西",
+     "place": "开封（今河南开封）",
+     "lon": 114.31,
+     "lat": 34.8,
+     "summary": "宣德五年（1430），于谦以兵部右侍郎巡抚河南、山西，招抚流民、赈济灾荒、修治黄河堤防，在两省任官多年。",
+     "work": null,
+     "dateNote": "宣德五年（1430）；具体月日待考。",
+     "locNote": "以开封作为河南巡抚驻地示意；两省巡视非固定驻一地。",
+     "sources": [
+      {
+       "id": "mingshi",
+       "loc": "卷170《于谦传》"
+      }
+     ]
+    },
+    {
+     "id": "yuqian-beijing",
+     "y": 1449,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "任兵部尚书，主持北京保卫战",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "土木堡之变后，英宗被瓦剌俘获。于谦力排南迁之议，拥立郕王为景帝，任兵部尚书，主持北京保卫战，击退瓦剌军，保住了京师。",
+     "work": null,
+     "dateNote": "正统十四年（1449）；具体月日以《明史》本传与年谱为宜。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "mingshi",
+       "loc": "卷170《于谦传》"
+      }
+     ]
+    },
+    {
+     "id": "yuqian-death",
+     "y": 1457,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "death",
+     "title": "夺门之变后遇害",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "景泰八年（1457），石亨、徐有贞等发动“夺门之变”，英宗复辟，于谦被诬以谋逆处死。成化年间平反，赠太傅，谥“肃愍”，后改谥“忠肃”。",
+     "work": null,
+     "dateNote": "天顺元年（1457）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "mingshi",
+       "loc": "卷170《于谦传》"
+      }
+     ]
+    }
+   ],
+   "works": [
+    {
+     "title": "《石灰吟》",
+     "quote": "粉骨碎身浑不怕，要留清白在人间。",
+     "note": "传为于谦少年或早年所作；文字与著作权有异说。",
+     "source": "yu_qian_ji"
+    },
+    {
+     "title": "《咏煤炭》",
+     "quote": "但愿苍生俱饱暖，不辞辛苦出山林。",
+     "note": "见《于忠肃公集》。",
+     "source": "yu_qian_ji"
+    }
+   ],
+   "sources": [
+    {
+     "id": "mingshi",
+     "loc": "卷170《于谦传》"
+    },
+    {
+     "id": "yu_qian_ji",
+     "loc": "全书"
+    }
+   ]
+  },
+  {
+   "id": "huzongxian",
+   "name": "胡宗宪",
+   "style": "字汝贞，号梅林",
+   "dates": "1512—1565",
+   "era": "明",
+   "role": "军事家、抗倭总督",
+   "seal": "胡",
+   "summary": "胡宗宪是明代军事家、政治家。嘉靖进士，历任知县、御史，嘉靖后期巡按浙江并任浙直总督，统筹东南抗倭；倚重俞大猷、戚继光等，支持幕府编纂《筹海图编》。后因严嵩案牵连下狱，死于狱中。",
+   "travelNote": "胡宗宪的职衔、辖区与到任时间在不同史料中记载不一；本图取抗倭主要阶段，具体年月以史料为准。",
+   "stops": [
+    {
+     "id": "huzongxian-birth",
+     "y": 1512,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "birth",
+     "title": "生于徽州绩溪",
+     "place": "绩溪（今安徽绩溪）",
+     "lon": 118.59,
+     "lat": 30.07,
+     "summary": "胡宗宪，字汝贞，号梅林，南直隶徽州府绩溪县人。出身锦衣卫世家，嘉靖十七年（1538）进士及第。",
+     "work": null,
+     "dateNote": "正德七年（1512）；本图只取年。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "mingshi",
+       "loc": "卷205《胡宗宪传》"
+      },
+      {
+       "id": "chouhai_tubian",
+       "loc": "相关传记资料"
+      }
+     ]
+    },
+    {
+     "id": "huzongxian-jinshi",
+     "y": 1538,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "study",
+     "title": "进士及第",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "嘉靖十七年（1538），胡宗宪中进士。此后任知县、监察御史，逐渐转入东南海防事务。",
+     "work": null,
+     "dateNote": "嘉靖十七年（1538）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "mingshi",
+       "loc": "卷205《胡宗宪传》"
+      }
+     ]
+    },
+    {
+     "id": "huzongxian-yidu",
+     "y": 1540,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任益都知县",
+     "place": "益都（今山东青州）",
+     "lon": 118.48,
+     "lat": 36.7,
+     "summary": "嘉靖十九年（1540），胡宗宪任山东青州府益都县知县，处理旱蝗、盗贼与赋役，以干练著称。",
+     "work": null,
+     "dateNote": "嘉靖十九年（1540）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "mingshi",
+       "loc": "卷205《胡宗宪传》"
+      }
+     ]
+    },
+    {
+     "id": "huzongxian-zhejiang",
+     "y": 1549,
+     "m": null,
+     "d": null,
+     "approx": true,
+     "precision": "year",
+     "kind": "office",
+     "title": "巡按浙江",
+     "place": "杭州（今浙江杭州）",
+     "lon": 120.15,
+     "lat": 30.25,
+     "summary": "嘉靖后期，东南倭寇猖獗，胡宗宪巡按浙江，参与海防与抗倭。他招揽徐渭等幕僚，并倚重俞大猷、戚继光等将领。",
+     "work": null,
+     "dateNote": "约嘉靖二十八年（1549）；具体到任月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "mingshi",
+       "loc": "卷205《胡宗宪传》"
+      },
+      {
+       "id": "chouhai_tubian",
+       "loc": "浙江海防与倭寇条"
+      }
+     ]
+    },
+    {
+     "id": "huzongxian-zongdu",
+     "y": 1557,
+     "m": null,
+     "d": null,
+     "approx": true,
+     "precision": "year",
+     "kind": "office",
+     "title": "任浙直总督",
+     "place": "杭州（今浙江杭州）",
+     "lon": 120.15,
+     "lat": 30.25,
+     "summary": "嘉靖三十六年（1557）前后，胡宗宪任浙直总督，统筹浙江、南直隶、福建军务，主持剿抚倭寇与海商。其幕府与《筹海图编》的编纂关系密切。",
+     "work": null,
+     "dateNote": "约嘉靖三十六年（1557）；职衔与到任年月待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "mingshi",
+       "loc": "卷205《胡宗宪传》"
+      },
+      {
+       "id": "chouhai_tubian",
+       "loc": "全书"
+      }
+     ]
+    },
+    {
+     "id": "huzongxian-pingwo",
+     "y": 1562,
+     "m": null,
+     "d": null,
+     "approx": true,
+     "precision": "year",
+     "kind": "event",
+     "title": "浙倭渐平，转剿福建",
+     "place": "杭州（今浙江杭州）",
+     "lon": 120.15,
+     "lat": 30.25,
+     "summary": "嘉靖四十一年（1562）前后，胡宗宪主持的东南抗倭取得重大进展，浙江倭患渐平。此后因严嵩案牵连，政治处境转危。",
+     "work": null,
+     "dateNote": "约嘉靖四十一年（1562）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "mingshi",
+       "loc": "卷205《胡宗宪传》"
+      },
+      {
+       "id": "chouhai_tubian",
+       "loc": "全书"
+      }
+     ]
+    },
+    {
+     "id": "huzongxian-yu",
+     "y": 1563,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "被劾下狱",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "嘉靖四十一年（1562）严嵩罢相，胡宗宪因党附严嵩被劾；次年被逮至京，后曾一度释放，复因《辩诬疏》等事下狱。",
+     "work": null,
+     "dateNote": "嘉靖四十一年至四十二年（1562—1563）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "mingshi",
+       "loc": "卷205《胡宗宪传》"
+      }
+     ]
+    },
+    {
+     "id": "huzongxian-death",
+     "y": 1565,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "death",
+     "title": "死于狱中",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "嘉靖四十四年（1565），胡宗宪在狱中自杀。隆庆六年（1572）获平反。其主持编纂的《筹海图编》保存了明代东南海防与倭寇的重要资料。",
+     "work": null,
+     "dateNote": "嘉靖四十四年（1565）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "mingshi",
+       "loc": "卷205《胡宗宪传》"
+      },
+      {
+       "id": "chouhai_tubian",
+       "loc": "全书"
+      }
+     ]
+    }
+   ],
+   "works": [
+    {
+     "title": "《筹海图编》",
+     "quote": "",
+     "note": "胡宗宪任浙江总督时主持、郑若曾等编纂的海防图籍；记载明代东南沿海地理、海防与倭寇。",
+     "source": "chouhai_tubian"
+    }
+   ],
+   "sources": [
+    {
+     "id": "mingshi",
+     "loc": "卷205《胡宗宪传》"
+    },
+    {
+     "id": "chouhai_tubian",
+     "loc": "全书"
+    }
+   ]
+  },
+  {
+   "id": "linzexu",
+   "name": "林则徐",
+   "style": "元抚、少穆",
+   "dates": "1785—1850",
+   "era": "清",
+   "role": "政治家、民族英雄，中国近代“开眼看世界”的先驱",
+   "seal": "林",
+   "summary": "林则徐历任多省要职，1839年以钦差大臣赴广东禁烟，主持虎门销烟。鸦片战争后遭革职遣戍伊犁，晚年复起，病逝于赴广西途中。他组织编译《四洲志》，是近代中国了解世界的重要先驱。",
+   "travelNote": "林则徐的日记、奏稿与年谱可考其行踪，但部分日期（到任、启程等）尚待逐日核对；本图对月份不明者只标年。",
+   "stops": [
+    {
+     "id": "lin-birth",
+     "y": 1785,
+     "m": 8,
+     "d": 30,
+     "approx": false,
+     "precision": "day",
+     "kind": "birth",
+     "title": "生于福建侯官",
+     "place": "侯官（今福建福州）",
+     "lon": 119.3,
+     "lat": 26.07,
+     "summary": "林则徐，字元抚，又字少穆、石麟，晚号俟村老人。生于福建侯官县一个清贫的知识分子家庭。",
+     "work": null,
+     "dateNote": "公历1785年8月30日（清乾隆五十年七月二十六日）。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《林则徐传》"
+      },
+      {
+       "id": "lin_zexu_ji",
+       "loc": "年谱"
+      },
+      {
+       "id": "britannica_linzexu",
+       "loc": "Early life"
+      }
+     ]
+    },
+    {
+     "id": "lin-jinshi",
+     "y": 1811,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "中进士，入翰林院",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "嘉庆十六年（1811），林则徐中进士，选庶吉士，授编修。此后历任江苏、湖北、河南、山东等地方官，以干练清廉著称。",
+     "work": null,
+     "dateNote": "嘉庆十六年（1811）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《林则徐传》"
+      }
+     ]
+    },
+    {
+     "id": "lin-huguang",
+     "y": 1837,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任湖广总督",
+     "place": "武昌（今湖北武汉）",
+     "lon": 114.3,
+     "lat": 30.55,
+     "summary": "道光十七年（1837），林则徐任湖广总督，在湖北、湖南厉行禁烟，查拿烟贩、收缴烟具，成效显著，并上奏主张严禁鸦片。",
+     "work": null,
+     "dateNote": "道光十七年（1837）；月份待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《林则徐传》"
+      },
+      {
+       "id": "lin_zexu_ji",
+       "loc": "禁烟奏稿"
+      }
+     ]
+    },
+    {
+     "id": "lin-beijing",
+     "y": 1838,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "奉召入京，受命为钦差大臣",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "道光十八年（1838），林则徐奉召入京，八次觐见道光帝，力陈鸦片之害。随后被任命为钦差大臣，赴广东查禁鸦片。",
+     "work": null,
+     "dateNote": "道光十八年（1838）；被任命为钦差大臣在年底，具体日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《林则徐传》"
+      },
+      {
+       "id": "lin_zexu_ji",
+       "loc": "禁烟奏稿"
+      }
+     ]
+    },
+    {
+     "id": "lin-guangzhou",
+     "y": 1839,
+     "m": 3,
+     "d": null,
+     "approx": false,
+     "precision": "month",
+     "kind": "office",
+     "title": "抵达广州，主持禁烟",
+     "place": "广州（今广东广州）",
+     "lon": 113.26,
+     "lat": 23.13,
+     "summary": "道光十九年（1839）三月，林则徐抵达广州，与两广总督邓廷桢、广东水师提督关天培等严查鸦片走私，要求外国烟贩缴烟具结。",
+     "work": null,
+     "dateNote": "道光十九年正月抵粤，公历约1839年3月；具体日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《林则徐传》"
+      },
+      {
+       "id": "lin_zexu_ji",
+       "loc": "日记、公牍"
+      }
+     ]
+    },
+    {
+     "id": "lin-humen",
+     "y": 1839,
+     "m": 6,
+     "d": 3,
+     "approx": false,
+     "precision": "day",
+     "kind": "event",
+     "title": "虎门销烟",
+     "place": "虎门（今广东东莞）",
+     "lon": 113.673,
+     "lat": 22.815,
+     "summary": "从道光十九年四月二十二日（1839年6月3日）起，林则徐在虎门海滩当众销毁收缴的鸦片，至五月十五日（6月25日）结束，共销毁鸦片19187箱又2119袋，重237万余斤。",
+     "work": null,
+     "dateNote": "1839年6月3日开始，6月25日结束。本图以开始日定位。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《林则徐传》"
+      },
+      {
+       "id": "lin_zexu_ji",
+       "loc": "虎门销烟相关奏稿、日记"
+      }
+     ]
+    },
+    {
+     "id": "lin-dismissed",
+     "y": 1840,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "鸦片战争爆发后被革职",
+     "place": "广州（今广东广州）",
+     "lon": 113.26,
+     "lat": 23.13,
+     "summary": "道光二十年（1840），英国发动鸦片战争。清军战败，道光帝将林则徐革职，改派琦善为钦差大臣赴粤议和。",
+     "work": null,
+     "dateNote": "道光二十年（1840）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《林则徐传》"
+      },
+      {
+       "id": "britannica_opiumwars",
+       "loc": "First Opium War"
+      }
+     ]
+    },
+    {
+     "id": "lin-sizhou",
+     "y": 1841,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "writing",
+     "title": "编译《四洲志》",
+     "place": "广州（今广东广州）",
+     "lon": 113.26,
+     "lat": 23.13,
+     "summary": "林则徐在广东期间，组织翻译外国书报，据英国人慕瑞《世界地理大全》等译编《四洲志》，介绍世界各国的地理、历史与政治。后魏源以此为基础扩编为《海国图志》。",
+     "work": null,
+     "dateNote": "约1841年；编译工作始于鸦片战争前后，具体成书月份待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "lin_sizhou",
+       "loc": "《四洲志》"
+      },
+      {
+       "id": "lin_zexu_ji",
+       "loc": "译书资料与书信"
+      }
+     ]
+    },
+    {
+     "id": "lin-xian",
+     "y": 1842,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "遣戍伊犁，途中留别家人",
+     "place": "西安（今陕西西安）",
+     "lon": 108.94,
+     "lat": 34.34,
+     "summary": "道光二十一年（1841），林则徐被革职遣戍伊犁。次年途经西安，写下《赴戍登程口占示家人》，以“苟利国家生死以，岂因祸福避趋之”明志。",
+     "work": {
+      "title": "《赴戍登程口占示家人·其二》",
+      "quote": "苟利国家生死以，岂因祸福避趋之。",
+      "note": "道光二十二年（1842）遣戍伊犁、离家启程时作。",
+      "source": "lin_zexu_ji"
+     },
+     "dateNote": "1842年；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "lin_zexu_ji",
+       "loc": "《赴戍登程口占示家人》"
+      },
+      {
+       "id": "qingshigao",
+       "loc": "《林则徐传》"
+      }
+     ]
+    },
+    {
+     "id": "lin-ili",
+     "y": 1843,
+     "m": null,
+     "d": null,
+     "approx": true,
+     "precision": "year",
+     "kind": "event",
+     "title": "在伊犁效力，兴修水利、勘察边疆",
+     "place": "伊犁（今新疆伊宁）",
+     "lon": 81.32,
+     "lat": 43.98,
+     "summary": "林则徐抵达伊犁后，协助伊犁将军布彦泰办理屯田、水利，曾主持兴修阿齐乌苏渠（后称“林公渠”），并赴南疆勘地。",
+     "work": null,
+     "dateNote": "1842年底抵达伊犁；在伊犁活动至1845年，此处以1843年代表其戍所岁月。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《林则徐传》"
+      },
+      {
+       "id": "lin_zexu_ji",
+       "loc": "伊犁日记、书信"
+      }
+     ]
+    },
+    {
+     "id": "lin-yungui",
+     "y": 1847,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任云贵总督",
+     "place": "昆明（今云南昆明）",
+     "lon": 102.83,
+     "lat": 24.88,
+     "summary": "道光二十七年（1847），林则徐任云贵总督，处理云南汉回冲突与矿务，主张“不歧视、不偏袒”，力求安定边疆。",
+     "work": null,
+     "dateNote": "道光二十七年（1847）；具体到任月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《林则徐传》"
+      },
+      {
+       "id": "lin_zexu_ji",
+       "loc": "云贵总督任内奏稿"
+      }
+     ]
+    },
+    {
+     "id": "lin-death",
+     "y": 1850,
+     "m": 11,
+     "d": 22,
+     "approx": false,
+     "precision": "day",
+     "kind": "death",
+     "title": "奉命赴广西，病逝于普宁",
+     "place": "普宁（今广东普宁）",
+     "lon": 116.17,
+     "lat": 23.3,
+     "summary": "道光三十年（1850），洪秀全等在广西起事，林则徐被任命为钦差大臣赴广西督办军务，行至广东普宁病逝，年六十六岁。",
+     "work": null,
+     "dateNote": "公历1850年11月22日（道光三十年十月十九日）。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《林则徐传》"
+      },
+      {
+       "id": "britannica_linzexu",
+       "loc": "Governor-general and death"
+      }
+     ]
+    }
+   ],
+   "works": [
+    {
+     "title": "《四洲志》",
+     "quote": "",
+     "note": "据外国地理著作译编，介绍世界地理与各国概况。",
+     "source": "lin_sizhou"
+    },
+    {
+     "title": "《赴戍登程口占示家人》",
+     "quote": "苟利国家生死以，岂因祸福避趋之。",
+     "note": "1842年遣戍伊犁途中作。",
+     "source": "lin_zexu_ji"
+    }
+   ],
+   "sources": [
+    {
+     "id": "qingshigao",
+     "loc": "《林则徐传》"
+    },
+    {
+     "id": "lin_zexu_ji",
+     "loc": "奏稿、日记、诗文"
+    },
+    {
+     "id": "britannica_linzexu",
+     "loc": "Biography"
+    }
+   ]
+  },
+  {
+   "id": "zengguofan",
+   "name": "曾国藩",
+   "style": "字伯涵，号涤生",
+   "dates": "1811—1872",
+   "era": "清",
+   "role": "政治家、军事家、理学家",
+   "seal": "曾",
+   "summary": "曾国藩是晚清政治家、军事家、理学家。道光进士，咸丰年间在湖南创办湘军，镇压太平天国；后任两江总督、直隶总督，处理天津教案，并倡导洋务。其家书、奏稿与日记广为流传。",
+   "travelNote": "曾国藩的军事与督抚行程复杂，本图只取主要转折；部分驻地、军务与教案细节需依年谱与档案逐日核对。",
+   "stops": [
+    {
+     "id": "zeng-birth",
+     "y": 1811,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "birth",
+     "title": "生于湖南湘乡",
+     "place": "湘乡（今湖南双峰）",
+     "lon": 112.2,
+     "lat": 27.45,
+     "summary": "曾国藩，初名子城，字伯涵，号涤生，湖南湘乡人。其家世代耕读，父祖皆以科举为重。",
+     "work": null,
+     "dateNote": "嘉庆十六年（1811）；本图只取年。",
+     "locNote": "今湖南娄底市双峰县荷叶镇一带。",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《曾国藩传》"
+      },
+      {
+       "id": "zeng_nianpu",
+       "loc": "嘉庆十六年条"
+      }
+     ]
+    },
+    {
+     "id": "zeng-jinshi",
+     "y": 1838,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "study",
+     "title": "进士及第，入翰林院",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "道光十八年（1838），曾国藩进士及第，改庶吉士，入翰林院。此后十余年间历任礼、吏、兵等部侍郎。",
+     "work": null,
+     "dateNote": "道光十八年（1838）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《曾国藩传》"
+      },
+      {
+       "id": "zeng_nianpu",
+       "loc": "道光十八年条"
+      }
+     ]
+    },
+    {
+     "id": "zeng-changsha",
+     "y": 1852,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "在长沙办理团练",
+     "place": "长沙（今湖南长沙）",
+     "lon": 112.98,
+     "lat": 28.19,
+     "summary": "咸丰二年（1852），太平军进入湖南。曾国藩因母丧在籍，奉旨赴长沙帮办团练，招募湘勇，后建成湘军水陆师。",
+     "work": null,
+     "dateNote": "咸丰二年（1852）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《曾国藩传》"
+      },
+      {
+       "id": "zeng_nianpu",
+       "loc": "咸丰二年条"
+      }
+     ]
+    },
+    {
+     "id": "zeng-xiangtan",
+     "y": 1854,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "湘军誓师，出师迎击太平军",
+     "place": "湘潭（今湖南湘潭）",
+     "lon": 112.94,
+     "lat": 27.83,
+     "summary": "咸丰四年（1854），湘军练成水陆师，会集湘潭，誓师出战。其初期战事有胜有败，后逐渐成为镇压太平军的主力。",
+     "work": null,
+     "dateNote": "咸丰四年（1854）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《曾国藩传》"
+      },
+      {
+       "id": "zeng_nianpu",
+       "loc": "咸丰四年条"
+      }
+     ]
+    },
+    {
+     "id": "zeng-anqing",
+     "y": 1861,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "攻占安庆",
+     "place": "安庆（今安徽安庆）",
+     "lon": 117.04,
+     "lat": 30.54,
+     "summary": "咸丰十一年（1861），湘军攻占安庆。曾国藩在此设立安庆内军械所，试制近代武器与轮船，是其洋务活动的早期尝试。",
+     "work": null,
+     "dateNote": "咸丰十一年（1861）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《曾国藩传》"
+      },
+      {
+       "id": "zeng_nianpu",
+       "loc": "咸丰十一年条"
+      }
+     ]
+    },
+    {
+     "id": "zeng-nanjing",
+     "y": 1864,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "湘军攻陷天京",
+     "place": "南京（今江苏南京）",
+     "lon": 118.8,
+     "lat": 32.06,
+     "summary": "同治三年（1864），曾国藩之弟曾国荃率湘军攻陷天京（南京），太平天国失败。曾国藩因功封一等毅勇侯。",
+     "work": null,
+     "dateNote": "同治三年（1864）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《曾国藩传》"
+      },
+      {
+       "id": "zeng_nianpu",
+       "loc": "同治三年条"
+      }
+     ]
+    },
+    {
+     "id": "zeng-zhili",
+     "y": 1868,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "调任直隶总督",
+     "place": "保定（今河北保定）",
+     "lon": 115.46,
+     "lat": 38.87,
+     "summary": "同治七年（1868），曾国藩由两江总督调任直隶总督，以练兵、整饬吏治、治理河工为要务。",
+     "work": null,
+     "dateNote": "同治七年（1868）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《曾国藩传》"
+      },
+      {
+       "id": "zeng_nianpu",
+       "loc": "同治七年条"
+      }
+     ]
+    },
+    {
+     "id": "zeng-tianjin",
+     "y": 1870,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "处理天津教案",
+     "place": "天津（今天津）",
+     "lon": 117.2,
+     "lat": 39.13,
+     "summary": "同治九年（1870），天津发生教案，曾国藩奉命查办，在列强压力下处理民事与赔偿，受到舆论谴责，声名受挫。",
+     "work": null,
+     "dateNote": "同治九年（1870）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《曾国藩传》"
+      },
+      {
+       "id": "zeng_nianpu",
+       "loc": "同治九年条"
+      }
+     ]
+    },
+    {
+     "id": "zeng-death",
+     "y": 1872,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "death",
+     "title": "病逝于南京",
+     "place": "南京（今江苏南京）",
+     "lon": 118.8,
+     "lat": 32.06,
+     "summary": "同治十一年（1872），曾国藩在回任两江总督期间病逝于南京，谥“文正”。其家书、奏稿、日记与诗文编为《曾文正公全集》。",
+     "work": null,
+     "dateNote": "同治十一年（1872）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《曾国藩传》"
+      },
+      {
+       "id": "zeng_nianpu",
+       "loc": "同治十一年条"
+      }
+     ]
+    }
+   ],
+   "works": [
+    {
+     "title": "《曾国藩家书》",
+     "quote": "",
+     "note": "曾国藩写给家人的书信汇编，内容涉及修身、治学、家训与政事。",
+     "source": "zeng_wenzheng_gong_ji"
+    },
+    {
+     "title": "《讨粤匪檄》",
+     "quote": "",
+     "note": "咸丰四年（1854）曾国藩率湘军出师时发布，以维护礼教、名教为号召。",
+     "source": "zeng_wenzheng_gong_ji"
+    }
+   ],
+   "sources": [
+    {
+     "id": "qingshigao",
+     "loc": "《曾国藩传》"
+    },
+    {
+     "id": "zeng_nianpu",
+     "loc": "全书"
+    },
+    {
+     "id": "zeng_wenzheng_gong_ji",
+     "loc": "全书"
+    }
+   ]
+  },
+  {
+   "id": "zuozongtang",
+   "name": "左宗棠",
+   "style": "季高",
+   "dates": "1812—1885",
+   "era": "清",
+   "role": "政治家、军事家，收复新疆的统帅",
+   "seal": "左",
+   "summary": "左宗棠是晚清重臣。早年科举不第，转而究心经世之学；后参与镇压太平天国，创办福州船政局；同治、光绪年间督办陕甘军务、收复新疆，晚年又主持福建防务。",
+   "travelNote": "左宗棠西征行程与驻节地多次变动，本图只标主要任职和经略节点；具体行程以奏稿、年谱核对。",
+   "stops": [
+    {
+     "id": "zuo-birth",
+     "y": 1812,
+     "m": 11,
+     "d": 10,
+     "approx": false,
+     "precision": "day",
+     "kind": "birth",
+     "title": "生于湖南湘阴",
+     "place": "湘阴（今湖南湘阴）",
+     "lon": 112.9,
+     "lat": 28.68,
+     "summary": "左宗棠，字季高，湖南湘阴人。父亲左观澜以教书为业，左宗棠少年时即留意经世致用之学。",
+     "work": null,
+     "dateNote": "公历1812年11月10日（嘉庆十七年十月初七）。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《左宗棠传》"
+      },
+      {
+       "id": "zuo_hunan",
+       "loc": "左宗棠故居柳庄"
+      }
+     ]
+    },
+    {
+     "id": "zuo-zhongju",
+     "y": 1832,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "study",
+     "title": "中举人",
+     "place": "长沙（今湖南长沙）",
+     "lon": 112.94,
+     "lat": 28.23,
+     "summary": "道光十二年（1832），左宗棠中举。此后他多次参加会试未第，遂转而研究舆地、军事、农学等经世之学。",
+     "work": null,
+     "dateNote": "道光十二年（1832）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《左宗棠传》"
+      },
+      {
+       "id": "zuozongtang_ji",
+       "loc": "年谱及书信"
+      }
+     ]
+    },
+    {
+     "id": "zuo-liuzhuang",
+     "y": 1843,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "建柳庄，半耕半读",
+     "place": "湘阴（今湖南湘阴）",
+     "lon": 112.9,
+     "lat": 28.68,
+     "summary": "道光二十三年（1843），左宗棠用教书所得在家乡湘阴建造柳庄，在此居住十余年，研习农事和经世致用之学。",
+     "work": null,
+     "dateNote": "道光二十三年（1843）建柳庄；具体月份待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "zuo_hunan",
+       "loc": "左宗棠故居柳庄"
+      },
+      {
+       "id": "qingshigao",
+       "loc": "《左宗棠传》"
+      }
+     ]
+    },
+    {
+     "id": "zuo-fuzhou-shipyard",
+     "y": 1866,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "创办福州船政局",
+     "place": "福州（今福建福州）",
+     "lon": 119.3,
+     "lat": 26.08,
+     "summary": "同治五年（1866），左宗棠奏准在福州马尾设立船政局，制造轮船并培养海军人才；不久他调任陕甘总督，船政局由沈葆桢接办。",
+     "work": null,
+     "dateNote": "同治五年（1866）；具体日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《左宗棠传》"
+      },
+      {
+       "id": "zuozongtang_ji",
+       "loc": "《拟购机器雇洋匠试造轮船先陈大概情形折》"
+      }
+     ]
+    },
+    {
+     "id": "zuo-xian",
+     "y": 1867,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任陕甘总督",
+     "place": "西安（今陕西西安）",
+     "lon": 108.94,
+     "lat": 34.34,
+     "summary": "同治五年（1866），左宗棠调任陕甘总督；次年入陕，督办镇压捻军、回民起义的军务。他主张“塞防与海防并重”，在西北整饬军纪、兴办屯田。",
+     "work": null,
+     "dateNote": "同治六年（1867）；具体到任月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《左宗棠传》"
+      },
+      {
+       "id": "zuozongtang_ji",
+       "loc": "奏稿"
+      }
+     ]
+    },
+    {
+     "id": "zuo-xinjiang",
+     "y": 1875,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "督办新疆军务",
+     "place": "兰州（今甘肃兰州）",
+     "lon": 103.8,
+     "lat": 36.06,
+     "summary": "光绪元年（1875），清廷命左宗棠督办新疆军务，率军收复被阿古柏侵占的新疆。他采取“先北后南、缓进急战”的方针，先后收复乌鲁木齐、吐鲁番、喀什噶尔等地。",
+     "work": null,
+     "dateNote": "光绪元年（1875）受命；具体日期待考。",
+     "locNote": "左宗棠西征大营先后驻兰州、肃州等地，本点以兰州示意。",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《左宗棠传》"
+      },
+      {
+       "id": "zuozongtang_ji",
+       "loc": "西征奏稿"
+      }
+     ]
+    },
+    {
+     "id": "zuo-beijing",
+     "y": 1881,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "入京任军机大臣",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "光绪七年（1881），左宗棠应召入京，任军机大臣、总理各国事务衙门大臣，参与中枢政务。",
+     "work": null,
+     "dateNote": "光绪七年（1881）；具体日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《左宗棠传》"
+      }
+     ]
+    },
+    {
+     "id": "zuo-fuzhou",
+     "y": 1884,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "督办福建军务",
+     "place": "福州（今福建福州）",
+     "lon": 119.3,
+     "lat": 26.08,
+     "summary": "光绪十年（1884），中法战争期间，左宗棠任督办福建军务大臣，赴福州整顿防务，支持抗法斗争。",
+     "work": null,
+     "dateNote": "光绪十年（1884）；具体日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《左宗棠传》"
+      }
+     ]
+    },
+    {
+     "id": "zuo-death",
+     "y": 1885,
+     "m": 9,
+     "d": 5,
+     "approx": false,
+     "precision": "day",
+     "kind": "death",
+     "title": "卒于福州",
+     "place": "福州（今福建福州）",
+     "lon": 119.3,
+     "lat": 26.08,
+     "summary": "光绪十一年（1885），左宗棠病逝于福州，年七十三岁。清廷谥“文襄”。",
+     "work": null,
+     "dateNote": "公历1885年9月5日（光绪十一年七月二十七日）。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《左宗棠传》"
+      }
+     ]
+    }
+   ],
+   "works": [
+    {
+     "title": "《左宗棠全集》",
+     "quote": "",
+     "note": "收录奏稿、书札、诗文等，是研究其生平与西征的基本文献。",
+     "source": "zuozongtang_ji"
+    },
+    {
+     "title": "《自题柳庄联》",
+     "quote": "身无半亩，心忧天下；读破万卷，神交古人。",
+     "note": "传为左宗棠自题柳庄联语。",
+     "source": "zuozongtang_ji"
+    }
+   ],
+   "sources": [
+    {
+     "id": "qingshigao",
+     "loc": "《左宗棠传》"
+    },
+    {
+     "id": "zuozongtang_ji",
+     "loc": "奏稿、书札、诗文"
+    },
+    {
+     "id": "zuo_hunan",
+     "loc": "左宗棠故居柳庄"
+    }
+   ]
+  },
+  {
+   "id": "huxueyan",
+   "name": "胡雪岩",
+   "style": "名光墉，字雪岩",
+   "dates": "1823—1885",
+   "era": "清",
+   "role": "红顶商人，阜康钱庄、胡庆余堂创办者",
+   "seal": "胡",
+   "summary": "胡雪岩是晚清著名的“红顶商人”，祖籍安徽绩溪，生于杭州。他由钱庄学徒起家，创办阜康钱庄，经营粮食、典当、生丝、军火等业；因协助左宗棠西征筹款，获布政使衔、红顶戴、赏穿黄马褂。1874年创办胡庆余堂，1883年破产，1885年卒于杭州。",
+   "travelNote": "胡雪岩的商业网络遍布江浙，但其具体出行、分号活动多需依据地方志、钱庄史料进一步核对；本图只列已有明确年月或年份的主要节点。",
+   "stops": [
+    {
+     "id": "hu-birth",
+     "y": 1823,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "birth",
+     "title": "生于杭州，祖籍安徽绩溪",
+     "place": "杭州（今浙江杭州）",
+     "lon": 120.16,
+     "lat": 30.25,
+     "summary": "胡雪岩，名光墉，字雪岩，祖籍安徽绩溪，生于杭州。少年时在杭州钱庄做学徒，后自办阜康钱庄。",
+     "work": null,
+     "dateNote": "据杭州市官方讲解材料，胡雪岩生于1823年；具体月日不详。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "hu_hangzhou",
+       "loc": "讲解词"
+      },
+      {
+       "id": "hqyt",
+       "loc": "企业历史"
+      }
+     ]
+    },
+    {
+     "id": "hu-residence",
+     "y": 1872,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "economy",
+     "title": "始建杭州胡雪岩故居",
+     "place": "杭州（今浙江杭州）",
+     "lon": 120.16,
+     "lat": 30.25,
+     "summary": "同治十一年（1872），胡雪岩在杭州上城区元宝街始建宅第，至光绪元年（1875）完工。",
+     "work": null,
+     "dateNote": "1872年始建，1875年完工；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "hu_hangzhou",
+       "loc": "讲解词"
+      }
+     ]
+    },
+    {
+     "id": "hu-pharmacy",
+     "y": 1874,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "economy",
+     "title": "创办胡庆余堂国药号",
+     "place": "杭州（今浙江杭州）",
+     "lon": 120.16,
+     "lat": 30.25,
+     "summary": "同治十三年（1874），胡雪岩创办胡庆余堂国药号，以“戒欺”为堂训，后成为江南著名中药号。",
+     "work": {
+      "title": "胡庆余堂国药号",
+      "quote": "戒欺",
+      "note": "胡庆余堂以“戒欺”为堂训，强调药业经营中的诚信。",
+      "source": "hqyt"
+     },
+     "dateNote": "1874年创办；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "hu_hangzhou",
+       "loc": "讲解词"
+      },
+      {
+       "id": "hqyt",
+       "loc": "企业历史"
+      }
+     ]
+    },
+    {
+     "id": "hu-bankruptcy",
+     "y": 1883,
+     "m": 12,
+     "d": null,
+     "approx": false,
+     "precision": "month",
+     "kind": "economy",
+     "title": "阜康钱庄倒闭",
+     "place": "杭州（今浙江杭州）",
+     "lon": 120.16,
+     "lat": 30.25,
+     "summary": "光绪九年（1883）底，胡雪岩因生丝贸易和放贷资金链断裂，阜康钱庄倒闭，其商业帝国随之瓦解。",
+     "work": null,
+     "dateNote": "1883年12月初；具体日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "hu_cns",
+       "loc": "胡雪岩破产的真正原因"
+      }
+     ]
+    },
+    {
+     "id": "hu-death",
+     "y": 1885,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "death",
+     "title": "卒于杭州",
+     "place": "杭州（今浙江杭州）",
+     "lon": 120.16,
+     "lat": 30.25,
+     "summary": "光绪十一年（1885），胡雪岩卒于杭州。",
+     "work": null,
+     "dateNote": "据官方讲解材料，胡雪岩卒于1885年；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "hu_hangzhou",
+       "loc": "讲解词"
+      }
+     ]
+    }
+   ],
+   "works": [
+    {
+     "title": "胡庆余堂国药号",
+     "quote": "戒欺",
+     "note": "胡庆余堂以“戒欺”为堂训，至今仍为品牌文化核心。",
+     "source": "hqyt"
+    }
+   ],
+   "sources": [
+    {
+     "id": "hu_hangzhou",
+     "loc": "胡雪岩生平与故居讲解"
+    },
+    {
+     "id": "hqyt",
+     "loc": "胡庆余堂企业历史"
+    },
+    {
+     "id": "hu_cns",
+     "loc": "胡雪岩破产原因"
+    }
+   ]
+  },
+  {
+   "id": "lihongzhang",
+   "name": "李鸿章",
+   "style": "渐甫、少荃",
+   "dates": "1823—1901",
+   "era": "清",
+   "role": "政治家、军事家、洋务运动核心人物",
+   "seal": "鸿",
+   "summary": "李鸿章是晚清重臣，创建淮军、北洋海军，主持江南制造总局、轮船招商局等洋务事业，长期担任直隶总督兼北洋大臣，代表清廷签订《马关条约》《辛丑条约》等不平等条约。",
+   "travelNote": "李鸿章1896年环球访问的具体日期与行程细节待逐日核对；本图以国家/城市为单元示意，连线仅示顺序。",
+   "stops": [
+    {
+     "id": "li-birth",
+     "y": 1823,
+     "m": 2,
+     "d": 15,
+     "approx": false,
+     "precision": "day",
+     "kind": "birth",
+     "title": "生于安徽合肥",
+     "place": "合肥（今安徽合肥）",
+     "lon": 117.23,
+     "lat": 31.82,
+     "summary": "李鸿章，字渐甫，号少荃，安徽合肥人。道光三年（1823）生于合肥县磨店乡。",
+     "work": null,
+     "dateNote": "公历1823年2月15日（清道光三年正月初五）。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《李鸿章传》"
+      },
+      {
+       "id": "britannica_lihongzhang",
+       "loc": "Early life"
+      }
+     ]
+    },
+    {
+     "id": "li-jinshi",
+     "y": 1847,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "中进士，入翰林院",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "道光二十七年（1847），李鸿章中进士，选庶吉士，授编修。咸丰初年回籍办团练，后入曾国藩幕府。",
+     "work": null,
+     "dateNote": "道光二十七年（1847）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《李鸿章传》"
+      }
+     ]
+    },
+    {
+     "id": "li-shanghai",
+     "y": 1862,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "率淮军赴沪，任江苏巡抚",
+     "place": "上海（今上海）",
+     "lon": 121.47,
+     "lat": 31.23,
+     "summary": "同治元年（1862），李鸿章率淮军乘轮船自安庆赴上海，与太平军作战，旋任江苏巡抚。淮军成为晚清重要的武装力量。",
+     "work": null,
+     "dateNote": "同治元年（1862）；月份待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《李鸿章传》"
+      },
+      {
+       "id": "britannica_lihongzhang",
+       "loc": "Rise in the Qing military"
+      }
+     ]
+    },
+    {
+     "id": "li-jiangnan",
+     "y": 1865,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任两江总督，兴办江南制造总局",
+     "place": "南京（今江苏南京）",
+     "lon": 118.8,
+     "lat": 32.06,
+     "summary": "同治四年（1865），李鸿章任两江总督，在上海设江南机器制造总局（江南制造总局），引进西方机器与技术，制造枪炮弹药和轮船。",
+     "work": null,
+     "dateNote": "同治四年（1865）；月份待考。",
+     "locNote": "本点标两江总督驻地江宁（南京）；江南制造总局设于上海。",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《李鸿章传》"
+      },
+      {
+       "id": "li_wenzhong",
+       "loc": "奏稿"
+      }
+     ]
+    },
+    {
+     "id": "li-tianjin",
+     "y": 1870,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任直隶总督兼北洋大臣",
+     "place": "天津（今天津）",
+     "lon": 117.2,
+     "lat": 39.13,
+     "summary": "同治九年（1870），李鸿章接替曾国藩任直隶总督，并兼任北洋通商大臣，驻天津、保定，成为晚清洋务运动的核心人物。",
+     "work": null,
+     "dateNote": "同治九年（1870）；具体到任月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《李鸿章传》"
+      },
+      {
+       "id": "britannica_lihongzhang",
+       "loc": "Viceroy and modernizer"
+      }
+     ]
+    },
+    {
+     "id": "li-lunshang",
+     "y": 1872,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "economy",
+     "title": "创办轮船招商局",
+     "place": "上海（今上海）",
+     "lon": 121.47,
+     "lat": 31.23,
+     "summary": "同治十一年（1872），李鸿章奏准在上海试办轮船招商局，采用“官督商办”体制，是中国近代第一家轮船航运公司。",
+     "work": null,
+     "dateNote": "同治十一年（1872）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《李鸿章传》"
+      },
+      {
+       "id": "li_wenzhong",
+       "loc": "《试办轮船招商局折》"
+      }
+     ]
+    },
+    {
+     "id": "li-haifang",
+     "y": 1874,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "writing",
+     "title": "上《筹议海防折》",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "同治十三年（1874），日本侵台事件后，清廷命大臣筹议海防。李鸿章上《筹议海防折》，提出“今日而欲整顿海防，舍变法与用人，别无下手之方”，主张筹建近代海军。",
+     "work": {
+      "title": "《筹议海防折》",
+      "quote": "今日而欲整顿海防，舍变法与用人，别无下手之方。",
+      "note": "同治十三年（1874）上，主张变法、用人、筹建近代海军。",
+      "source": "li_wenzhong"
+     },
+     "dateNote": "同治十三年（1874）；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "li_wenzhong",
+       "loc": "《筹议海防折》"
+      },
+      {
+       "id": "qingshigao",
+       "loc": "《李鸿章传》"
+      }
+     ]
+    },
+    {
+     "id": "li-beiyang",
+     "y": 1888,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "北洋海军正式成军",
+     "place": "天津（今天津）",
+     "lon": 117.2,
+     "lat": 39.13,
+     "summary": "光绪十四年（1888），北洋海军正式成军，拥有定远、镇远等铁甲舰，以威海卫、旅顺为基地。李鸿章为北洋海防的主要主持者。",
+     "work": null,
+     "dateNote": "光绪十四年（1888）；具体月日待考。",
+     "locNote": "本点标北洋大臣驻地天津；舰队基地在威海卫、旅顺。",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《李鸿章传》"
+      }
+     ]
+    },
+    {
+     "id": "li-shimonoseki",
+     "y": 1895,
+     "m": 4,
+     "d": 17,
+     "approx": false,
+     "precision": "day",
+     "kind": "event",
+     "title": "甲午战败，签订《马关条约》",
+     "place": "马关（今日本下关）",
+     "lon": 130.941,
+     "lat": 33.958,
+     "summary": "甲午战争战败后，李鸿章作为清廷全权大臣赴日本马关议和，签订《马关条约》，割让台湾、澎湖、辽东半岛，赔款白银二亿两。",
+     "work": null,
+     "dateNote": "1895年4月17日。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《李鸿章传》"
+      },
+      {
+       "id": "britannica_shimonoseki",
+       "loc": "Treaty of Shimonoseki"
+      }
+     ]
+    },
+    {
+     "id": "li-russia",
+     "y": 1896,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "travel",
+     "title": "出访俄国，参加沙皇加冕礼",
+     "place": "圣彼得堡（今俄罗斯圣彼得堡）",
+     "lon": 30.36,
+     "lat": 59.93,
+     "summary": "光绪二十二年（1896），李鸿章赴俄国参加沙皇尼古拉二世加冕典礼，并访问德国、法国、英国、美国等国，考察其军事、工业与外交。",
+     "work": null,
+     "dateNote": "1896年；具体日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "britannica_lihongzhang",
+       "loc": "World tour"
+      },
+      {
+       "id": "qingshigao",
+       "loc": "《李鸿章传》"
+      }
+     ]
+    },
+    {
+     "id": "li-berlin",
+     "y": 1896,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "travel",
+     "title": "访问德国",
+     "place": "柏林（今德国柏林）",
+     "lon": 13.405,
+     "lat": 52.52,
+     "summary": "离开俄国后，李鸿章访问德国，参观军工企业、陆军操演，并会见俾斯麦（见面细节在中文史料中有记载）。",
+     "work": null,
+     "dateNote": "1896年；具体日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "britannica_lihongzhang",
+       "loc": "World tour"
+      }
+     ]
+    },
+    {
+     "id": "li-paris",
+     "y": 1896,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "travel",
+     "title": "访问法国",
+     "place": "巴黎（今法国巴黎）",
+     "lon": 2.3522,
+     "lat": 48.8566,
+     "summary": "李鸿章继续访问法国，考察法国的工业、军事与外交机构。",
+     "work": null,
+     "dateNote": "1896年；具体日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "britannica_lihongzhang",
+       "loc": "World tour"
+      }
+     ]
+    },
+    {
+     "id": "li-london",
+     "y": 1896,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "travel",
+     "title": "访问英国",
+     "place": "伦敦（今英国伦敦）",
+     "lon": -0.1276,
+     "lat": 51.5072,
+     "summary": "李鸿章访问英国，参观议会、海军与工业企业，并会见英国政要。",
+     "work": null,
+     "dateNote": "1896年；具体日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "britannica_lihongzhang",
+       "loc": "World tour"
+      }
+     ]
+    },
+    {
+     "id": "li-newyork",
+     "y": 1896,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "travel",
+     "title": "访问美国",
+     "place": "纽约（今美国纽约）",
+     "lon": -74.006,
+     "lat": 40.7128,
+     "summary": "李鸿章由欧洲渡大西洋访问美国，在纽约等地参观。这次环球访问是晚清重臣一次重要的外交与考察活动。",
+     "work": null,
+     "dateNote": "1896年；具体日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "britannica_lihongzhang",
+       "loc": "World tour"
+      }
+     ]
+    },
+    {
+     "id": "li-boxer",
+     "y": 1900,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "八国联军侵华，奉命议和",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "光绪二十六年（1900），八国联军攻入北京。李鸿章奉命北上议和，与各国谈判。次年签订《辛丑条约》。",
+     "work": null,
+     "dateNote": "1900年；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《李鸿章传》"
+      },
+      {
+       "id": "britannica_boxerprotocol",
+       "loc": "Boxer Protocol"
+      }
+     ]
+    },
+    {
+     "id": "li-death",
+     "y": 1901,
+     "m": 11,
+     "d": 7,
+     "approx": false,
+     "precision": "day",
+     "kind": "death",
+     "title": "病逝于北京",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "光绪二十七年（1901）九月二十七日，李鸿章病逝于北京贤良寺，年七十八岁。清廷谥“文忠”。其奏稿、电稿、诗文后编为《李文忠公全集》。",
+     "work": null,
+     "dateNote": "公历1901年11月7日（光绪二十七年九月二十七日）。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qingshigao",
+       "loc": "《李鸿章传》"
+      },
+      {
+       "id": "britannica_lihongzhang",
+       "loc": "Death and legacy"
+      },
+      {
+       "id": "li_wenzhong",
+       "loc": "《李文忠公全集》"
+      }
+     ]
+    }
+   ],
+   "works": [
+    {
+     "title": "《筹议海防折》",
+     "quote": "今日而欲整顿海防，舍变法与用人，别无下手之方。",
+     "note": "同治十三年（1874）上。",
+     "source": "li_wenzhong"
+    },
+    {
+     "title": "《马关条约》",
+     "quote": "",
+     "note": "1895年签订，李鸿章为清廷全权大臣。",
+     "source": "britannica_shimonoseki"
+    },
+    {
+     "title": "《李文忠公全集》",
+     "quote": "",
+     "note": "吴汝纶编，1905年刊，汇编其奏稿、电稿、函稿、诗文。",
+     "source": "li_wenzhong"
+    }
+   ],
+   "sources": [
+    {
+     "id": "qingshigao",
+     "loc": "《李鸿章传》"
+    },
+    {
+     "id": "li_wenzhong",
+     "loc": "《李文忠公全集》"
+    },
+    {
+     "id": "britannica_lihongzhang",
+     "loc": "Biography"
+    }
+   ]
+  },
+  {
+   "id": "kangyouwei",
+   "name": "康有为",
+   "style": "广厦，号长素、更甡",
+   "dates": "1858—1927",
+   "era": "晚清民国",
+   "role": "维新派领袖、学者",
+   "seal": "康",
+   "summary": "康有为是近代中国维新派的主要代表人物。1895年发起公车上书，1898年参与戊戌变法；变法失败后流亡日本、加拿大、欧洲等地，组织保皇会。晚年参与复辟活动，1927年病逝于青岛。",
+   "travelNote": "康有为海外流亡行程复杂，本图只取日本、加拿大、欧洲、上海等关键节点；各段具体日期以《我史》和行记核对。",
+   "stops": [
+    {
+     "id": "kang-birth",
+     "y": 1858,
+     "m": 3,
+     "d": 19,
+     "approx": false,
+     "precision": "day",
+     "kind": "birth",
+     "title": "生于广东南海",
+     "place": "南海（今广东佛山南海）",
+     "lon": 113.15,
+     "lat": 23.03,
+     "summary": "康有为，原名祖诒，字广厦，号长素，广东南海人。出身科举官僚家庭，早年受陆王心学与今文经学影响。",
+     "work": null,
+     "dateNote": "公历1858年3月19日；南海区文旅部门《康有为故居》亦记此日。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "kang_nanhai",
+       "loc": "康有为故居"
+      },
+      {
+       "id": "kangyouwei_ji",
+       "loc": "《我史》"
+      }
+     ]
+    },
+    {
+     "id": "kang-wanmu",
+     "y": 1891,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "study",
+     "title": "在广州万木草堂讲学",
+     "place": "广州（今广东广州）",
+     "lon": 113.26,
+     "lat": 23.13,
+     "summary": "光绪十七年（1891），康有为在广州万木草堂聚徒讲学，撰《新学伪经考》《孔子改制考》，借今文经学倡言变法。",
+     "work": null,
+     "dateNote": "光绪十七年（1891）；具体月份待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "kangyouwei_ji",
+       "loc": "《我史》"
+      },
+      {
+       "id": "kang_nanhai",
+       "loc": "康有为故居"
+      }
+     ]
+    },
+    {
+     "id": "kang-gongche",
+     "y": 1895,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "发起公车上书",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "光绪二十一年（1895），《马关条约》签订消息传至北京，康有为联合各省应试举人上书清廷，请求拒和、迁都、变法，史称“公车上书”。",
+     "work": null,
+     "dateNote": "光绪二十一年（1895）；具体日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "kangyouwei_ji",
+       "loc": "《上清帝第二书》"
+      },
+      {
+       "id": "kang_nanhai",
+       "loc": "康有为故居"
+      }
+     ]
+    },
+    {
+     "id": "kang-wuxu",
+     "y": 1898,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "参与戊戌变法",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "光绪二十四年（1898），康有为参与百日维新，向光绪帝陈说变法方略。政变发生后，他逃亡海外。",
+     "work": null,
+     "dateNote": "光绪二十四年（1898）；具体日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "kangyouwei_ji",
+       "loc": "《我史》"
+      },
+      {
+       "id": "kang_nanhai",
+       "loc": "康有为故居"
+      }
+     ]
+    },
+    {
+     "id": "kang-japan",
+     "y": 1898,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "travel",
+     "title": "流亡日本",
+     "place": "东京（今日本东京）",
+     "lon": 139.69,
+     "lat": 35.68,
+     "summary": "戊戌政变后，康有为离京南下，转赴日本，与梁启超等继续谋划保皇与变法活动。",
+     "work": null,
+     "dateNote": "1898年；具体到日日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "kangyouwei_ji",
+       "loc": "《我史》及流亡时期诗文"
+      }
+     ]
+    },
+    {
+     "id": "kang-canada",
+     "y": 1899,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "在加拿大成立保皇会",
+     "place": "维多利亚（今加拿大维多利亚）",
+     "lon": -123.37,
+     "lat": 48.43,
+     "summary": "光绪二十五年（1899），康有为在加拿大维多利亚与华侨筹组保皇会，号召“保救大清皇帝”，在海外华侨中扩展影响。",
+     "work": null,
+     "dateNote": "1899年；具体日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "kangyouwei_ji",
+       "loc": "保皇会相关文电"
+      }
+     ]
+    },
+    {
+     "id": "kang-europe",
+     "y": 1904,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "travel",
+     "title": "漫游欧洲多国",
+     "place": "欧洲（罗马、柏林、巴黎等地）",
+     "lon": 10.0,
+     "lat": 46.0,
+     "summary": "光绪三十年（1904），康有为漫游欧洲多国，考察政治、社会与风俗，后著《欧洲十一国游记》。",
+     "work": null,
+     "dateNote": "1904年；具体行程见《欧洲十一国游记》各篇。",
+     "locNote": "欧洲多国为区域示意，不是单一城市。",
+     "sources": [
+      {
+       "id": "kangyouwei_ji",
+       "loc": "《欧洲十一国游记》"
+      }
+     ]
+    },
+    {
+     "id": "kang-return",
+     "y": 1913,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "travel",
+     "title": "归国",
+     "place": "上海（今上海）",
+     "lon": 121.47,
+     "lat": 31.23,
+     "summary": "民国二年（1913），康有为结束海外流亡返国，定居上海，继续参与民国初年的文化与政治活动。",
+     "work": null,
+     "dateNote": "1913年；具体到沪日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "kangyouwei_ji",
+       "loc": "《我史》及民国初年函电"
+      }
+     ]
+    },
+    {
+     "id": "kang-restoration",
+     "y": 1917,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "参与张勋复辟",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "民国六年（1917），康有为参与张勋拥清废帝溥仪复辟的活动，事败后再度避居。此后他晚居青岛、上海等地。",
+     "work": null,
+     "dateNote": "1917年；具体到京日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "kangyouwei_ji",
+       "loc": "民国初年文电、函稿"
+      }
+     ]
+    },
+    {
+     "id": "kang-death",
+     "y": 1927,
+     "m": 3,
+     "d": 31,
+     "approx": false,
+     "precision": "day",
+     "kind": "death",
+     "title": "病逝于青岛",
+     "place": "青岛（今山东青岛）",
+     "lon": 120.38,
+     "lat": 36.07,
+     "summary": "1927年3月31日，康有为病逝于青岛，年六十九岁。",
+     "work": null,
+     "dateNote": "公历1927年3月31日。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "kangyouwei_ji",
+       "loc": "年谱、文集附录"
+      }
+     ]
+    }
+   ],
+   "works": [
+    {
+     "title": "《上清帝第六书》",
+     "quote": "能变则全，不变则亡；全变则强，小变仍亡。",
+     "note": "戊戌变法时期上清帝的代表性奏议。",
+     "source": "kangyouwei_ji"
+    },
+    {
+     "title": "《大同书》",
+     "quote": "",
+     "note": "康有为晚年综合儒家大同理想与西方政治思想的长篇著作，部分篇章写于1900年前后。",
+     "source": "kangyouwei_ji"
+    },
+    {
+     "title": "《我史》",
+     "quote": "即《康南海自编年谱》，自述生平与变法经历。",
+     "note": "",
+     "source": "kangyouwei_ji"
+    }
+   ],
+   "sources": [
+    {
+     "id": "kangyouwei_ji",
+     "loc": "文集、奏议、书信、游记及《我史》"
+    },
+    {
+     "id": "kang_nanhai",
+     "loc": "康有为故居"
+    }
+   ]
+  },
+  {
+   "id": "liangqichao",
+   "name": "梁启超",
+   "style": "卓如",
+   "dates": "1873—1929",
+   "era": "晚清民国",
+   "role": "思想家、政治家、学者，号任公、饮冰室主人",
+   "seal": "梁",
+   "summary": "梁启超是戊戌变法的重要人物，流亡日本期间以《清议报》《新民丛报》等传播新思想；晚年退居讲学与著述，在史学、哲学、文学等领域均有重要贡献。",
+   "travelNote": "早年科第与晚年讲学日期多可考；流亡期间的行止、北美游历与欧洲之行以年、月为主，具体日期尚待年谱长编逐日核对。路线为示意连线。",
+   "stops": [
+    {
+     "id": "liang-birth",
+     "y": 1873,
+     "m": 2,
+     "d": 23,
+     "approx": false,
+     "precision": "day",
+     "kind": "birth",
+     "title": "生于广东新会茶坑村",
+     "place": "新会（今广东江门新会）",
+     "lon": 113.03,
+     "lat": 22.46,
+     "summary": "梁启超，字卓如，号任公，又号饮冰室主人。生于广东新会县茶坑村一个耕读之家。",
+     "work": null,
+     "dateNote": "公历1873年2月23日（清同治十二年正月二十六日）。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "liang_nianpu",
+       "loc": "1873年条"
+      },
+      {
+       "id": "britannica_liangqichao",
+       "loc": "Early life"
+      }
+     ]
+    },
+    {
+     "id": "liang-juren",
+     "y": 1889,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "study",
+     "title": "中举人",
+     "place": "广州（今广东广州）",
+     "lon": 113.26,
+     "lat": 23.13,
+     "summary": "光绪十五年（1889），梁启超在广州乡试中举，名列第八，主考官李端棻赏识其才，以堂妹李蕙仙许婚。",
+     "work": null,
+     "dateNote": "光绪十五年；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "liang_nianpu",
+       "loc": "1889年条"
+      }
+     ]
+    },
+    {
+     "id": "liang-kang",
+     "y": 1890,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "study",
+     "title": "入京会试，拜康有为为师",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "光绪十六年（1890），梁启超赴京会试下第，经陈千秋引见，拜康有为为师，入万木草堂学习，思想为之一变。",
+     "work": null,
+     "dateNote": "",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "liang_nianpu",
+       "loc": "1890年条"
+      },
+      {
+       "id": "britannica_liangqichao",
+       "loc": "Reformist years"
+      }
+     ]
+    },
+    {
+     "id": "liang-gongche",
+     "y": 1895,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "随康有为发动“公车上书”",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "《马关条约》签订后，康有为、梁启超等联合各省举人上书光绪帝，反对议和、主张变法，史称“公车上书”。同年梁启超助康有为组织强学会。",
+     "work": null,
+     "dateNote": "光绪二十一年；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "liang_nianpu",
+       "loc": "1895年条"
+      },
+      {
+       "id": "britannica_liangqichao",
+       "loc": "Reformist years"
+      }
+     ]
+    },
+    {
+     "id": "liang-shiwubao",
+     "y": 1896,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "writing",
+     "title": "主编《时务报》，发表《变法通议》",
+     "place": "上海（今上海）",
+     "lon": 121.47,
+     "lat": 31.23,
+     "summary": "光绪二十二年（1896），梁启超在上海主编《时务报》，以《变法通议》等政论名动一时，宣传维新变法，提出“法者，天下之公器也；变者，天下之公理也”。",
+     "work": {
+      "title": "《变法通议》",
+      "quote": "法者，天下之公器也；变者，天下之公理也。",
+      "note": "连载于《时务报》，主张变法图强。",
+      "source": "liang_bianfa"
+     },
+     "dateNote": "《时务报》创刊于1896年8月；《变法通议》连载至1897年。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "liang_nianpu",
+       "loc": "1896年条"
+      },
+      {
+       "id": "liang_bianfa",
+       "loc": "《变法通议·论不变法之害》"
+      }
+     ]
+    },
+    {
+     "id": "liang-changsha",
+     "y": 1897,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任湖南时务学堂总教习",
+     "place": "长沙（今湖南长沙）",
+     "lon": 112.94,
+     "lat": 28.23,
+     "summary": "光绪二十三年（1897），梁启超应湖南巡抚陈宝箴等之聘，任长沙时务学堂总教习，与谭嗣同、唐才常等推动湖南新政与民权思想。",
+     "work": null,
+     "dateNote": "光绪二十三年；月份待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "liang_nianpu",
+       "loc": "1897年条"
+      }
+     ]
+    },
+    {
+     "id": "liang-wuxu",
+     "y": 1898,
+     "m": 6,
+     "d": 11,
+     "approx": false,
+     "precision": "day",
+     "kind": "event",
+     "title": "参与戊戌变法",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "光绪二十四年（1898）四月二十三日，光绪帝颁布“明定国是”诏，百日维新开始。梁启超以六品衔办理大学堂译书局事务，参与新政。八月政变后，他逃亡日本。",
+     "work": null,
+     "dateNote": "百日维新自1898年6月11日至9月21日；此处标其开始日。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "liang_nianpu",
+       "loc": "1898年条"
+      },
+      {
+       "id": "britannica_hundreddays",
+       "loc": "Hundred Days of Reform"
+      }
+     ]
+    },
+    {
+     "id": "liang-japan",
+     "y": 1898,
+     "m": 12,
+     "d": null,
+     "approx": false,
+     "precision": "month",
+     "kind": "event",
+     "title": "流亡日本，创办《清议报》",
+     "place": "横滨（今日本横滨）",
+     "lon": 139.64,
+     "lat": 35.44,
+     "summary": "政变后梁启超在日本公使馆帮助下逃往日本。同年在横滨创办《清议报》，以“主持清议，开发民智”为宗旨，继续宣传变法。",
+     "work": null,
+     "dateNote": "1898年9月逃亡日本；《清议报》创刊于1898年12月。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "liang_nianpu",
+       "loc": "1898年条"
+      },
+      {
+       "id": "britannica_liangqichao",
+       "loc": "Exile in Japan"
+      }
+     ]
+    },
+    {
+     "id": "liang-honolulu",
+     "y": 1900,
+     "m": 2,
+     "d": 10,
+     "approx": false,
+     "precision": "day",
+     "kind": "writing",
+     "title": "旅居檀香山；《少年中国说》刊出",
+     "place": "檀香山（今美国夏威夷火奴鲁鲁）",
+     "lon": -157.86,
+     "lat": 21.31,
+     "summary": "梁启超于1899年底抵达檀香山，联络华侨、筹款勤王，至1900年7月离开。1900年2月10日，《少年中国说》在日本《清议报》第35册刊出，以“少年中国”寄望于未来。",
+     "work": {
+      "title": "《少年中国说》",
+      "quote": "少年智则国智，少年富则国富，少年强则国强，少年独立则国独立。",
+      "note": "原载《清议报》第35册（1900年2月10日）。",
+      "source": "liang_shaonian"
+     },
+     "dateNote": "《少年中国说》刊出于1900年2月10日；梁启超时在檀香山。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "liang_nianpu",
+       "loc": "1899—1900年条"
+      },
+      {
+       "id": "liang_shaonian",
+       "loc": "《少年中国说》"
+      }
+     ]
+    },
+    {
+     "id": "liang-xinmin",
+     "y": 1902,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "writing",
+     "title": "创办《新民丛报》，连载《新民说》",
+     "place": "横滨（今日本横滨）",
+     "lon": 139.64,
+     "lat": 35.44,
+     "summary": "光绪二十八年（1902），梁启超在横滨创办《新民丛报》，并连载《新民说》，系统介绍西方近代思想，提倡“新民”为立国之本。",
+     "work": {
+      "title": "《新民说》",
+      "quote": "苟有新民，何患无新制度？",
+      "note": "1902—1906年连载于《新民丛报》。",
+      "source": "liang_xinmin"
+     },
+     "dateNote": "1902年；月份待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "liang_nianpu",
+       "loc": "1902年条"
+      },
+      {
+       "id": "liang_xinmin",
+       "loc": "《新民说》"
+      }
+     ]
+    },
+    {
+     "id": "liang-vancouver",
+     "y": 1903,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "travel",
+     "title": "应美洲保皇会之邀，游历北美",
+     "place": "温哥华（今加拿大温哥华）",
+     "lon": -123.12,
+     "lat": 49.28,
+     "summary": "光绪二十九年（1903），梁启超应美洲保皇会邀请，自日本赴北美，先后到温哥华、纽约、波士顿、华盛顿、费城、匹兹堡、圣路易、芝加哥、西雅图、旧金山、洛杉矶等地，历时约八个月。",
+     "work": null,
+     "dateNote": "1903年；赴美具体月日待考。",
+     "locNote": "北美行程首站温哥华。",
+     "sources": [
+      {
+       "id": "liang_nianpu",
+       "loc": "1903年条"
+      },
+      {
+       "id": "britannica_liangqichao",
+       "loc": "World travels"
+      }
+     ]
+    },
+    {
+     "id": "liang-newyork",
+     "y": 1903,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "travel",
+     "title": "北美游历：纽约、波士顿、华盛顿等地",
+     "place": "纽约（今美国纽约）",
+     "lon": -74.006,
+     "lat": 40.7128,
+     "summary": "梁启超在北美考察美国、加拿大政治、经济与社会，后写成《新大陆游记》。他一方面赞叹美国的物质文明，一方面也批评资本主义社会的贫富分化。",
+     "work": null,
+     "dateNote": "1903年；具体到访日期待考。",
+     "locNote": "以纽约代表其美国东岸行程。",
+     "sources": [
+      {
+       "id": "liang_nianpu",
+       "loc": "1903年条"
+      }
+     ]
+    },
+    {
+     "id": "liang-sanfrancisco",
+     "y": 1903,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "travel",
+     "title": "北美游历：西海岸",
+     "place": "旧金山（今美国旧金山）",
+     "lon": -122.419,
+     "lat": 37.775,
+     "summary": "梁启超一行由美国东岸横贯大陆至西海岸，经旧金山、洛杉矶等地，再返加拿大温哥华，随后东归日本。",
+     "work": null,
+     "dateNote": "1903年；具体到访日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "liang_nianpu",
+       "loc": "1903年条"
+      }
+     ]
+    },
+    {
+     "id": "liang-return",
+     "y": 1912,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "travel",
+     "title": "结束流亡，返回中国",
+     "place": "天津（今天津）",
+     "lon": 117.2,
+     "lat": 39.13,
+     "summary": "辛亥革命后，梁启超结束十四年流亡生涯返回中国，结束对袁世凯的长期观察后逐步参与民初政治。",
+     "work": null,
+     "dateNote": "1912年；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "liang_nianpu",
+       "loc": "1912年条"
+      },
+      {
+       "id": "britannica_liangqichao",
+       "loc": "Return to China"
+      }
+     ]
+    },
+    {
+     "id": "liang-justice",
+     "y": 1913,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任北京政府司法总长",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "1913年，梁启超加入熊希龄“人才内阁”，任司法总长。后因袁世凯专制倾向加剧，逐渐转向反袁。",
+     "work": null,
+     "dateNote": "",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "liang_nianpu",
+       "loc": "1913年条"
+      }
+     ]
+    },
+    {
+     "id": "liang-yuan",
+     "y": 1915,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "反对袁世凯称帝",
+     "place": "天津（今天津）",
+     "lon": 117.2,
+     "lat": 39.13,
+     "summary": "1915年袁世凯谋称帝，梁启超发表《异哉所谓国体问题者》，公开反对帝制，并策动蔡锷等发动护国战争。",
+     "work": null,
+     "dateNote": "1915年；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "liang_nianpu",
+       "loc": "1915年条"
+      }
+     ]
+    },
+    {
+     "id": "liang-europe",
+     "y": 1919,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "travel",
+     "title": "游历欧洲，观察巴黎和会",
+     "place": "巴黎（今法国巴黎）",
+     "lon": 2.3522,
+     "lat": 48.8566,
+     "summary": "1918年底，梁启超赴欧洲游历，以私人身份观察巴黎和会，并考察战后欧洲社会。他将见闻写成《欧游心影录》，对“科学万能”与西方现代文明进行反思。",
+     "work": null,
+     "dateNote": "1919年；具体到访月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "liang_nianpu",
+       "loc": "1918—1920年条"
+      },
+      {
+       "id": "liang_ouyou",
+       "loc": "《欧游心影录》"
+      }
+     ]
+    },
+    {
+     "id": "liang-tsinghua",
+     "y": 1925,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任清华学校国学研究院导师",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "1925年，梁启超受聘为清华学校国学研究院导师，与王国维、陈寅恪、赵元任并称“四大导师”。他在此讲授中国近三百年学术史、儒家哲学等课程。",
+     "work": null,
+     "dateNote": "1925年；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "liang_nianpu",
+       "loc": "1925年条"
+      }
+     ]
+    },
+    {
+     "id": "liang-death",
+     "y": 1929,
+     "m": 1,
+     "d": 19,
+     "approx": false,
+     "precision": "day",
+     "kind": "death",
+     "title": "病逝于北平",
+     "place": "北平（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "1929年1月19日，梁启超病逝于北平协和医院，年五十六岁（虚岁）。其著作辑为《饮冰室合集》。",
+     "work": null,
+     "dateNote": "1929年1月19日。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "liang_nianpu",
+       "loc": "1929年条"
+      },
+      {
+       "id": "britannica_liangqichao",
+       "loc": "Death and legacy"
+      }
+     ]
+    }
+   ],
+   "works": [
+    {
+     "title": "《变法通议》",
+     "quote": "法者，天下之公器也；变者，天下之公理也。",
+     "note": "1896—1897年连载于《时务报》。",
+     "source": "liang_bianfa"
+    },
+    {
+     "title": "《少年中国说》",
+     "quote": "少年智则国智，少年富则国富，少年强则国强。",
+     "note": "1900年刊于《清议报》第35册。",
+     "source": "liang_shaonian"
+    },
+    {
+     "title": "《新民说》",
+     "quote": "苟有新民，何患无新制度？",
+     "note": "1902—1906年连载于《新民丛报》。",
+     "source": "liang_xinmin"
+    },
+    {
+     "title": "《清代学术概论》",
+     "quote": "",
+     "note": "1920年写成，1921年出版。",
+     "source": "liang_qingdai"
+    },
+    {
+     "title": "《中国近三百年学术史》",
+     "quote": "",
+     "note": "1923—1925年清华学校讲义，后整理出版。",
+     "source": "liang_jinsanbai"
+    },
+    {
+     "title": "《欧游心影录》",
+     "quote": "",
+     "note": "1919年游欧后所作，1920年出版。",
+     "source": "liang_ouyou"
+    }
+   ],
+   "sources": [
+    {
+     "id": "liang_nianpu",
+     "loc": "生平编年"
+    },
+    {
+     "id": "britannica_liangqichao",
+     "loc": "Biography"
+    },
+    {
+     "id": "liang_shaonian",
+     "loc": "《少年中国说》"
+    },
+    {
+     "id": "liang_xinmin",
+     "loc": "《新民说》"
+    }
+   ]
+  },
+  {
+   "id": "qiujin",
+   "name": "秋瑾",
+   "style": "璿卿，号竞雄、鉴湖女侠",
+   "dates": "1875—1907",
+   "era": "清",
+   "role": "革命家、诗人",
+   "seal": "秋",
+   "summary": "秋瑾是晚清女权运动与民主革命的先驱，生于福建，祖籍绍兴，1904年赴日留学，次年加入同盟会。1907年主持绍兴大通学堂，密谋起义，事败被捕，在绍兴轩亭口就义。其诗文慷慨激昂，代表作有《黄海舟中日人索句并见日俄战争地图》等。",
+   "travelNote": "秋瑾的出生地、家庭迁徙与部分活动年代有异说；本图取通行系年，路线仅示先后，具体月日多待考。",
+   "stops": [
+    {
+     "id": "qiujin-birth",
+     "y": 1875,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "birth",
+     "title": "生于福建闽侯",
+     "place": "闽侯（今福建福州）",
+     "lon": 119.3,
+     "lat": 26.08,
+     "summary": "秋瑾，原名闺瑾，字璿卿，号竞雄，自称鉴湖女侠。祖籍浙江山阴，父祖曾在福建为官，她生于福建闽侯。",
+     "work": null,
+     "dateNote": "出生月日有异说，本图只标年份。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "zjda_qiujin",
+       "loc": "秋瑾条"
+      },
+      {
+       "id": "qiujin_nianpu",
+       "loc": "1875年条"
+      }
+     ]
+    },
+    {
+     "id": "qiujin-hunan",
+     "y": 1894,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "travel",
+     "title": "随父赴湖南",
+     "place": "湖南（具体城邑待考）",
+     "lon": 112.0,
+     "lat": 27.5,
+     "summary": "光绪二十年（1894），秋瑾父亲赴湖南任职，秋瑾随父同往。两年后由父母作主嫁与湘潭王廷钧。",
+     "work": null,
+     "dateNote": "1894年；具体到湖南日期待考。",
+     "locNote": "史料仅云赴湖南，未详城邑，本点为区域示意。",
+     "sources": [
+      {
+       "id": "zjda_qiujin",
+       "loc": "秋瑾条"
+      }
+     ]
+    },
+    {
+     "id": "qiujin-xiangtan",
+     "y": 1896,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "嫁至湖南湘潭",
+     "place": "湘潭（今湖南湘潭）",
+     "lon": 112.94,
+     "lat": 27.83,
+     "summary": "光绪二十二年（1896），秋瑾与湖南湘潭富绅之子王廷钧结婚，此后随夫家居湘潭、北京等地。",
+     "work": null,
+     "dateNote": "光绪二十二年（1896）；月份待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qiujin_nianpu",
+       "loc": "1896年条"
+      }
+     ]
+    },
+    {
+     "id": "qiujin-beijing",
+     "y": 1903,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "随夫入京",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "光绪二十九年（1903），秋瑾随夫王廷钧入京。在京期间接触新思想，写下《满江红·小住京华》等词，萌发投身革命的志向。",
+     "work": null,
+     "dateNote": "光绪二十九年（1903）；月份待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qiujin_nianpu",
+       "loc": "1903年条"
+      },
+      {
+       "id": "qiujin_ji",
+       "loc": "《满江红·小住京华》"
+      }
+     ]
+    },
+    {
+     "id": "qiujin-tokyo",
+     "y": 1904,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "travel",
+     "title": "赴日留学",
+     "place": "东京（今日本东京）",
+     "lon": 139.69,
+     "lat": 35.68,
+     "summary": "光绪三十年（1904），秋瑾赴日本留学，先后入日语讲习所、青山实践女学校。她积极参与留日学生的革命活动。",
+     "work": null,
+     "dateNote": "1904年；具体启程、入校月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qiujin_nianpu",
+       "loc": "1904年条"
+      }
+     ]
+    },
+    {
+     "id": "qiujin-tongmenghui",
+     "y": 1905,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "加入同盟会",
+     "place": "东京（今日本东京）",
+     "lon": 139.69,
+     "lat": 35.68,
+     "summary": "光绪三十一年（1905），秋瑾在东京加入中国同盟会，任评议部评议员、浙江主盟人。",
+     "work": null,
+     "dateNote": "1905年；具体入会日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qiujin_nianpu",
+       "loc": "1905年条"
+      }
+     ]
+    },
+    {
+     "id": "qiujin-nanxun",
+     "y": 1906,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任教浔溪女校",
+     "place": "南浔（今浙江湖州）",
+     "lon": 120.42,
+     "lat": 30.88,
+     "summary": "光绪三十二年（1906），秋瑾回国，任教于浙江湖州南浔浔溪女校，宣传男女平等与革命思想。",
+     "work": null,
+     "dateNote": "1906年；具体到校月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qiujin_nianpu",
+       "loc": "1906年条"
+      }
+     ]
+    },
+    {
+     "id": "qiujin-shanghai",
+     "y": 1907,
+     "m": 1,
+     "d": null,
+     "approx": false,
+     "precision": "month",
+     "kind": "writing",
+     "title": "创办《中国女报》",
+     "place": "上海（今上海）",
+     "lon": 121.47,
+     "lat": 31.23,
+     "summary": "光绪三十三年（1907）初，秋瑾在上海创办《中国女报》，以浅近文字宣传妇女解放和革命。",
+     "work": null,
+     "dateNote": "《中国女报》创刊于1907年1月；具体日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qiujin_nianpu",
+       "loc": "1907年条"
+      },
+      {
+       "id": "qiujin_ji",
+       "loc": "《中国女报》发刊词"
+      }
+     ]
+    },
+    {
+     "id": "qiujin-shaoxing",
+     "y": 1907,
+     "m": 2,
+     "d": null,
+     "approx": false,
+     "precision": "month",
+     "kind": "event",
+     "title": "主持大通学堂，密谋起义",
+     "place": "绍兴（今浙江绍兴）",
+     "lon": 120.58,
+     "lat": 30.03,
+     "summary": "光绪三十三年（1907）初，秋瑾主持绍兴大通学堂，联络浙江会党，与徐锡麟等密谋发动皖浙起义。",
+     "work": null,
+     "dateNote": "1907年2月；具体日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qiujin_nianpu",
+       "loc": "1907年条"
+      },
+      {
+       "id": "shaoxing_qiujin",
+       "loc": "秋瑾故居与大通学堂"
+      }
+     ]
+    },
+    {
+     "id": "qiujin-death",
+     "y": 1907,
+     "m": 7,
+     "d": 15,
+     "approx": false,
+     "precision": "day",
+     "kind": "death",
+     "title": "就义于绍兴轩亭口",
+     "place": "绍兴（今浙江绍兴）",
+     "lon": 120.58,
+     "lat": 30.03,
+     "summary": "安庆起义失败后，秋瑾在绍兴被捕，于光绪三十三年六月初六日就义于轩亭口，年三十三岁。",
+     "work": null,
+     "dateNote": "公历1907年7月15日（光绪三十三年六月初六日）。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "qiujin_nianpu",
+       "loc": "1907年条"
+      },
+      {
+       "id": "qiujin_ji",
+       "loc": "附录"
+      }
+     ]
+    }
+   ],
+   "works": [
+    {
+     "title": "《对酒》",
+     "quote": "不惜千金买宝刀，貂裘换酒也堪豪。",
+     "note": "秋瑾诗作，写豪情与献身之志。",
+     "source": "qiujin_ji"
+    },
+    {
+     "title": "《鹧鸪天·祖国沉沦感不禁》",
+     "quote": "休言女子非英物，夜夜龙泉壁上鸣。",
+     "note": "秋瑾词作，抒发救国抱负。",
+     "source": "qiujin_ji"
+    },
+    {
+     "title": "《黄海舟中日人索句并见日俄战争地图》",
+     "quote": "拼将十万头颅血，须把乾坤力挽回。",
+     "note": "1905年赴日舟中作，另本作“忍看图画移颜色”。",
+     "source": "qiujin_ji"
+    }
+   ],
+   "sources": [
+    {
+     "id": "zjda_qiujin",
+     "loc": "秋瑾条"
+    },
+    {
+     "id": "qiujin_nianpu",
+     "loc": "全谱"
+    },
+    {
+     "id": "qiujin_ji",
+     "loc": "诗文及附录"
+    },
+    {
+     "id": "shaoxing_qiujin",
+     "loc": "秋瑾故居与大通学堂"
+    }
+   ]
+  },
+  {
+   "id": "luxun",
+   "name": "鲁迅",
+   "style": "周树人，字豫才",
+   "dates": "1881—1936",
+   "era": "民国",
+   "role": "文学家、思想家，新文化运动主将",
+   "seal": "鲁",
+   "summary": "鲁迅是中国现代文学的重要奠基者。早年赴日本学医，后弃医从文；1918年发表《狂人日记》，1921年发表《阿Q正传》。其小说、杂文与现代思想批评影响深远。",
+   "travelNote": "鲁迅生平阶段据北京鲁迅博物馆“原鲁迅生平展”；具体到离日期和部分任教时间，本图只标到年或月。",
+   "stops": [
+    {
+     "id": "luxun-birth",
+     "y": 1881,
+     "m": 9,
+     "d": 25,
+     "approx": false,
+     "precision": "day",
+     "kind": "birth",
+     "title": "生于浙江绍兴",
+     "place": "绍兴（今浙江绍兴）",
+     "lon": 120.58,
+     "lat": 30.03,
+     "summary": "鲁迅原名周樟寿，后改名树人，字豫山、豫才，浙江绍兴人。祖父周福清为进士，父亲周伯宜长期患病，家道中落。",
+     "work": null,
+     "dateNote": "公历1881年9月25日（光绪七年八月初三）。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "luxun_museum",
+       "loc": "在绍兴"
+      },
+      {
+       "id": "luxun_quanji",
+       "loc": "《朝花夕拾》及年谱附录"
+      }
+     ]
+    },
+    {
+     "id": "luxun-nanjing",
+     "y": 1898,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "study",
+     "title": "赴南京求学",
+     "place": "南京（今江苏南京）",
+     "lon": 118.8,
+     "lat": 32.06,
+     "summary": "光绪二十四年（1898），鲁迅赴南京考入江南水师学堂，次年改入江南陆师学堂附设矿务铁路学堂，接触新学与进化论。",
+     "work": null,
+     "dateNote": "1898年；具体入校月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "luxun_museum",
+       "loc": "在南京"
+      }
+     ]
+    },
+    {
+     "id": "luxun-tokyo",
+     "y": 1902,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "study",
+     "title": "赴日留学",
+     "place": "东京（今日本东京）",
+     "lon": 139.69,
+     "lat": 35.68,
+     "summary": "光绪二十八年（1902），鲁迅赴日本留学，入东京弘文学院学习日语。",
+     "work": null,
+     "dateNote": "1902年；具体启程月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "luxun_museum",
+       "loc": "在日本"
+      }
+     ]
+    },
+    {
+     "id": "luxun-sendai",
+     "y": 1904,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "study",
+     "title": "入仙台医学专门学校",
+     "place": "仙台（今日本仙台）",
+     "lon": 140.87,
+     "lat": 38.27,
+     "summary": "光绪三十年（1904），鲁迅入仙台医学专门学校学医。后因幻灯片事件等刺激，决定弃医从文。",
+     "work": null,
+     "dateNote": "1904年；具体入学月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "luxun_museum",
+       "loc": "在日本"
+      }
+     ]
+    },
+    {
+     "id": "luxun-tokyo-literature",
+     "y": 1906,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "writing",
+     "title": "弃医从文",
+     "place": "东京（今日本东京）",
+     "lon": 139.69,
+     "lat": 35.68,
+     "summary": "光绪三十二年（1906），鲁迅离开仙台回到东京，开始从事文艺译介与创作，希望以文艺改变国民精神。",
+     "work": null,
+     "dateNote": "1906年；具体月份待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "luxun_museum",
+       "loc": "在日本"
+      }
+     ]
+    },
+    {
+     "id": "luxun-home",
+     "y": 1909,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "归国任教",
+     "place": "绍兴（今浙江绍兴）",
+     "lon": 120.58,
+     "lat": 30.03,
+     "summary": "宣统元年（1909），鲁迅回国，先后在杭州、绍兴任教；辛亥革命后在绍兴任师范学校校长。",
+     "work": null,
+     "dateNote": "1909年归国；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "luxun_museum",
+       "loc": "在杭州、绍兴、南京"
+      }
+     ]
+    },
+    {
+     "id": "luxun-beijing",
+     "y": 1912,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任北京教育部部员",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "民国元年（1912），鲁迅随教育部迁往北京，任部员，此后长期在北京工作、写作。",
+     "work": null,
+     "dateNote": "1912年；具体到京月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "luxun_museum",
+       "loc": "在北京"
+      }
+     ]
+    },
+    {
+     "id": "luxun-madman",
+     "y": 1918,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "writing",
+     "title": "发表《狂人日记》",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "1918年，鲁迅在《新青年》发表《狂人日记》，以白话小说形式揭露封建礼教，成为中国现代文学的开山之作之一。",
+     "work": {
+      "title": "《狂人日记》",
+      "quote": "我翻开历史一查，这历史没有年代，歪歪斜斜的每叶上都写着“仁义道德”几个字。",
+      "note": "1918年5月发表于《新青年》。",
+      "source": "luxun_quanji"
+     },
+     "dateNote": "1918年5月；具体日期不标。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "luxun_quanji",
+       "loc": "《呐喊·狂人日记》"
+      }
+     ]
+    },
+    {
+     "id": "luxun-xiamen",
+     "y": 1926,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任厦门大学国文系教授",
+     "place": "厦门（今福建厦门）",
+     "lon": 118.09,
+     "lat": 24.48,
+     "summary": "1926年，鲁迅离开北京，任厦门大学国文系教授兼国学研究院教授，写下《朝花夕拾》中的部分文章。",
+     "work": null,
+     "dateNote": "1926年；具体到厦门月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "luxun_museum",
+       "loc": "在厦门"
+      }
+     ]
+    },
+    {
+     "id": "luxun-guangzhou",
+     "y": 1927,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任中山大学文学系主任",
+     "place": "广州（今广东广州）",
+     "lon": 113.26,
+     "lat": 23.13,
+     "summary": "1927年，鲁迅到广州任中山大学文学系主任兼教务主任；四一二政变后辞去教职。",
+     "work": null,
+     "dateNote": "1927年；具体到粤月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "luxun_museum",
+       "loc": "在广州"
+      }
+     ]
+    },
+    {
+     "id": "luxun-shanghai",
+     "y": 1927,
+     "m": 10,
+     "d": null,
+     "approx": false,
+     "precision": "month",
+     "kind": "writing",
+     "title": "定居上海",
+     "place": "上海（今上海）",
+     "lon": 121.47,
+     "lat": 31.23,
+     "summary": "1927年10月，鲁迅定居上海，直到1936年去世。其间他积极参加左翼文化运动，写作大量杂文。",
+     "work": null,
+     "dateNote": "1927年10月到上海；具体日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "luxun_museum",
+       "loc": "在上海"
+      },
+      {
+       "id": "luxun_quanji",
+       "loc": "《且介亭杂文》等"
+      }
+     ]
+    },
+    {
+     "id": "luxun-death",
+     "y": 1936,
+     "m": 10,
+     "d": 19,
+     "approx": false,
+     "precision": "day",
+     "kind": "death",
+     "title": "病逝于上海",
+     "place": "上海（今上海）",
+     "lon": 121.47,
+     "lat": 31.23,
+     "summary": "1936年10月19日，鲁迅病逝于上海，年五十五岁。他的作品和思想深刻影响了中国现代文学与思想界。",
+     "work": null,
+     "dateNote": "公历1936年10月19日。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "luxun_museum",
+       "loc": "在上海"
+      },
+      {
+       "id": "luxun_quanji",
+       "loc": "年谱附录"
+      }
+     ]
+    }
+   ],
+   "works": [
+    {
+     "title": "《狂人日记》",
+     "quote": "我翻开历史一查，这历史没有年代，歪歪斜斜的每叶上都写着“仁义道德”几个字。",
+     "note": "中国现代第一部白话短篇小说，1918年发表。",
+     "source": "luxun_quanji"
+    },
+    {
+     "title": "《阿Q正传》",
+     "quote": "",
+     "note": "1921年始刊于《晨报副刊》，以“精神胜利法”剖析国民性。",
+     "source": "luxun_quanji"
+    },
+    {
+     "title": "《自嘲》",
+     "quote": "横眉冷对千夫指，俯首甘为孺子牛。",
+     "note": "1932年作七律，后成为鲁迅人格的广传写照。",
+     "source": "luxun_quanji"
+    }
+   ],
+   "sources": [
+    {
+     "id": "luxun_quanji",
+     "loc": "《呐喊》《彷徨》《朝花夕拾》及杂文"
+    },
+    {
+     "id": "luxun_museum",
+     "loc": "原鲁迅生平展"
+    }
+   ]
+  },
+  {
+   "id": "lidazhao",
+   "name": "李大钊",
+   "style": "守常",
+   "dates": "1889—1927",
+   "era": "民国",
+   "role": "马克思主义传播者，中国共产党主要创始人之一",
+   "seal": "钊",
+   "summary": "李大钊是中国最早的马克思主义传播者之一，中国共产党主要创始人。曾任北京大学图书馆主任，发表《青春》《我的马克思主义观》等文。1927年被奉系军阀张作霖逮捕，在北京就义。",
+   "travelNote": "李大钊的生平据年谱、纪念馆与文集；部分短期行程和到离日期只标到年。",
+   "stops": [
+    {
+     "id": "lidazhao-birth",
+     "y": 1889,
+     "m": 10,
+     "d": 29,
+     "approx": false,
+     "precision": "day",
+     "kind": "birth",
+     "title": "生于直隶乐亭",
+     "place": "乐亭（今河北乐亭）",
+     "lon": 118.91,
+     "lat": 39.43,
+     "summary": "李大钊，字守常，直隶乐亭人。幼失父母，由祖父抚养成人，早年就读于永平府中学堂。",
+     "work": null,
+     "dateNote": "公历1889年10月29日（光绪十五年十月初六）。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "lidazhao_article",
+       "loc": "早年经历"
+      },
+      {
+       "id": "lidazhao_museum",
+       "loc": "生平简介"
+      }
+     ]
+    },
+    {
+     "id": "lidazhao-tianjin",
+     "y": 1907,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "study",
+     "title": "入北洋法政专门学堂",
+     "place": "天津（今天津）",
+     "lon": 117.2,
+     "lat": 39.13,
+     "summary": "光绪三十三年（1907），李大钊考入天津北洋法政专门学堂，学习政治、法律与日文。",
+     "work": null,
+     "dateNote": "1907年；具体入学月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "lidazhao_article",
+       "loc": "北洋法政学堂时期"
+      },
+      {
+       "id": "lidazhao_museum",
+       "loc": "生平简介"
+      }
+     ]
+    },
+    {
+     "id": "lidazhao-japan",
+     "y": 1913,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "study",
+     "title": "赴日留学，入早稻田大学",
+     "place": "东京（今日本东京）",
+     "lon": 139.69,
+     "lat": 35.68,
+     "summary": "民国二年（1913），李大钊赴日留学，次年入早稻田大学政治经济科。留日期间接触社会主义与马克思主义思潮。",
+     "work": null,
+     "dateNote": "1913年赴日，1914年入早稻田大学。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "lidazhao_article",
+       "loc": "留日时期"
+      },
+      {
+       "id": "lidazhao_museum",
+       "loc": "生平简介"
+      }
+     ]
+    },
+    {
+     "id": "lidazhao-beijing",
+     "y": 1916,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "回国，先后办报、任教",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "1916年，李大钊回国，先后任《晨钟报》编辑、北京大学图书馆主任等，参与新文化运动。",
+     "work": null,
+     "dateNote": "1916年回国；具体到京日期、任职时间待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "lidazhao_article",
+       "loc": "回国与新文化运动"
+      },
+      {
+       "id": "lidazhao_museum",
+       "loc": "生平简介"
+      }
+     ]
+    },
+    {
+     "id": "lidazhao-library",
+     "y": 1918,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任北京大学图书馆主任",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "1918年，李大钊任北京大学图书馆主任，利用图书馆传播新思想，支持进步学生社团。",
+     "work": null,
+     "dateNote": "1918年1月到任；具体日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "lidazhao_article",
+       "loc": "北京大学时期"
+      },
+      {
+       "id": "lidazhao_museum",
+       "loc": "生平简介"
+      }
+     ]
+    },
+    {
+     "id": "lidazhao-marxism",
+     "y": 1920,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "北京共产党早期组织",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "1920年10月，李大钊等成立北京共产党早期组织，推动马克思主义与工人运动结合。",
+     "work": null,
+     "dateNote": "1920年10月；具体日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "lidazhao_article",
+       "loc": "建党时期"
+      },
+      {
+       "id": "lidazhao_ji",
+       "loc": "建党时期文稿"
+      }
+     ]
+    },
+    {
+     "id": "lidazhao-moscow",
+     "y": 1924,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "travel",
+     "title": "赴莫斯科参加共产国际会议",
+     "place": "莫斯科（今俄罗斯莫斯科）",
+     "lon": 37.62,
+     "lat": 55.75,
+     "summary": "1924年，李大钊赴莫斯科出席共产国际第五次代表大会，并在苏联参观、考察。",
+     "work": null,
+     "dateNote": "1924年6—7月共产国际第五次代表大会；具体行程待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "lidazhao_article",
+       "loc": "出席共产国际五大"
+      },
+      {
+       "id": "lidazhao_ji",
+       "loc": "1924年文稿"
+      }
+     ]
+    },
+    {
+     "id": "lidazhao-guangzhou",
+     "y": 1924,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "参加国民党一大",
+     "place": "广州（今广东广州）",
+     "lon": 113.26,
+     "lat": 23.13,
+     "summary": "1924年1月，国民党第一次全国代表大会在广州召开，李大钊参与会议并被选为国民党中央执行委员会委员。",
+     "work": null,
+     "dateNote": "1924年1月；具体日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "lidazhao_article",
+       "loc": "国共合作时期"
+      },
+      {
+       "id": "lidazhao_ji",
+       "loc": "1924年文稿"
+      }
+     ]
+    },
+    {
+     "id": "lidazhao-death",
+     "y": 1927,
+     "m": 4,
+     "d": 28,
+     "approx": false,
+     "precision": "day",
+     "kind": "death",
+     "title": "就义于北京",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "1927年4月6日，李大钊在北京被捕；4月28日被军阀张作霖杀害于西交民巷京师看守所，年三十八岁。",
+     "work": null,
+     "dateNote": "公历1927年4月28日（民国十六年三月二十七日）。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "lidazhao_article",
+       "loc": "被捕与就义"
+      },
+      {
+       "id": "lidazhao_museum",
+       "loc": "生平简介"
+      }
+     ]
+    }
+   ],
+   "works": [
+    {
+     "title": "《青春》",
+     "quote": "以青春之我，创建青春之家庭，青春之国家，青春之民族，青春之人类，青春之地球，青春之宇宙，资以乐其无涯之生。",
+     "note": "1916年发表于《新青年》。",
+     "source": "lidazhao_ji"
+    },
+    {
+     "title": "《我的马克思主义观》",
+     "quote": "",
+     "note": "1919年分两期发表于《新青年》，系统介绍马克思主义。",
+     "source": "lidazhao_ji"
+    }
+   ],
+   "sources": [
+    {
+     "id": "lidazhao_ji",
+     "loc": "文集"
+    },
+    {
+     "id": "lidazhao_article",
+     "loc": "李大钊人生历程"
+    },
+    {
+     "id": "lidazhao_museum",
+     "loc": "生平简介"
+    }
+   ]
+  },
+  {
+   "id": "hushi",
+   "name": "胡适",
+   "style": "字适之，原名嗣穈",
+   "dates": "1891—1962",
+   "era": "现代",
+   "role": "思想家、文学家、学者",
+   "seal": "胡",
+   "summary": "胡适是中国现代思想家、文学家、学者。1910年赴美留学，师从杜威；1917年回国任北大教授，发表《文学改良刍议》，提倡白话文，参与新文化运动。后任驻美大使、北京大学校长、中央研究院院长。",
+   "travelNote": "胡适的留学、任教与外交行程较多，部分任职月日在不同年谱中略有差异；本图取主要转折，1949年以后节点仅在人物模式显示。",
+   "stops": [
+    {
+     "id": "hushi-birth",
+     "y": 1891,
+     "m": 12,
+     "d": 17,
+     "approx": false,
+     "precision": "day",
+     "kind": "birth",
+     "title": "生于上海",
+     "place": "上海（今上海）",
+     "lon": 121.47,
+     "lat": 31.23,
+     "summary": "胡适，名适，字适之，祖籍安徽绩溪，生于上海。父胡传时任淞沪厘卡总巡。幼年随母在绩溪、上海等地读书。",
+     "work": null,
+     "dateNote": "公历1891年12月17日。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "hushih_memorial",
+       "loc": "胡适先生略传"
+      },
+      {
+       "id": "hu_shi_quanji",
+       "loc": "《四十自述》等"
+      }
+     ]
+    },
+    {
+     "id": "hushi-gongxue",
+     "y": 1906,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "study",
+     "title": "入上海中国公学",
+     "place": "上海（今上海）",
+     "lon": 121.47,
+     "lat": 31.23,
+     "summary": "光绪三十二年（1906），胡适入上海中国公学，参与编辑学生刊物，开始写作白话文章与旧体诗。",
+     "work": null,
+     "dateNote": "1906年；具体入学月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "hushih_memorial",
+       "loc": "胡适先生略传"
+      },
+      {
+       "id": "hu_shi_quanji",
+       "loc": "《四十自述》"
+      }
+     ]
+    },
+    {
+     "id": "hushi-cornell",
+     "y": 1910,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "study",
+     "title": "赴美国康奈尔大学留学",
+     "place": "伊萨卡（今美国纽约州）",
+     "lon": -76.48,
+     "lat": 42.45,
+     "summary": "1910年，胡适考取庚款留美，入康奈尔大学，先学农科，后转哲学与文学。其间广泛阅读杜威、赫胥黎等著作。",
+     "work": null,
+     "dateNote": "1910年；具体赴美月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "hushih_memorial",
+       "loc": "胡适先生略传"
+      },
+      {
+       "id": "hu_shi_quanji",
+       "loc": "留学时期著述"
+      }
+     ]
+    },
+    {
+     "id": "hushi-columbia",
+     "y": 1915,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "study",
+     "title": "入哥伦比亚大学，师从杜威",
+     "place": "纽约（今美国纽约）",
+     "lon": -73.96,
+     "lat": 40.81,
+     "summary": "1915年，胡适入哥伦比亚大学研究院，师从约翰·杜威，接受实用主义哲学训练；其博士论文为《先秦名学史》。",
+     "work": null,
+     "dateNote": "1915年；具体入学月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "hushih_memorial",
+       "loc": "胡适先生略传"
+      },
+      {
+       "id": "hu_shi_quanji",
+       "loc": "《先秦名学史》"
+      }
+     ]
+    },
+    {
+     "id": "hushi-beida",
+     "y": 1917,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任北京大学教授",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "1917年，胡适回国任北京大学教授，参与《新青年》编辑，发表《文学改良刍议》，推动白话文与新文化运动。",
+     "work": null,
+     "dateNote": "1917年；具体到校月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "hushih_memorial",
+       "loc": "胡适先生略传"
+      },
+      {
+       "id": "hu_shi_quanji",
+       "loc": "《文学改良刍议》"
+      }
+     ]
+    },
+    {
+     "id": "hushi-ambassador",
+     "y": 1938,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任驻美大使",
+     "place": "华盛顿（今美国华盛顿）",
+     "lon": -77.04,
+     "lat": 38.9,
+     "summary": "1938年，胡适出任中华民国驻美大使，在华盛顿从事外交与抗战宣传，争取美国对华援助。",
+     "work": null,
+     "dateNote": "1938年；具体到任月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "hushih_memorial",
+       "loc": "胡适先生略传"
+      },
+      {
+       "id": "hu_shi_quanji",
+       "loc": "驻美时期文稿"
+      }
+     ]
+    },
+    {
+     "id": "hushi-beida2",
+     "y": 1946,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任北京大学校长",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "1946年，胡适回国任北京大学校长，推动战后北大的复员与学科建设。",
+     "work": null,
+     "dateNote": "1946年；具体到校月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "hushih_memorial",
+       "loc": "胡适先生略传"
+      }
+     ]
+    },
+    {
+     "id": "hushi-usa",
+     "y": 1949,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "travel",
+     "title": "赴美",
+     "place": "美国（纽约、普林斯顿等地）",
+     "lon": -74.0,
+     "lat": 40.71,
+     "summary": "1949年，胡适离开中国大陆赴美，先后在普林斯顿大学葛思德东方图书馆等处工作、讲学。",
+     "work": null,
+     "dateNote": "1949年；具体赴美月日待考。",
+     "locNote": "本点以纽约—普林斯顿一带示意。",
+     "sources": [
+      {
+       "id": "hushih_memorial",
+       "loc": "胡适先生略传"
+      }
+     ]
+    },
+    {
+     "id": "hushi-taipei",
+     "y": 1958,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任中央研究院院长",
+     "place": "台北（今台湾台北）",
+     "lon": 121.56,
+     "lat": 25.03,
+     "summary": "1958年，胡适到台北就任中央研究院院长，主持院务与学术活动。",
+     "work": null,
+     "dateNote": "1958年；具体就任月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "hushih_memorial",
+       "loc": "胡适先生略传"
+      }
+     ]
+    },
+    {
+     "id": "hushi-death",
+     "y": 1962,
+     "m": 2,
+     "d": 24,
+     "approx": false,
+     "precision": "day",
+     "kind": "death",
+     "title": "病逝于台北",
+     "place": "台北（今台湾台北）",
+     "lon": 121.56,
+     "lat": 25.03,
+     "summary": "1962年2月24日，胡适在台北南港中央研究院主持院士会议后，于欢迎新院士酒会结束时因心脏病去世。",
+     "work": null,
+     "dateNote": "公历1962年2月24日。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "hushih_memorial",
+       "loc": "胡适先生略传"
+      }
+     ]
+    }
+   ],
+   "works": [
+    {
+     "title": "《文学改良刍议》",
+     "quote": "一曰，须言之有物。二曰，不摹仿古人。三曰，须讲求文法。",
+     "note": "1917年发表于《新青年》，提出文学改良的八项主张。",
+     "source": "hu_shi_quanji"
+    },
+    {
+     "title": "《尝试集》",
+     "quote": "",
+     "note": "中国现代文学史上较早的白话诗集，1920年出版。",
+     "source": "hu_shi_quanji"
+    }
+   ],
+   "sources": [
+    {
+     "id": "hu_shi_quanji",
+     "loc": "全书"
+    },
+    {
+     "id": "hushih_memorial",
+     "loc": "胡适先生略传"
+    }
+   ]
+  },
+  {
+   "id": "yudafu",
+   "name": "郁达夫",
+   "style": "原名郁文，字达夫",
+   "dates": "1896—1945",
+   "era": "现代",
+   "role": "作家、诗人",
+   "seal": "郁",
+   "summary": "郁达夫是中国现代作家、诗人。1913年赴日留学，1921年参与发起创造社；回国后在上海、杭州等地从事文学编辑与创作，代表作有《沉沦》《故都的秋》等。1938年赴新加坡，1942年流亡苏门答腊，1945年被日军宪兵杀害。",
+   "travelNote": "郁达夫抗战时期的南洋行程与最后岁月在资料中仍有细节差异；本图取主要节点，具体月日以年谱与全集为准。",
+   "stops": [
+    {
+     "id": "yudafu-birth",
+     "y": 1896,
+     "m": 12,
+     "d": 7,
+     "approx": false,
+     "precision": "day",
+     "kind": "birth",
+     "title": "生于浙江富阳",
+     "place": "富阳（今浙江杭州富阳）",
+     "lon": 119.96,
+     "lat": 30.05,
+     "summary": "郁达夫，原名郁文，字达夫，浙江富阳人。幼年丧父，由母亲抚养，少年在富阳、杭州读书。",
+     "work": null,
+     "dateNote": "公历1896年12月7日。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "yudafu_quanji",
+       "loc": "《郁达夫全集》"
+      },
+      {
+       "id": "chinawriter_yudafu",
+       "loc": "郁达夫小传"
+      }
+     ]
+    },
+    {
+     "id": "yudafu-hangzhou",
+     "y": 1912,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "study",
+     "title": "入杭州之江大学预科",
+     "place": "杭州（今浙江杭州）",
+     "lon": 120.15,
+     "lat": 30.25,
+     "summary": "1912年，郁达夫考入杭州之江大学预科；因参加学潮被校方开除，后入蕙兰中学，不久回乡自修。",
+     "work": null,
+     "dateNote": "1912年；具体入学月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "yudafu_quanji",
+       "loc": "《郁达夫全集》"
+      },
+      {
+       "id": "chinawriter_yudafu",
+       "loc": "郁达夫小传"
+      }
+     ]
+    },
+    {
+     "id": "yudafu-japan",
+     "y": 1913,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "study",
+     "title": "随长兄赴日本留学",
+     "place": "东京（今日本东京）",
+     "lon": 139.69,
+     "lat": 35.68,
+     "summary": "1913年，郁达夫随长兄郁华赴日本留学，先后在东京等地学习。留日期间开始大量阅读外国文学，并尝试旧体诗与小说创作。",
+     "work": null,
+     "dateNote": "1913年；具体赴日月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "yudafu_quanji",
+       "loc": "《郁达夫全集》"
+      },
+      {
+       "id": "chinawriter_yudafu",
+       "loc": "郁达夫小传"
+      }
+     ]
+    },
+    {
+     "id": "yudafu-chuangzao",
+     "y": 1921,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "参与发起创造社",
+     "place": "东京（今日本东京）",
+     "lon": 139.69,
+     "lat": 35.68,
+     "summary": "1921年，郁达夫与郭沫若、成仿吾等在东京发起成立创造社，主张“为艺术而艺术”，推动新文学社团运动。",
+     "work": null,
+     "dateNote": "1921年；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "yudafu_quanji",
+       "loc": "《创造》季刊等"
+      },
+      {
+       "id": "chinawriter_yudafu",
+       "loc": "郁达夫小传"
+      }
+     ]
+    },
+    {
+     "id": "yudafu-shanghai",
+     "y": 1922,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "回国，在上海从事文学编辑与创作",
+     "place": "上海（今上海）",
+     "lon": 121.47,
+     "lat": 31.23,
+     "summary": "1922年，郁达夫回国，在上海参与创造社编辑与出版事务。其小说《沉沦》等作品以大胆的自我暴露与抒情著称。",
+     "work": null,
+     "dateNote": "1922年；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "yudafu_quanji",
+       "loc": "《沉沦》等"
+      }
+     ]
+    },
+    {
+     "id": "yudafu-shanghai1927",
+     "y": 1927,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "在上海经历大革命失败后的文学活动",
+     "place": "上海（今上海）",
+     "lon": 121.47,
+     "lat": 31.23,
+     "summary": "1927年，郁达夫在上海参与文学活动，与鲁迅等交往；此后曾编辑《大众文艺》等刊物，思想与创作发生转变。",
+     "work": null,
+     "dateNote": "1927年；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "yudafu_quanji",
+       "loc": "《达夫全集》等"
+      }
+     ]
+    },
+    {
+     "id": "yudafu-hangzhou1933",
+     "y": 1933,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "travel",
+     "title": "移居杭州",
+     "place": "杭州（今浙江杭州）",
+     "lon": 120.15,
+     "lat": 30.25,
+     "summary": "1933年，郁达夫移居杭州，写作《迟桂花》《故都的秋》等散文小说，并积极参与杭州文艺活动。",
+     "work": null,
+     "dateNote": "1933年；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "yudafu_quanji",
+       "loc": "《故都的秋》等"
+      }
+     ]
+    },
+    {
+     "id": "yudafu-wuhan",
+     "y": 1938,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "赴武汉参加抗日宣传",
+     "place": "武汉（今湖北武汉）",
+     "lon": 114.3,
+     "lat": 30.59,
+     "summary": "1938年，郁达夫赴武汉参加军委会政治部第三厅的抗日宣传工作，并当选中华全国文艺界抗敌协会常务理事。",
+     "work": null,
+     "dateNote": "1938年；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "yudafu_quanji",
+       "loc": "《郁达夫全集》"
+      },
+      {
+       "id": "chinawriter_yudafu",
+       "loc": "郁达夫小传"
+      }
+     ]
+    },
+    {
+     "id": "yudafu-singapore",
+     "y": 1938,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "travel",
+     "title": "赴新加坡，从事抗日救亡",
+     "place": "新加坡（今新加坡）",
+     "lon": 103.82,
+     "lat": 1.35,
+     "summary": "1938年底，郁达夫赴新加坡，编辑《星洲日报》副刊，从事抗日救亡宣传，并积极参与南洋华侨文学活动。",
+     "work": null,
+     "dateNote": "1938年底赴新加坡；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "yudafu_quanji",
+       "loc": "《郁达夫全集》"
+      },
+      {
+       "id": "chinawriter_yudafu",
+       "loc": "郁达夫小传"
+      }
+     ]
+    },
+    {
+     "id": "yudafu-sumatra",
+     "y": 1942,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "travel",
+     "title": "流亡苏门答腊",
+     "place": "苏门答腊（今印度尼西亚）",
+     "lon": 100.9,
+     "lat": -0.2,
+     "summary": "1942年，日军进逼新加坡，郁达夫与胡愈之等撤退至苏门答腊，化名赵廉，在巴爷公务一带经营酒厂，掩护抗日文化人。",
+     "work": null,
+     "dateNote": "1942年；具体月日待考。",
+     "locNote": "以苏门答腊巴爷公务一带示意。",
+     "sources": [
+      {
+       "id": "yudafu_quanji",
+       "loc": "《郁达夫全集》"
+      },
+      {
+       "id": "chinawriter_yudafu",
+       "loc": "郁达夫小传"
+      }
+     ]
+    },
+    {
+     "id": "yudafu-death",
+     "y": 1945,
+     "m": 9,
+     "d": 17,
+     "approx": false,
+     "precision": "day",
+     "kind": "death",
+     "title": "被日军宪兵杀害",
+     "place": "苏门答腊（今印度尼西亚）",
+     "lon": 100.9,
+     "lat": -0.2,
+     "summary": "1945年日本投降后，郁达夫于9月17日在苏门答腊被日军宪兵杀害。1952年，中央人民政府追认为革命烈士。",
+     "work": null,
+     "dateNote": "公历1945年9月17日。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "yudafu_quanji",
+       "loc": "《郁达夫全集》"
+      },
+      {
+       "id": "chinawriter_yudafu",
+       "loc": "郁达夫小传"
+      }
+     ]
+    }
+   ],
+   "works": [
+    {
+     "title": "《沉沦》",
+     "quote": "",
+     "note": "1921年出版的短篇小说集，以留日青年的苦闷与性心理为题材。",
+     "source": "yudafu_quanji"
+    },
+    {
+     "title": "《故都的秋》",
+     "quote": "秋天，无论在什么地方的秋天，总是好的；可是啊，北国的秋，却特别地来得清，来得静，来得悲凉。",
+     "note": "1934年发表的散文，写北平秋天的清静与悲凉。",
+     "source": "yudafu_quanji"
+    }
+   ],
+   "sources": [
+    {
+     "id": "yudafu_quanji",
+     "loc": "全书"
+    },
+    {
+     "id": "chinawriter_yudafu",
+     "loc": "郁达夫小传"
+    }
+   ]
+  },
+  {
+   "id": "zhouenlai",
+   "name": "周恩来",
+   "style": "字翔宇，曾用名伍豪",
+   "dates": "1898—1976",
+   "era": "现代",
+   "role": "政治家、外交家，中国共产党和中华人民共和国主要领导人之一",
+   "seal": "周",
+   "summary": "周恩来是中国共产党的主要领导人之一，中华人民共和国的开国总理。早年留学日本、法国，1924年后投入国民革命，1927年领导南昌起义。抗日战争期间在武汉、重庆从事统一战线工作，新中国成立后长期担任国务院总理。",
+   "travelNote": "周恩来行迹遍及国内外，本图以城市和重要事件节点示意；具体行程、会议日期以年谱为准。",
+   "stops": [
+    {
+     "id": "zhou-birth",
+     "y": 1898,
+     "m": 3,
+     "d": 5,
+     "approx": false,
+     "precision": "day",
+     "kind": "birth",
+     "title": "生于江苏淮安",
+     "place": "淮安（今江苏淮安）",
+     "lon": 119.02,
+     "lat": 33.61,
+     "summary": "周恩来，字翔宇，曾用名伍豪等，祖籍浙江绍兴，生于江苏淮安。幼年丧母，由嗣母陈氏抚养，后赴东北读书。",
+     "work": null,
+     "dateNote": "公历1898年3月5日（光绪二十四年二月十三日）。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "zhou_nianpu",
+       "loc": "1898年条"
+      },
+      {
+       "id": "zhou_site",
+       "loc": "周恩来故里"
+      }
+     ]
+    },
+    {
+     "id": "zhou-shenyang",
+     "y": 1910,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "study",
+     "title": "赴东北读书",
+     "place": "沈阳（今辽宁沈阳）",
+     "lon": 123.43,
+     "lat": 41.8,
+     "summary": "1910年，周恩来随伯父到东北，入奉天东关模范学校读书。据载，老师问读书为何，他答“为中华之崛起而读书”。",
+     "work": null,
+     "dateNote": "1910年；具体到沈阳月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "zhou_nianpu",
+       "loc": "1910年条"
+      },
+      {
+       "id": "zhou_site",
+       "loc": "周恩来故里"
+      }
+     ]
+    },
+    {
+     "id": "zhou-tianjin",
+     "y": 1913,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "study",
+     "title": "入天津南开学校",
+     "place": "天津（今天津）",
+     "lon": 117.2,
+     "lat": 39.13,
+     "summary": "1913年，周恩来到天津入南开学校，成绩优异，并参加新剧团、演讲会等社团活动。",
+     "work": null,
+     "dateNote": "1913年；具体入学月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "zhou_nianpu",
+       "loc": "1913年条"
+      }
+     ]
+    },
+    {
+     "id": "zhou-japan",
+     "y": 1917,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "study",
+     "title": "赴日本留学",
+     "place": "东京（今日本东京）",
+     "lon": 139.69,
+     "lat": 35.68,
+     "summary": "1917年，周恩来赴日本留学，先入东京神田区东亚高等预备学校，后因故未能升入大学。他阅读了马克思主义和社会主义著作。",
+     "work": null,
+     "dateNote": "1917年赴日；具体月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "zhou_nianpu",
+       "loc": "1917年条"
+      }
+     ]
+    },
+    {
+     "id": "zhou-france",
+     "y": 1920,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "travel",
+     "title": "赴法国勤工俭学",
+     "place": "法国（巴黎、里昂等地）",
+     "lon": 2.35,
+     "lat": 48.86,
+     "summary": "1920年，周恩来赴法国勤工俭学，加入旅欧中国少年共产党，并参与组织旅欧中国共产主义青年团。",
+     "work": null,
+     "dateNote": "1920年11月赴法；具体日期待考。",
+     "locNote": "法国多地活动，本点为区域示意。",
+     "sources": [
+      {
+       "id": "zhou_nianpu",
+       "loc": "1920—1924年条"
+      }
+     ]
+    },
+    {
+     "id": "zhou-guangzhou",
+     "y": 1924,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任黄埔军校政治部主任",
+     "place": "广州（今广东广州）",
+     "lon": 113.26,
+     "lat": 23.13,
+     "summary": "1924年，周恩来从欧洲回国，任黄埔军校政治部主任，参与建立国民革命军政治工作制度。",
+     "work": null,
+     "dateNote": "1924年；具体到任月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "zhou_nianpu",
+       "loc": "1924年条"
+      }
+     ]
+    },
+    {
+     "id": "zhou-shanghai",
+     "y": 1927,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "领导上海工人第三次武装起义",
+     "place": "上海（今上海）",
+     "lon": 121.47,
+     "lat": 31.23,
+     "summary": "1927年3月，周恩来等领导上海工人第三次武装起义，取得胜利；四一二政变后，他转入地下斗争。",
+     "work": null,
+     "dateNote": "1927年3月；具体日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "zhou_nianpu",
+       "loc": "1927年条"
+      }
+     ]
+    },
+    {
+     "id": "zhou-nanchang",
+     "y": 1927,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "参与领导南昌起义",
+     "place": "南昌（今江西南昌）",
+     "lon": 115.86,
+     "lat": 28.68,
+     "summary": "1927年8月1日，周恩来任中共前敌委员会书记，与贺龙、叶挺、朱德、刘伯承等领导南昌起义，打响武装反抗国民党反动派的第一枪。",
+     "work": null,
+     "dateNote": "1927年8月1日。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "zhou_nianpu",
+       "loc": "1927年条"
+      }
+     ]
+    },
+    {
+     "id": "zhou-ruijin",
+     "y": 1931,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "进入中央苏区",
+     "place": "瑞金（今江西瑞金）",
+     "lon": 116.03,
+     "lat": 25.88,
+     "summary": "1931年底，周恩来进入中央革命根据地，任中共苏区中央局书记等职，参与领导反“围剿”斗争。",
+     "work": null,
+     "dateNote": "1931年底；具体日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "zhou_nianpu",
+       "loc": "1931年条"
+      }
+     ]
+    },
+    {
+     "id": "zhou-zunyi",
+     "y": 1935,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "参加遵义会议",
+     "place": "遵义（今贵州遵义）",
+     "lon": 106.93,
+     "lat": 27.73,
+     "summary": "1935年1月，周恩来出席遵义会议，支持毛泽东的军事指挥，会议确立了毛泽东在党中央和红军的领导地位。",
+     "work": null,
+     "dateNote": "1935年1月；具体日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "zhou_nianpu",
+       "loc": "1935年条"
+      }
+     ]
+    },
+    {
+     "id": "zhou-xian",
+     "y": 1936,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "event",
+     "title": "参与和平解决西安事变",
+     "place": "西安（今陕西西安）",
+     "lon": 108.94,
+     "lat": 34.34,
+     "summary": "1936年12月西安事变发生后，周恩来作为中共代表赴西安，推动事变的和平解决，为抗日民族统一战线的形成创造了条件。",
+     "work": null,
+     "dateNote": "1936年12月；具体日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "zhou_nianpu",
+       "loc": "1936年条"
+      }
+     ]
+    },
+    {
+     "id": "zhou-wuhan",
+     "y": 1938,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "在武汉开展统一战线工作",
+     "place": "武汉（今湖北武汉）",
+     "lon": 114.3,
+     "lat": 30.59,
+     "summary": "抗日战争全面爆发后，周恩来在武汉任中共中央长江局副书记、国民政府军事委员会政治部副部长，开展统一战线和对外宣传。",
+     "work": null,
+     "dateNote": "1938年；具体到武汉日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "zhou_nianpu",
+       "loc": "1938年条"
+      }
+     ]
+    },
+    {
+     "id": "zhou-chongqing",
+     "y": 1939,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "在重庆主持南方局工作",
+     "place": "重庆（今重庆）",
+     "lon": 106.55,
+     "lat": 29.56,
+     "summary": "1939年，周恩来任中共中央南方局书记，长期在重庆工作，领导国统区党组织和统一战线工作。",
+     "work": null,
+     "dateNote": "1939年起；具体日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "zhou_nianpu",
+       "loc": "1939—1945年条"
+      }
+     ]
+    },
+    {
+     "id": "zhou-beijing",
+     "y": 1949,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "参与建国，任政务院总理",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "1949年，周恩来参与筹备中国人民政治协商会议。中华人民共和国成立后，任政务院总理兼外交部长。",
+     "work": null,
+     "dateNote": "1949年；中华人民共和国成立后任职。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "zhou_nianpu",
+       "loc": "1949年条"
+      }
+     ]
+    },
+    {
+     "id": "zhou-death",
+     "y": 1976,
+     "m": 1,
+     "d": 8,
+     "approx": false,
+     "precision": "day",
+     "kind": "death",
+     "title": "病逝于北京",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "1976年1月8日，周恩来病逝于北京，年七十八岁。",
+     "work": null,
+     "dateNote": "公历1976年1月8日。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "zhou_nianpu",
+       "loc": "1976年条"
+      }
+     ]
+    }
+   ],
+   "works": [
+    {
+     "title": "《周恩来选集》",
+     "quote": "我们爱我们的民族，这是我们自信心的源泉。",
+     "note": "《周恩来选集》上卷收录的讲话中提出的名言。",
+     "source": "zhou_wenxuan"
+    }
+   ],
+   "sources": [
+    {
+     "id": "zhou_nianpu",
+     "loc": "1898—1976年各条"
+    },
+    {
+     "id": "zhou_site",
+     "loc": "周恩来故里"
+    },
+    {
+     "id": "zhou_wenxuan",
+     "loc": "选集"
+    }
+   ]
+  },
+  {
+   "id": "dengxiaoping",
+   "name": "邓小平",
+   "style": "原名先圣，学名希贤",
+   "dates": "1904—1997",
+   "era": "现代",
+   "role": "政治家、军事家，中国改革开放和现代化建设的总设计师",
+   "seal": "邓",
+   "summary": "邓小平是中国共产党、中国人民解放军和中华人民共和国的重要领导人。早年赴法勤工俭学，1929年领导百色起义，参加过长征、抗日战争和解放战争。1978年后成为中国改革开放和现代化建设的总设计师，1992年发表南方谈话。",
+   "travelNote": "邓小平的军事、政务行程十分复杂，本图只取主要转折和驻地；具体驻地、会议与到离日期以年谱为准。",
+   "stops": [
+    {
+     "id": "deng-birth",
+     "y": 1904,
+     "m": 8,
+     "d": 22,
+     "approx": false,
+     "precision": "day",
+     "kind": "birth",
+     "title": "生于四川广安",
+     "place": "广安（今四川广安）",
+     "lon": 106.63,
+     "lat": 30.46,
+     "summary": "邓小平，原名邓先圣，学名邓希贤，四川广安人。1920年赴法国勤工俭学，从此走上革命道路。",
+     "work": null,
+     "dateNote": "公历1904年8月22日（光绪三十年七月十二日）。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "deng_nianpu",
+       "loc": "1904年条"
+      },
+      {
+       "id": "deng_timeline",
+       "loc": "1904年条"
+      },
+      {
+       "id": "deng_museum",
+       "loc": "生平简介"
+      }
+     ]
+    },
+    {
+     "id": "deng-france",
+     "y": 1920,
+     "m": 10,
+     "d": null,
+     "approx": false,
+     "precision": "month",
+     "kind": "travel",
+     "title": "赴法国勤工俭学",
+     "place": "法国（巴黎、蒙达尔纪等地）",
+     "lon": 2.35,
+     "lat": 48.86,
+     "summary": "1920年，邓小平赴法国勤工俭学，先后在工厂做工，参加旅欧中国少年共产党，开始接触马克思主义。",
+     "work": null,
+     "dateNote": "1920年10月赴法；具体月日待考。",
+     "locNote": "法国多地做工、学习，本点为区域示意。",
+     "sources": [
+      {
+       "id": "deng_nianpu",
+       "loc": "1920—1925年条"
+      },
+      {
+       "id": "deng_timeline",
+       "loc": "1920年条"
+      }
+     ]
+    },
+    {
+     "id": "deng-moscow",
+     "y": 1926,
+     "m": 1,
+     "d": null,
+     "approx": false,
+     "precision": "month",
+     "kind": "study",
+     "title": "赴莫斯科中山大学学习",
+     "place": "莫斯科（今俄罗斯莫斯科）",
+     "lon": 37.62,
+     "lat": 55.75,
+     "summary": "1926年，邓小平离开法国，入莫斯科中山大学学习，系统学习革命理论与军事知识。",
+     "work": null,
+     "dateNote": "1926年初到莫斯科；具体日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "deng_nianpu",
+       "loc": "1926年条"
+      }
+     ]
+    },
+    {
+     "id": "deng-wuhan",
+     "y": 1927,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "回国，在中共中央机关工作",
+     "place": "武汉（今湖北武汉）",
+     "lon": 114.3,
+     "lat": 30.59,
+     "summary": "1927年，邓小平回国，在武汉的中共中央机关工作。国共合作破裂后，他参加八七会议等方面的工作。",
+     "work": null,
+     "dateNote": "1927年；具体到武汉月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "deng_nianpu",
+       "loc": "1927年条"
+      },
+      {
+       "id": "deng_timeline",
+       "loc": "1927年条"
+      }
+     ]
+    },
+    {
+     "id": "deng-baise",
+     "y": 1929,
+     "m": 12,
+     "d": null,
+     "approx": false,
+     "precision": "month",
+     "kind": "event",
+     "title": "领导百色起义",
+     "place": "百色（今广西百色）",
+     "lon": 106.62,
+     "lat": 23.9,
+     "summary": "1929年，邓小平以中共中央代表身份到广西，与张云逸等组织百色起义，创建红七军和右江革命根据地。",
+     "work": null,
+     "dateNote": "1929年12月11日百色起义爆发。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "deng_nianpu",
+       "loc": "1929年条"
+      },
+      {
+       "id": "deng_timeline",
+       "loc": "1929年条"
+      }
+     ]
+    },
+    {
+     "id": "deng-ruijin",
+     "y": 1931,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "进入中央苏区",
+     "place": "瑞金（今江西瑞金）",
+     "lon": 116.03,
+     "lat": 25.88,
+     "summary": "1931年，邓小平进入中央革命根据地，先后任中共瑞金县委书记、会昌中心县委书记等，抵制“左”倾错误的土地政策。",
+     "work": null,
+     "dateNote": "1931年；具体到瑞金月日待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "deng_nianpu",
+       "loc": "1931年条"
+      },
+      {
+       "id": "deng_timeline",
+       "loc": "1931年条"
+      }
+     ]
+    },
+    {
+     "id": "deng-zunyi",
+     "y": 1935,
+     "m": 1,
+     "d": null,
+     "approx": false,
+     "precision": "month",
+     "kind": "event",
+     "title": "参加长征，出席遵义会议",
+     "place": "遵义（今贵州遵义）",
+     "lon": 106.93,
+     "lat": 27.73,
+     "summary": "1934—1935年，邓小平随中央红军长征。1935年1月，他参加了遵义会议，支持以毛泽东为代表的正确军事路线。",
+     "work": null,
+     "dateNote": "1935年1月遵义会议；具体日期见年谱。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "deng_nianpu",
+       "loc": "1934—1935年条"
+      },
+      {
+       "id": "deng_timeline",
+       "loc": "1934—1935年条"
+      }
+     ]
+    },
+    {
+     "id": "deng-taihang",
+     "y": 1937,
+     "m": null,
+     "d": null,
+     "approx": false,
+     "precision": "year",
+     "kind": "office",
+     "title": "任八路军第一二九师政治委员",
+     "place": "太行山（今山西、河北交界）",
+     "lon": 113.8,
+     "lat": 36.8,
+     "summary": "抗日战争爆发后，邓小平任八路军第一二九师政治委员，与师长刘伯承一起在太行山区开辟抗日根据地。",
+     "work": null,
+     "dateNote": "1937年；具体任职月日待考。",
+     "locNote": "太行山区为区域示意，具体驻地多次变动。",
+     "sources": [
+      {
+       "id": "deng_nianpu",
+       "loc": "1937年条"
+      },
+      {
+       "id": "deng_timeline",
+       "loc": "1937年条"
+      }
+     ]
+    },
+    {
+     "id": "deng-dabie",
+     "y": 1947,
+     "m": 8,
+     "d": null,
+     "approx": false,
+     "precision": "month",
+     "kind": "event",
+     "title": "挺进大别山",
+     "place": "大别山（今安徽、河南、湖北交界）",
+     "lon": 116.0,
+     "lat": 31.0,
+     "summary": "1947年，邓小平与刘伯承率晋冀鲁豫野战军主力强渡黄河，挺进大别山，揭开人民解放军战略进攻的序幕。",
+     "work": null,
+     "dateNote": "1947年8月；具体日期待考。",
+     "locNote": "大别山区为区域示意。",
+     "sources": [
+      {
+       "id": "deng_nianpu",
+       "loc": "1947年条"
+      }
+     ]
+    },
+    {
+     "id": "deng-beijing",
+     "y": 1952,
+     "m": 7,
+     "d": null,
+     "approx": false,
+     "precision": "month",
+     "kind": "office",
+     "title": "调到中央工作",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "1952年，邓小平由西南局调到中央工作，出任政务院副总理等职，参与国家经济社会建设的领导工作。",
+     "work": null,
+     "dateNote": "1952年7月；具体到京日期待考。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "deng_nianpu",
+       "loc": "1952年条"
+      }
+     ]
+    },
+    {
+     "id": "deng-jiangxi",
+     "y": 1969,
+     "m": 10,
+     "d": null,
+     "approx": false,
+     "precision": "month",
+     "kind": "event",
+     "title": "下放江西新建",
+     "place": "新建（今江西南昌新建）",
+     "lon": 115.82,
+     "lat": 28.69,
+     "summary": "“文化大革命”中，邓小平被错误批判。1969年10月，他被下放到江西新建县拖拉机修造厂劳动，1973年复出。",
+     "work": null,
+     "dateNote": "1969年10月下放，1973年3月离开江西。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "deng_nianpu",
+       "loc": "1969—1973年条"
+      }
+     ]
+    },
+    {
+     "id": "deng-beijing-reform",
+     "y": 1978,
+     "m": 12,
+     "d": null,
+     "approx": false,
+     "precision": "month",
+     "kind": "event",
+     "title": "出席中共十一届三中全会",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "1978年12月，中共十一届三中全会在北京召开，邓小平成为中共中央领导集体的核心，作出实行改革开放的历史性决策。",
+     "work": null,
+     "dateNote": "1978年12月18日至22日。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "deng_nianpu",
+       "loc": "1978年条"
+      },
+      {
+       "id": "deng_timeline",
+       "loc": "1978年条"
+      }
+     ]
+    },
+    {
+     "id": "deng-shenzhen",
+     "y": 1992,
+     "m": 1,
+     "d": null,
+     "approx": false,
+     "precision": "month",
+     "kind": "travel",
+     "title": "南方谈话",
+     "place": "深圳（今广东深圳）",
+     "lon": 114.06,
+     "lat": 22.54,
+     "summary": "1992年初，邓小平视察武昌、深圳、珠海、上海等地并发表重要谈话，强调坚持党的基本路线，抓住时机发展自己，改革开放胆子要大一些。",
+     "work": null,
+     "dateNote": "1992年1月18日至2月21日；本点以深圳标示。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "deng_nianpu",
+       "loc": "1992年条"
+      }
+     ]
+    },
+    {
+     "id": "deng-death",
+     "y": 1997,
+     "m": 2,
+     "d": 19,
+     "approx": false,
+     "precision": "day",
+     "kind": "death",
+     "title": "病逝于北京",
+     "place": "北京（今北京）",
+     "lon": 116.4,
+     "lat": 39.9,
+     "summary": "1997年2月19日，邓小平病逝于北京，年九十三岁。",
+     "work": null,
+     "dateNote": "公历1997年2月19日。",
+     "locNote": "",
+     "sources": [
+      {
+       "id": "deng_nianpu",
+       "loc": "1997年条"
+      }
+     ]
+    }
+   ],
+   "works": [
+    {
+     "title": "《解放思想，实事求是，团结一致向前看》",
+     "quote": "一个党，一个国家，一个民族，如果一切从本本出发，思想僵化，迷信盛行，那它就不能前进，它的生机就停止了，就要亡党亡国。",
+     "note": "1978年12月13日在中央工作会议闭幕会上的讲话，实际成为十一届三中全会的主题报告。",
+     "source": "deng_wenxuan"
+    },
+    {
+     "title": "《在武昌、深圳、珠海、上海等地的谈话要点》",
+     "quote": "发展才是硬道理。",
+     "note": "即1992年南方谈话。",
+     "source": "deng_wenxuan"
+    }
+   ],
+   "sources": [
+    {
+     "id": "deng_nianpu",
+     "loc": "1904—1997年各条"
+    },
+    {
+     "id": "deng_timeline",
+     "loc": "大事年表"
+    },
+    {
+     "id": "deng_museum",
+     "loc": "陈列馆资料"
+    },
+    {
+     "id": "deng_wenxuan",
+     "loc": "文选"
+    }
+   ]
+  }
+ ]
+}
